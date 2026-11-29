@@ -11,10 +11,58 @@
     ],
     "whyItHits": "It's the song of watching someone you love choose someone else, and showing up anyway. No villain, just a quiet surrender.",
     "youtubeId": "284Ov7ysmfA",
-    "featured": true,
+    "embedOk": true,
     "lang": "hindi",
     "genre": "film",
-    "embedOk": true
+    "featured": true
+  },
+  {
+    "id": "agar-tum-saath-ho",
+    "title": "Agar Tum Saath Ho",
+    "artist": "Alka Yagnik, Arijit Singh",
+    "album": "Tamasha",
+    "year": 2015,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "Two voices that never quite meet in the middle. It sounds like a fight you lost before it started.",
+    "youtubeId": "6SGRn9OHtFY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tujhe-bhula-diya",
+    "title": "Tujhe Bhula Diya",
+    "artist": "Mohit Chauhan, Shekhar Ravjiani, Shruti Pathak",
+    "album": "Anjaana Anjaani",
+    "year": 2010,
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ],
+    "whyItHits": "The title says 'I forgot you'. Every line after it proves otherwise.",
+    "youtubeId": "-Hb2DeHvvEg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "hoshwalon-ko-khabar-kya",
+    "title": "Hoshwalon Ko Khabar Kya",
+    "artist": "Jagjit Singh",
+    "album": "Sarfarosh",
+    "year": 1999,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Jagjit Singh's voice doesn't perform sadness, it just sits beside you.",
+    "youtubeId": "SG7D16Wy3gE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ghazal"
   },
   {
     "id": "tum-itna-jo-muskura-rahe-ho",
@@ -28,10 +76,10 @@
     ],
     "whyItHits": "'What grief are you hiding behind that smile?' Kaifi Azmi asked it in 1982. It's still the question.",
     "youtubeId": "C8eAKT-zQXk",
-    "featured": true,
+    "embedOk": true,
     "lang": "hindi",
     "genre": "ghazal",
-    "embedOk": true
+    "featured": true
   },
   {
     "id": "jhuki-jhuki-si-nazar",
@@ -44,10 +92,10 @@
       "nostalgia"
     ],
     "whyItHits": "A ghazal about love that's never confessed. Every pause is doing half the work.",
-    "youtubeId": "xY2P6IAd0MI",
+    "youtubeId": "Eat7bbGgSa0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
   },
   {
     "id": "tumko-dekha-to-yeh-khayal-aaya",
@@ -60,9 +108,9 @@
     ],
     "whyItHits": "Tender and unhurried. For remembering the good days without needing them back.",
     "youtubeId": "Jc9PBgHwdII",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
   },
   {
     "id": "chitthi-na-koi-sandes",
@@ -78,9 +126,40 @@
     ],
     "whyItHits": "'No letter, no message — where did you go?' Grief at its plainest.",
     "youtubeId": "jpYf542M-h8",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
+  },
+  {
+    "id": "koi-fariyaad",
+    "title": "Koi Fariyaad",
+    "artist": "Jagjit Singh",
+    "album": "Tum Bin",
+    "year": 2001,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "The sound of someone who has stopped complaining and started carrying it.",
+    "youtubeId": "8MN2bxMiB9A",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ghazal"
+  },
+  {
+    "id": "hothon-se-chhu-lo-tum",
+    "title": "Hothon Se Chhu Lo Tum",
+    "artist": "Jagjit Singh",
+    "album": "Prem Geet",
+    "year": 1981,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "An old promise sung so softly you believe it again, for four minutes at least.",
+    "youtubeId": "X0gB9jcgXxg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ghazal"
   },
   {
     "id": "phir-le-aya-dil",
@@ -94,10 +173,26 @@
     ],
     "whyItHits": "The heart dragging you back to the same street, the same name.",
     "youtubeId": "OHqJRf94xrc",
-    "featured": true,
+    "embedOk": true,
     "lang": "hindi",
     "genre": "film",
-    "embedOk": true
+    "featured": true
+  },
+  {
+    "id": "kabira-encore",
+    "title": "Kabira (Encore)",
+    "artist": "Arijit Singh, Harshdeep Kaur",
+    "album": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "whyItHits": "A goodbye that is also a blessing. The encore strips away the wedding and leaves only the ache.",
+    "youtubeId": "jJ4AsIV1FDI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "tum-hi-ho",
@@ -110,10 +205,88 @@
       "quiet-ache"
     ],
     "whyItHits": "Overplayed? Maybe. But at 3 AM, a song this sure of one person is either a comfort or a wound.",
-    "youtubeId": "Ym4ukuweBOg",
+    "youtubeId": "81qmmlsIE3k",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "nadaan-parinde",
+    "title": "Nadaan Parinde",
+    "artist": "A. R. Rahman, Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "moods": [
+      "letting-go",
+      "betrayal-anger"
+    ],
+    "whyItHits": "'Foolish bird, come home.' For when you're angry at the world and also want to be held.",
+    "youtubeId": "ttIKsnxPrMY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tum-ho",
+    "title": "Tum Ho",
+    "artist": "Mohit Chauhan, Suzanne D'Mello",
+    "album": "Rockstar",
+    "year": 2011,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Almost a lullaby. The kind of love song that already sounds like a memory.",
+    "youtubeId": "VqFn3FvVjk4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "jo-bhi-main",
+    "title": "Jo Bhi Main",
+    "artist": "Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "moods": [
+      "3am-blues",
+      "betrayal-anger"
+    ],
+    "whyItHits": "About not finding the words — and being furious about it.",
+    "youtubeId": "d7S_gG48dVM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "phir-se-ud-chala",
+    "title": "Phir Se Ud Chala",
+    "artist": "Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Drifting, untethered, oddly free. A song for the first walk after the worst week.",
+    "youtubeId": "2mWaqsC3U7k",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "sadda-haq",
+    "title": "Sadda Haq",
+    "artist": "Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Pure release. Turn it up and let the anger have a place to go that isn't a text message.",
+    "youtubeId": "p9DQINKZxWE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "main-dhoondne-ko-zamaane-mein",
@@ -127,10 +300,26 @@
       "lonely"
     ],
     "whyItHits": "Searching the whole world for someone who was right there.",
-    "youtubeId": "e5TtS-j_y-k",
+    "youtubeId": "FIu4lel3S_o",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "tadap-tadap-ke",
+    "title": "Tadap Tadap Ke",
+    "artist": "KK",
+    "album": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ],
+    "whyItHits": "KK holds nothing back. A whole generation learned how to cry in a car from this one.",
+    "youtubeId": "H4YOLNHFx0I",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "naina",
@@ -143,11 +332,11 @@
       "letting-go"
     ],
     "whyItHits": "Not a romance song at all: the ache of disappointing someone, and of being disappointed.",
-    "youtubeId": "KzBa4ZKTVjE",
-    "featured": true,
+    "youtubeId": "yXbeYaVQ8JY",
+    "embedOk": true,
     "lang": "hindi",
     "genre": "film",
-    "embedOk": true
+    "featured": true
   },
   {
     "id": "kho-gaye-hum-kahan",
@@ -161,10 +350,57 @@
     ],
     "whyItHits": "Soft, sunlit, and somehow sadder for it. 'Where did we get lost?' asked without blame.",
     "youtubeId": "vt4jX0iRgCg",
-    "featured": true,
+    "embedOk": true,
     "lang": "hindi",
     "genre": "film",
-    "embedOk": true
+    "featured": true
+  },
+  {
+    "id": "kasoor",
+    "title": "Kasoor",
+    "artist": "Prateek Kuhad",
+    "album": "Single (Indie)",
+    "year": 2020,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Indie Hindi at its gentlest. Falling for someone while knowing it's probably your fault already.",
+    "youtubeId": "BmUe3-sfr7E",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "kadam",
+    "title": "Kadam",
+    "artist": "Prateek Kuhad",
+    "album": "cold/mess (Indie)",
+    "year": 2018,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "About walking away slowly. One step, then another.",
+    "youtubeId": "BaS4VfaR-E0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "alag-aasmaan",
+    "title": "Alag Aasmaan",
+    "artist": "Anuv Jain",
+    "album": "Single (Indie)",
+    "year": 2019,
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "whyItHits": "Two people under different skies. Sometimes love isn't the problem, life is.",
+    "youtubeId": "vA86QFrXoho",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
   },
   {
     "id": "baarishein",
@@ -177,10 +413,56 @@
       "nostalgia"
     ],
     "whyItHits": "Rain, memory, and a voice barely above a whisper. Made for headphones and a window.",
-    "youtubeId": "yG39Bggzwlo",
+    "youtubeId": "9tk6Ix6z3Ow",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
+  },
+  {
+    "id": "gul",
+    "title": "Gul",
+    "artist": "Anuv Jain",
+    "album": "Single (Indie)",
+    "year": 2020,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "A song that feels like holding a flower someone else gave you.",
+    "youtubeId": "SmaY7RfBgas",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "riha",
+    "title": "Riha",
+    "artist": "Anuv Jain",
+    "album": "Single (Indie)",
+    "year": 2020,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "'Riha' means set free. It's exactly as bittersweet as that sounds.",
+    "youtubeId": "9et5qzuzbQM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "husn",
+    "title": "Husn",
+    "artist": "Anuv Jain",
+    "album": "Single (Indie)",
+    "year": 2023,
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "whyItHits": "Wishing someone well in a life you're not part of. Devastatingly polite.",
+    "youtubeId": "gJLVTKhTnog",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
   },
   {
     "id": "ae-dil-hai-mushkil",
@@ -193,10 +475,10 @@
       "betrayal-anger"
     ],
     "whyItHits": "Big, bruised and cinematic. For when the heartbreak deserves a full orchestra.",
-    "youtubeId": "p69iXSTpx_4",
+    "youtubeId": "6FURuLYrR_Q",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "bulleya",
@@ -210,9 +492,9 @@
     ],
     "whyItHits": "Sufi fire. Restless and loud in exactly the way some nights need.",
     "youtubeId": "hXh35CtnSyU",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "judaai",
@@ -226,9 +508,9 @@
     ],
     "whyItHits": "Separation, sung like a slow ache in the chest.",
     "youtubeId": "MPHsYnA_STA",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "jeena-jeena",
@@ -240,10 +522,26 @@
       "nostalgia"
     ],
     "whyItHits": "A memory of the good part, held a little too tightly.",
-    "youtubeId": "zFdi834FiZ4",
+    "youtubeId": "ziTHTlmPdhQ",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "hamari-adhuri-kahani",
+    "title": "Hamari Adhuri Kahani",
+    "artist": "Arijit Singh",
+    "album": "Hamari Adhuri Kahani",
+    "year": 2015,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "'Our unfinished story.' Some stories just stop mid-sentence.",
+    "youtubeId": "IgYF-LjU-MI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "phir-bhi-tumko-chaahunga",
@@ -255,10 +553,26 @@
       "quiet-ache"
     ],
     "whyItHits": "'I'll love you anyway.' Stubborn devotion, for better or worse.",
-    "youtubeId": "JHz-mbDAvH8",
+    "youtubeId": "6-ZYY1pudI0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "muskurane",
+    "title": "Muskurane",
+    "artist": "Arijit Singh",
+    "album": "CityLights",
+    "year": 2014,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "The smile someone gave you, and how much it cost to lose.",
+    "youtubeId": "Zg33duf53-Y",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "soch-na-sake",
@@ -270,10 +584,42 @@
       "3am-blues"
     ],
     "whyItHits": "Missing someone so much you can't think straight.",
-    "youtubeId": "NFh5eEIbgaQ",
+    "youtubeId": "skPuv-EppEg",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "tera-yaar-hoon-main",
+    "title": "Tera Yaar Hoon Main",
+    "artist": "Arijit Singh",
+    "album": "Sonu Ke Titu Ki Sweety",
+    "year": 2018,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "A friendship song that sneaks up on you. For the people who stayed when the person left.",
+    "youtubeId": "EatzcaVJRMs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "aaoge-jab-tum",
+    "title": "Aaoge Jab Tum",
+    "artist": "Ustad Rashid Khan",
+    "album": "Jab We Met",
+    "year": 2007,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "Classical longing in a Bollywood film. Rashid Khan makes waiting sound sacred.",
+    "youtubeId": "WPwTPhFMm3k",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "yeh-dooriyan",
@@ -288,9 +634,9 @@
     ],
     "whyItHits": "Distance, sung by the voice that owns it.",
     "youtubeId": "yJqcJE2RL8E",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "lambiyaan-si-judaiyaan",
@@ -303,9 +649,87 @@
     ],
     "whyItHits": "Long separations, short nights. Arijit leaning all the way into it.",
     "youtubeId": "42qBXC4q4bA",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "kaise-hua",
+    "title": "Kaise Hua",
+    "artist": "Vishal Mishra",
+    "album": "Kabir Singh",
+    "year": 2019,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Remembering how it started, which is the hardest part to forget.",
+    "youtubeId": "yVuctV4uo3E",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "bekhayali",
+    "title": "Bekhayali",
+    "artist": "Sachet Tandon",
+    "album": "Kabir Singh",
+    "year": 2019,
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ],
+    "whyItHits": "Spiralling, loud and raw. For when you're not ready for gentle yet.",
+    "youtubeId": "Ps4aVpIESkc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tujhe-kitna-chahne-lage",
+    "title": "Tujhe Kitna Chahne Lage",
+    "artist": "Arijit Singh",
+    "album": "Kabir Singh",
+    "year": 2019,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "How much you loved someone, measured after they've gone.",
+    "youtubeId": "AgX2II9si7w",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "khamoshiyan",
+    "title": "Khamoshiyan",
+    "artist": "Arijit Singh",
+    "album": "Khamoshiyan",
+    "year": 2015,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "'Silences.' The loudest thing in an empty room.",
+    "youtubeId": "Mv3SZDP7QUo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "kabhi-alvida-naa-kehna",
+    "title": "Kabhi Alvida Naa Kehna",
+    "artist": "Sonu Nigam, Alka Yagnik",
+    "album": "Kabhi Alvida Naa Kehna",
+    "year": 2006,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "'Never say goodbye' — sung by people who know they'll have to.",
+    "youtubeId": "O8fIwHfZz2E",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "mitwa",
@@ -317,10 +741,72 @@
       "quiet-ache"
     ],
     "whyItHits": "Shafqat's voice makes restlessness sound almost holy.",
-    "youtubeId": "S-F_47Bvu8A",
+    "youtubeId": "ru_5PA8cwkE",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "tere-bina",
+    "title": "Tere Bina",
+    "artist": "A. R. Rahman, Chinmayi",
+    "album": "Guru",
+    "year": 2007,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Rahman's slow-burning ache. Life without someone, rendered in warm strings.",
+    "youtubeId": "9JDSGhhiOwI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "bheegi-bheegi",
+    "title": "Bheegi Bheegi",
+    "artist": "James",
+    "album": "Gangster",
+    "year": 2006,
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ],
+    "whyItHits": "Rock-ballad heartbreak with rain on the windows. Unapologetically dramatic.",
+    "youtubeId": "WeY9hdsmIaQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "ya-ali",
+    "title": "Ya Ali",
+    "artist": "Zubeen Garg",
+    "album": "Gangster",
+    "year": 2006,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "A prayer for someone you can't reach. Zubeen's voice cracks in the right places.",
+    "youtubeId": "pmHnlBqjpm0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tu-jaane-na",
+    "title": "Tu Jaane Na",
+    "artist": "Atif Aslam",
+    "album": "Ajab Prem Ki Ghazab Kahani",
+    "year": 2009,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "'You'll never know.' The anthem of every unspoken feeling.",
+    "youtubeId": "9Q6LHhD5Ufk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "kal-ho-naa-ho",
@@ -334,11 +820,11 @@
       "grief"
     ],
     "whyItHits": "Live it now, because tomorrow isn't promised. Sad and kind at once.",
-    "youtubeId": "g0eO74UmRBs",
-    "featured": true,
+    "youtubeId": "oq5Ocx_rEv8",
+    "embedOk": true,
     "lang": "hindi",
     "genre": "film",
-    "embedOk": true
+    "featured": true
   },
   {
     "id": "abhi-mujh-mein-kahin",
@@ -352,24 +838,180 @@
     ],
     "whyItHits": "Something in you still alive, still hoping. Sonu at his most fragile.",
     "youtubeId": "oWKgpB2zpgw",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
-    "id": "shayad",
-    "title": "Shayad",
-    "artist": "Arijit Singh",
-    "album": "Love Aaj Kal",
-    "year": 2020,
+    "id": "kyun-main-jaagoon",
+    "title": "Kyun Main Jaagoon",
+    "artist": "Shafqat Amanat Ali",
+    "album": "Patiala House",
+    "year": 2011,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "'Why do I stay awake?' The 3 AM question, answered with a slow build.",
+    "youtubeId": "lN1m7zLBbSU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tujhe-yaad-na-meri-aayee",
+    "title": "Tujhe Yaad Na Meri Aayee",
+    "artist": "Udit Narayan, Alka Yagnik, Manpreet Akhtar",
+    "album": "Kuch Kuch Hota Hai",
+    "year": 1998,
     "moods": [
       "nostalgia"
     ],
-    "whyItHits": "'Maybe.' The word that keeps you up at night.",
-    "youtubeId": "zxxT0y_RiFw",
+    "whyItHits": "'Didn't you miss me?' The 90s question every one of us asked.",
+    "youtubeId": "vzWWTX83C_Q",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "ae-ajnabi",
+    "title": "Ae Ajnabi",
+    "artist": "Udit Narayan, Mahalakshmi Iyer",
+    "album": "Dil Se",
+    "year": 1998,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "Calling out to a stranger who's somehow everything. Rahman at his most haunting.",
+    "youtubeId": "BVfrRhH1bw4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "khairiyat",
+    "title": "Khairiyat",
+    "artist": "Arijit Singh",
+    "album": "Chhichhore",
+    "year": 2019,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Asking 'how are you?' when you mean 'I miss you'.",
+    "youtubeId": "hoNb6HuNmU0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "thodi-jagah",
+    "title": "Thodi Jagah",
+    "artist": "Arijit Singh",
+    "album": "Marjaavaan",
+    "year": 2019,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Asking for a little room in someone's heart. Humble and heavy.",
+    "youtubeId": "a9fGonbPW5g",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "satranga",
+    "title": "Satranga",
+    "artist": "Arijit Singh",
+    "album": "Animal",
+    "year": 2023,
+    "moods": [
+      "quiet-ache",
+      "betrayal-anger"
+    ],
+    "whyItHits": "Love as a seven-coloured wound. Big, aching, beautiful.",
+    "youtubeId": "_Wv2iV8b0hA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "o-bedardeya",
+    "title": "O Bedardeya",
+    "artist": "Arijit Singh",
+    "album": "Tu Jhoothi Main Makkaar",
+    "year": 2023,
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ],
+    "whyItHits": "'O heartless one.' Polished pop with a broken centre.",
+    "youtubeId": "EdftT8GMU1U",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "pachtaoge",
+    "title": "Pachtaoge",
+    "artist": "Arijit Singh",
+    "album": "Single",
+    "year": 2019,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "'You'll regret it.' A breakup song with a spine.",
+    "youtubeId": "6W9pJwFLgCI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "kuch-is-tarah",
+    "title": "Kuch Is Tarah",
+    "artist": "Atif Aslam",
+    "album": "Doorie (Album)",
+    "year": 2006,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Early Atif, raw and pleading. Pure 2000s heartbreak.",
+    "youtubeId": "jjk-nmsXYhw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "tere-bin",
+    "title": "Tere Bin",
+    "artist": "Atif Aslam",
+    "album": "Bas Ek Pal",
+    "year": 2006,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Without you. Exactly that, nothing more.",
+    "youtubeId": "_Z9egExLt1A",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "aadat",
+    "title": "Aadat",
+    "artist": "Atif Aslam",
+    "album": "Kalyug",
+    "year": 2005,
+    "moods": [
+      "3am-blues",
+      "betrayal-anger"
+    ],
+    "whyItHits": "A habit you can't break, sung like a confession.",
+    "youtubeId": "tjsckg5t1k8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "o-sanam",
@@ -382,10 +1024,26 @@
       "homesick"
     ],
     "whyItHits": "Desert roads and a love that drifted. Lucky Ali's voice is pure nostalgia.",
-    "youtubeId": "o6nn78ctKLk",
+    "youtubeId": "dWqb-WqbGh8",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
+  },
+  {
+    "id": "aaoge-tum-kabhi",
+    "title": "Aaoge Tum Kabhi",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh (Indie)",
+    "year": 2015,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "Indie Hindi rock about waiting for someone you know won't come.",
+    "youtubeId": "hvKaPTmQBA8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
   },
   {
     "id": "choo-lo",
@@ -398,9 +1056,9 @@
     ],
     "whyItHits": "A plea to be reached. Guitars that sound like longing.",
     "youtubeId": "sFMRqxCexDk",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "kabhi-kabhi-mere-dil-mein",
@@ -412,10 +1070,10 @@
       "nostalgia"
     ],
     "whyItHits": "The original 'what could have been' song. Timeless for a reason.",
-    "youtubeId": "BVnz6oSupUM",
+    "youtubeId": "BB6KvXQx090",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "lag-ja-gale",
@@ -429,10 +1087,10 @@
     ],
     "whyItHits": "'Hold me close — this night may not come again.' Sixty years old and still undefeated.",
     "youtubeId": "3wAnXhoCBXQ",
-    "featured": true,
+    "embedOk": true,
     "lang": "hindi",
     "genre": "classic",
-    "embedOk": true
+    "featured": true
   },
   {
     "id": "tere-bina-zindagi-se-koi",
@@ -445,27 +1103,42 @@
       "quiet-ache"
     ],
     "whyItHits": "Two people who still love each other, admitting it's not enough.",
-    "youtubeId": "SzLTDjnJqFo",
+    "youtubeId": "hvdCetO1SCI",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
-    "id": "mera-jeevan-kora-kaagaz",
-    "title": "Mera Jeevan Kora Kaagaz",
+    "id": "mere-naina-sawan-bhadon",
+    "title": "Mere Naina Sawan Bhadon",
     "artist": "Kishore Kumar",
-    "album": "Kora Kagaz",
-    "year": 1974,
+    "album": "Mehbooba",
+    "year": 1976,
     "moods": [
-      "quiet-ache",
       "3am-blues",
-      "grief"
+      "nostalgia"
     ],
-    "whyItHits": "'My life, a blank page.' The emptiness after, sung with grace.",
-    "youtubeId": "hEzp7Hq4JjQ",
+    "whyItHits": "Eyes that still rain. A classical ache in a filmy frame.",
+    "youtubeId": "UWtO1m_LpUs",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "chingari-koi-bhadke",
+    "title": "Chingari Koi Bhadke",
+    "artist": "Kishore Kumar",
+    "album": "Amar Prem",
+    "year": 1972,
+    "moods": [
+      "betrayal-anger",
+      "quiet-ache"
+    ],
+    "whyItHits": "When the very thing that should heal you is what burns.",
+    "youtubeId": "8JXXtIoGnFw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
   },
   {
     "id": "tujhse-naraz-nahi-zindagi",
@@ -479,10 +1152,10 @@
       "grief"
     ],
     "whyItHits": "'I'm not angry with you, life. Just surprised.' The wisest heartbreak line in Hindi film.",
-    "youtubeId": "tHK7f4VpJ48",
+    "youtubeId": "GQLnC6ds44k",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "ek-pyar-ka-nagma-hai",
@@ -495,10 +1168,26 @@
       "letting-go"
     ],
     "whyItHits": "Life as a song that goes on, with or without us.",
-    "youtubeId": "DYfRjDlAiCM",
+    "youtubeId": "5qKJrxG2_Kc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "chupke-chupke-raat-din",
+    "title": "Chupke Chupke Raat Din",
+    "artist": "Ghulam Ali",
+    "album": "Nikaah",
+    "year": 1982,
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ],
+    "whyItHits": "Secret tears, stolen glances. The ghazal that taught a generation to miss someone beautifully.",
+    "youtubeId": "Ti0RaydqfCo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ghazal"
   },
   {
     "id": "aaj-din-chadheya",
@@ -511,10 +1200,72 @@
       "quiet-ache"
     ],
     "whyItHits": "Rahat's voice turns a sunrise into a prayer for someone who isn't there.",
-    "youtubeId": "lhx8YSbrI6A",
+    "youtubeId": "GAfEZ6Ov2cc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "luka-chuppi",
+    "title": "Luka Chuppi",
+    "artist": "A. R. Rahman, Lata Mangeshkar",
+    "album": "Rang De Basanti",
+    "year": 2006,
+    "moods": [
+      "quiet-ache",
+      "grief"
+    ],
+    "whyItHits": "A mother calling for a son who won't come back. Grief, beyond romance.",
+    "youtubeId": "FFpgYjL2aJo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tu-bin-bataye",
+    "title": "Tu Bin Bataye",
+    "artist": "Madhushree, Naresh Iyer",
+    "album": "Rang De Basanti",
+    "year": 2006,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Love that happened before anyone said it out loud.",
+    "youtubeId": "xhdMDR0PBlU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "zinda",
+    "title": "Zinda",
+    "artist": "Amit Trivedi",
+    "album": "Lootera",
+    "year": 2013,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Stubbornly alive. For the morning you decide to stay.",
+    "youtubeId": "cgHLvt0rxmM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "shikayatein",
+    "title": "Shikayatein",
+    "artist": "Mohan Kanan",
+    "album": "Lootera",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "betrayal-anger"
+    ],
+    "whyItHits": "Complaints you'll never actually send. Slow, smoky and hurt.",
+    "youtubeId": "eN5dP3BZALQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "sawaar-loon",
@@ -527,9 +1278,9 @@
     ],
     "whyItHits": "Old-world, wide-eyed love. Sweet in a way that hurts later.",
     "youtubeId": "QonHSiIwgxA",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "tum-tak",
@@ -541,10 +1292,10 @@
       "quiet-ache"
     ],
     "whyItHits": "Every road leading back to one person. Devotion with a dangerous edge.",
-    "youtubeId": "AGsn2ycFRqI",
+    "youtubeId": "_vFaCY9XaIQ",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "theher-ja",
@@ -557,10 +1308,10 @@
       "3am-blues"
     ],
     "whyItHits": "'Stay a little.' Sung to someone who can't hear you.",
-    "youtubeId": "XZhAJWI94hk",
+    "youtubeId": "_FnTuCPVWPE",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "manwaa",
@@ -574,9 +1325,9 @@
     ],
     "whyItHits": "A restless heart in a hospital corridor. Unbearably tender.",
     "youtubeId": "U9TSuPzN5T0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "mann-kasturi",
@@ -589,10 +1340,102 @@
       "quiet-ache"
     ],
     "whyItHits": "A seeker's song for when everything you held is gone.",
-    "youtubeId": "6Z-CpOkkUFo",
+    "youtubeId": "3C6mx8eebn0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "iktara",
+    "title": "Iktara",
+    "artist": "Kavita Seth",
+    "album": "Wake Up Sid",
+    "year": 2009,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "A single string and a lonely city. The perfect song for a long auto ride home.",
+    "youtubeId": "pdB7v1z8PJk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "dil-to-bachcha-hai",
+    "title": "Dil To Bachcha Hai",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "Ishqiya",
+    "year": 2010,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "The heart is still a child. Funny, wistful, a little embarrassed.",
+    "youtubeId": "_TJZaE0FkKs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "bol-do-na-zara",
+    "title": "Bol Do Na Zara",
+    "artist": "Armaan Malik",
+    "album": "Azhar",
+    "year": 2016,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "'Just say it.' The ache of waiting for three words.",
+    "youtubeId": "EpEraRui1pc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "aazaadiyan",
+    "title": "Aazaadiyan",
+    "artist": "Amit Trivedi",
+    "album": "Udaan",
+    "year": 2010,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Freedom as a feeling in your chest. For the day you finally breathe again.",
+    "youtubeId": "LnCXI4IOxn4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "maahi-ve",
+    "title": "Maahi Ve",
+    "artist": "A. R. Rahman",
+    "album": "Highway",
+    "year": 2014,
+    "moods": [
+      "letting-go",
+      "quiet-ache"
+    ],
+    "whyItHits": "Rahman's voice on an open road. Running away and coming home at the same time.",
+    "youtubeId": "S1aQhVUy_9g",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "main-tenu-samjhawan-ki",
+    "title": "Main Tenu Samjhawan Ki",
+    "artist": "Arijit Singh, Shreya Ghoshal",
+    "album": "Humpty Sharma Ki Dulhania",
+    "year": 2014,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "How do I explain it to you? A Punjabi lament, beautifully restrained.",
+    "youtubeId": "aSV6IX7MwdU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "tere-liye",
@@ -607,10 +1450,10 @@
     ],
     "whyItHits": "A love that waited twenty-two years. Old-fashioned patience as heartbreak.",
     "youtubeId": "jo6iAkSoraY",
-    "featured": true,
+    "embedOk": true,
     "lang": "hindi",
     "genre": "film",
-    "embedOk": true
+    "featured": true
   },
   {
     "id": "do-pal",
@@ -623,10 +1466,10 @@
       "nostalgia"
     ],
     "whyItHits": "Two moments together, a lifetime apart. The goodbye song of a generation.",
-    "youtubeId": "HPsxxBhv9kc",
+    "youtubeId": "dvRUnGYta0k",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "main-yahaan-hoon",
@@ -639,9 +1482,9 @@
     ],
     "whyItHits": "'I'm right here.' For when someone feels close and impossibly far.",
     "youtubeId": "m6Y8xEfyXTs",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "challa",
@@ -654,11 +1497,26 @@
       "burnt-out"
     ],
     "whyItHits": "A wanderer looking for himself. Folk wisdom with an electric guitar.",
-    "youtubeId": "9a4izd3Rvdw",
-    "featured": true,
+    "youtubeId": "dJkM9jMKQ3M",
+    "embedOk": true,
     "lang": "hindi",
     "genre": "film",
-    "embedOk": true
+    "featured": true
+  },
+  {
+    "id": "kuch-na-kaho",
+    "title": "Kuch Na Kaho",
+    "artist": "Kumar Sanu",
+    "album": "1942: A Love Story",
+    "year": 1994,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Say nothing. RD Burman's last great ache.",
+    "youtubeId": "1wc0o9lMjUU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "kuch-kuch-hota-hai",
@@ -670,10 +1528,41 @@
       "nostalgia"
     ],
     "whyItHits": "The title track of every 90s kid's first heartbreak.",
-    "youtubeId": "S9DsCP9Th7Y",
+    "youtubeId": "1QdbY4hEubw",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "kabhi-khushi-kabhie-gham",
+    "title": "Kabhi Khushi Kabhie Gham",
+    "artist": "Lata Mangeshkar",
+    "album": "Kabhi Khushi Kabhie Gham",
+    "year": 2001,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Family, distance and the ache of being far from home.",
+    "youtubeId": "2wn3RHVpfxE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "ranjha",
+    "title": "Ranjha",
+    "artist": "B Praak, Jasleen Royal",
+    "album": "Shershaah",
+    "year": 2021,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Folk longing in a modern war film. Quietly devastating.",
+    "youtubeId": "ZDjpGhiJtio",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "mann-bharryaa-2-0",
@@ -687,9 +1576,25 @@
     ],
     "whyItHits": "B Praak sounds like he's crying with you, not at you.",
     "youtubeId": "1poXN3jF3Bw",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "jo-tum-mere-ho",
+    "title": "Jo Tum Mere Ho",
+    "artist": "Anuv Jain",
+    "album": "Single (Indie)",
+    "year": 2024,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Soft, conditional hope. If only you were mine.",
+    "youtubeId": "ilNt2bikxDI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
   },
   {
     "id": "pehla-nasha",
@@ -701,10 +1606,25 @@
       "nostalgia"
     ],
     "whyItHits": "First love in slow motion. Unbearably nostalgic.",
-    "youtubeId": "iSUK1QoK9-E",
+    "youtubeId": "Ki41AKu0iHc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "tum-se-hi",
+    "title": "Tum Se Hi",
+    "artist": "Mohit Chauhan",
+    "album": "Jab We Met",
+    "year": 2007,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "All of it, because of you. A love song that becomes a memory.",
+    "youtubeId": "mt9xg0mmt28",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "phir-kabhi",
@@ -717,10 +1637,40 @@
       "quiet-ache"
     ],
     "whyItHits": "'Some other time.' The promise we make when we know it won't come.",
-    "youtubeId": "uA-9JmTcav8",
+    "youtubeId": "19nnjV93N0s",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "jab-tak",
+    "title": "Jab Tak",
+    "artist": "Armaan Malik",
+    "album": "M.S. Dhoni: The Untold Story",
+    "year": 2016,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Young, hopeful, a little shy. Bittersweet if you know the ending.",
+    "youtubeId": "2Ejac3hB184",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "hasi",
+    "title": "Hasi",
+    "artist": "Ami Mishra",
+    "album": "Hamari Adhuri Kahani",
+    "year": 2015,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "A smile that's trying very hard.",
+    "youtubeId": "66q2fmLWMCI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "sanam-teri-kasam",
@@ -733,10 +1683,118 @@
       "quiet-ache"
     ],
     "whyItHits": "Big, sad and unapologetic. The film found its audience years later, through songs like this.",
-    "youtubeId": "kRsYLmiowmQ",
+    "youtubeId": "rfiaZ-PX01o",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "galliyan",
+    "title": "Galliyan",
+    "artist": "Ankit Tiwari",
+    "album": "Ek Villain",
+    "year": 2014,
+    "moods": [
+      "3am-blues",
+      "nostalgia"
+    ],
+    "whyItHits": "Walking the lanes where someone used to be.",
+    "youtubeId": "FxAG_11PzCk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "banjaara",
+    "title": "Banjaara",
+    "artist": "Mohammed Irfan",
+    "album": "Ek Villain",
+    "year": 2014,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "A wanderer who finally wants to stay. Mohammed Irfan's voice is pure longing.",
+    "youtubeId": "0NFxcNheoLc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "sunn-raha-hai",
+    "title": "Sunn Raha Hai",
+    "artist": "Ankit Tiwari",
+    "album": "Aashiqui 2",
+    "year": 2013,
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ],
+    "whyItHits": "Raw, heavy, almost angry at love itself.",
+    "youtubeId": "tQL-gx7PeBc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "chahun-main-ya-naa",
+    "title": "Chahun Main Ya Naa",
+    "artist": "Arijit Singh, Palak Muchhal",
+    "album": "Aashiqui 2",
+    "year": 2013,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "The doubt before a big feeling. Gentle and uncertain.",
+    "youtubeId": "E9w2lAuVLsk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "milne-hai-mujhse-aayi",
+    "title": "Milne Hai Mujhse Aayi",
+    "artist": "Arijit Singh",
+    "album": "Aashiqui 2",
+    "year": 2013,
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ],
+    "whyItHits": "Arijit at full fury. For when sad turns into loud.",
+    "youtubeId": "GtPvCa3vvxA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "bhula-dena",
+    "title": "Bhula Dena",
+    "artist": "Mustafa Zahid",
+    "album": "Aashiqui 2",
+    "year": 2013,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "'Forget me.' A request that's also a kindness.",
+    "youtubeId": "II4CvWvgIsI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "darasal",
+    "title": "Darasal",
+    "artist": "Atif Aslam",
+    "album": "Raabta",
+    "year": 2017,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Atif's softness in a big-budget frame.",
+    "youtubeId": "uCMYzolEbO0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "mann-mera",
@@ -748,10 +1806,10 @@
       "nostalgia"
     ],
     "whyItHits": "Simple, catchy, and a little lost.",
-    "youtubeId": "SlHnlxDt2TQ",
+    "youtubeId": "1onhvVnL8B8",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "dil-ibaadat",
@@ -765,9 +1823,24 @@
     ],
     "whyItHits": "KK making devotion sound like heartbreak, which it usually is.",
     "youtubeId": "bCgBLKPE35Y",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "zara-sa",
+    "title": "Zara Sa",
+    "artist": "KK",
+    "album": "Jannat",
+    "year": 2008,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Every 2008 phone's ringtone, and every 2008 heartbreak.",
+    "youtubeId": "-PDFj1Lm7r0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "alvida",
@@ -780,10 +1853,102 @@
       "3am-blues"
     ],
     "whyItHits": "'Goodbye', sung over city rain. Pritam and KK at their most cinematic.",
-    "youtubeId": "h8YDX_8slxA",
+    "youtubeId": "dlBX5YKuanI",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "in-dino",
+    "title": "In Dino",
+    "artist": "Soham Chakraborty",
+    "album": "Life in a Metro",
+    "year": 2007,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "These days, those days. A song about not quite knowing what you feel.",
+    "youtubeId": "A-dQUZowYHQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "labon-ko",
+    "title": "Labon Ko",
+    "artist": "KK",
+    "album": "Bhool Bhulaiyaa",
+    "year": 2007,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "A slow, glowing love song with a cracked heart underneath.",
+    "youtubeId": "-FP2Cmc7zj4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "aankhon-mein-teri",
+    "title": "Aankhon Mein Teri",
+    "artist": "KK",
+    "album": "Om Shanti Om",
+    "year": 2007,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Love at first sight, remembered from afterwards.",
+    "youtubeId": "Ha4BUOcLQE4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "yaaron",
+    "title": "Yaaron",
+    "artist": "KK",
+    "album": "Rockford",
+    "year": 1999,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "The friendship anthem. For the people who held you up when love didn't.",
+    "youtubeId": "LCfvYo3ILG0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tu-hi-meri-shab-hai",
+    "title": "Tu Hi Meri Shab Hai",
+    "artist": "KK",
+    "album": "Gangster",
+    "year": 2006,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "'You are my night.' Made for 3 AM.",
+    "youtubeId": "mWBvudKcByg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "beete-lamhe",
+    "title": "Beete Lamhe",
+    "artist": "KK",
+    "album": "The Train",
+    "year": 2007,
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ],
+    "whyItHits": "Moments gone by, replayed on loop.",
+    "youtubeId": "UlacMvx_VYk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "khuda-jaane",
@@ -796,10 +1961,26 @@
       "lonely"
     ],
     "whyItHits": "God knows. A love song that already sounds like a memory.",
-    "youtubeId": "cmMiyZaSELo",
+    "youtubeId": "5e25BAAjoY4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "tu-hi-re",
+    "title": "Tu Hi Re",
+    "artist": "Hariharan, Kavita Krishnamurthy",
+    "album": "Bombay",
+    "year": 1995,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "Hariharan calling out across the sea. Rahman's ache at its purest.",
+    "youtubeId": "V9mN0qBgEzQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "saathiya",
@@ -812,9 +1993,9 @@
     ],
     "whyItHits": "Young love before life gets complicated.",
     "youtubeId": "eMA6GHTQ4WA",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "o-re-piya",
@@ -828,9 +2009,24 @@
     ],
     "whyItHits": "Rahat soaring. Choosing love over everything, and paying for it.",
     "youtubeId": "iv7lcUkFVSc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "teri-meri",
+    "title": "Teri Meri",
+    "artist": "Rahat Fateh Ali Khan, Shreya Ghoshal",
+    "album": "Bodyguard",
+    "year": 2011,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Two voices, one long sigh.",
+    "youtubeId": "KjFofSnbjGQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "jag-ghoomeya",
@@ -844,9 +2040,117 @@
     ],
     "whyItHits": "Seen the world, and nothing like you.",
     "youtubeId": "t10sQb0Zmjs",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "zaroori-tha",
+    "title": "Zaroori Tha",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "Back 2 Love",
+    "year": 2014,
+    "moods": [
+      "betrayal-anger",
+      "quiet-ache"
+    ],
+    "whyItHits": "'Was it necessary?' The question every leaving leaves behind.",
+    "youtubeId": "5TR9gfqvJLM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "tum-jo-aaye",
+    "title": "Tum Jo Aaye",
+    "artist": "Rahat Fateh Ali Khan, Tulsi Kumar",
+    "album": "Once Upon a Time in Mumbaai",
+    "year": 2010,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Love arriving like weather.",
+    "youtubeId": "y2O44HDZWws",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "sajda",
+    "title": "Sajda",
+    "artist": "Rahat Fateh Ali Khan, Richa Sharma, Shankar Mahadevan",
+    "album": "My Name Is Khan",
+    "year": 2010,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "A qawwali of devotion, sung like a vow.",
+    "youtubeId": "3rPEWcY6Oww",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "kaun-hai-jo-sapno-mein-aaya",
+    "title": "Kaun Hai Jo Sapno Mein Aaya",
+    "artist": "Sonu Nigam",
+    "album": "Kaun Hai Jo Sapno Mein Aaya",
+    "year": 2004,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Pure early-2000s yearning.",
+    "youtubeId": "2Aq2bKhgUfE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tera-hone-laga-hoon",
+    "title": "Tera Hone Laga Hoon",
+    "artist": "Atif Aslam, Alisha Chinai",
+    "album": "Ajab Prem Ki Ghazab Kahani",
+    "year": 2009,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Falling slowly, sung softly.",
+    "youtubeId": "useznoRhrWU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "main-rahoon-ya-na-rahoon",
+    "title": "Main Rahoon Ya Na Rahoon",
+    "artist": "Armaan Malik",
+    "album": "Single",
+    "year": 2015,
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "whyItHits": "Whether I stay or not. A song about being remembered.",
+    "youtubeId": "Dp6lbdoprZ0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "tera-ban-jaunga",
+    "title": "Tera Ban Jaunga",
+    "artist": "Akhil Sachdeva, Tulsi Kumar",
+    "album": "Kabir Singh",
+    "year": 2019,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "A promise made gently.",
+    "youtubeId": "gExKe-6Nt8U",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "kesariya",
@@ -858,25 +2162,25 @@
       "nostalgia"
     ],
     "whyItHits": "Warm, golden, and the start of a story.",
-    "youtubeId": "jcV4YKfeOMI",
+    "youtubeId": "g6fnFALEseI",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
-    "id": "apna-bana-le",
-    "title": "Apna Bana Le",
-    "artist": "Arijit Singh",
-    "album": "Bhediya",
-    "year": 2022,
+    "id": "heeriye",
+    "title": "Heeriye",
+    "artist": "Arijit Singh, Jasleen Royal",
+    "album": "Single",
+    "year": 2023,
     "moods": [
-      "quiet-ache"
+      "nostalgia"
     ],
-    "whyItHits": "'Make me yours.' Arijit asking softly.",
-    "youtubeId": "ElZfdU54Cp8",
+    "whyItHits": "Light and lovely, with a little ache in the hook.",
+    "youtubeId": "RLzC55ai0eo",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "raataan-lambiyan",
@@ -889,10 +2193,10 @@
       "nostalgia"
     ],
     "whyItHits": "Long nights spent thinking of one person.",
-    "youtubeId": "3EJGAKPifNs",
+    "youtubeId": "gvyUuxdRdR4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "hawayein",
@@ -906,9 +2210,9 @@
     ],
     "whyItHits": "Wind that carries you somewhere you didn't plan.",
     "youtubeId": "cs1e0fRyI18",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "safar",
@@ -921,10 +2225,40 @@
       "burnt-out"
     ],
     "whyItHits": "A song for the one who never stays put.",
-    "youtubeId": "Qn_7vrUpHj0",
+    "youtubeId": "npao6yCXcGs",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "ilahi",
+    "title": "Ilahi",
+    "artist": "Arijit Singh",
+    "album": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Run, roam, don't look back. For the restless kind of healing.",
+    "youtubeId": "fdubeMFwuGs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "agar-tum-mil-jao",
+    "title": "Agar Tum Mil Jao",
+    "artist": "Shreya Ghoshal",
+    "album": "Zeher",
+    "year": 2005,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "'If I could have you…' Shreya at her most wistful.",
+    "youtubeId": "2E2WA8_teMY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "kabhi-jo-baadal-barse",
@@ -936,10 +2270,40 @@
       "3am-blues"
     ],
     "whyItHits": "Rain, longing, and Arijit holding the long notes.",
-    "youtubeId": "-tJ3VwhseBo",
+    "youtubeId": "YIzjWBa0-eI",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "kaise-mujhe",
+    "title": "Kaise Mujhe",
+    "artist": "Benny Dayal, Shreya Ghoshal",
+    "album": "Ghajini",
+    "year": 2008,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Soft, sunny love made sad by what follows.",
+    "youtubeId": "OJVKIvKFmWk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "guzarish",
+    "title": "Guzarish",
+    "artist": "Javed Ali, Sonu Nigam",
+    "album": "Ghajini",
+    "year": 2008,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "A request, a hope, a quiet plea.",
+    "youtubeId": "ztPa6vkM-yY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "behti-hawa-sa-tha-woh",
@@ -951,41 +2315,25 @@
       "nostalgia"
     ],
     "whyItHits": "For the friend who left and took a piece of you along.",
-    "youtubeId": "ewvddSUEONQ",
+    "youtubeId": "WDoGJHP46b0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
-    "id": "luka-chuppi",
-    "title": "Luka Chuppi",
-    "artist": "A. R. Rahman, Lata Mangeshkar",
-    "album": "Rang De Basanti",
-    "year": 2006,
+    "id": "tu-jo-mila",
+    "title": "Tu Jo Mila",
+    "artist": "KK",
+    "album": "Bajrangi Bhaijaan",
+    "year": 2015,
     "moods": [
-      "quiet-ache",
-      "grief"
+      "nostalgia"
     ],
-    "whyItHits": "Hide and seek with someone who won't come back.",
-    "youtubeId": "_nWct7I0DnI",
+    "whyItHits": "KK's late-career warmth. Gratitude that sounds like goodbye.",
+    "youtubeId": "6DCOjq0omBc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
-  },
-  {
-    "id": "yaariyan",
-    "title": "Yaariyan",
-    "artist": "Arijit Singh, Shilpa Rao",
-    "album": "Cocktail",
-    "year": 2012,
-    "moods": [
-      "quiet-ache"
-    ],
-    "whyItHits": "Friendship that tips into something harder.",
-    "youtubeId": "RIGTU4yWLd0",
-    "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "tumhi-ho-bandhu",
@@ -997,10 +2345,25 @@
       "letting-go"
     ],
     "whyItHits": "Dance it out.",
-    "youtubeId": "fyno2GRGgVg",
+    "youtubeId": "o1RducJbUdc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "kabhi-kabhi-aditi",
+    "title": "Kabhi Kabhi Aditi",
+    "artist": "Rashid Ali",
+    "album": "Jaane Tu… Ya Jaane Na",
+    "year": 2008,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "A friend's song for the day it all feels too much. It'll be okay.",
+    "youtubeId": "HIbzXaBdwZw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "pehli-baar",
@@ -1012,10 +2375,10 @@
       "nostalgia"
     ],
     "whyItHits": "First feelings, pure and dangerous.",
-    "youtubeId": "Kku84WTtcDo",
+    "youtubeId": "DAzqrQxlXTs",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "tum-mile-dil-khile",
@@ -1028,9 +2391,24 @@
     ],
     "whyItHits": "Kumar Sanu, the voice of a whole decade's longing.",
     "youtubeId": "nqTS7ngviwQ",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "dheere-dheere-se",
+    "title": "Dheere Dheere Se",
+    "artist": "Kumar Sanu, Anuradha Paudwal",
+    "album": "Aashiqui",
+    "year": 1990,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "The original Aashiqui ache.",
+    "youtubeId": "Mcs2xEZ6K8o",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "ghoonghat-ki-aad-se",
@@ -1043,9 +2421,9 @@
     ],
     "whyItHits": "A 90s love song you know every word of.",
     "youtubeId": "cBw4H6Dx4vc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "jaadu-teri-nazar",
@@ -1058,10 +2436,10 @@
       "nostalgia"
     ],
     "whyItHits": "Obsession dressed as romance. Unsettling, unforgettable.",
-    "youtubeId": "n_oP9Onj0r0",
+    "youtubeId": "0gQac02yxjw",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "tujhe-dekha-to",
@@ -1073,10 +2451,40 @@
       "nostalgia"
     ],
     "whyItHits": "Mustard fields and a love that waited. Maximum nostalgia.",
-    "youtubeId": "A-TsKDZPnJs",
+    "youtubeId": "EYA-aTnbKIQ",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "chaand-chhupa-badal-mein",
+    "title": "Chaand Chhupa Badal Mein",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "album": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "A rooftop, a moon, and love that won't get to stay.",
+    "youtubeId": "2knQOXevwKE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "aankhon-ki-gustakhiyan",
+    "title": "Aankhon Ki Gustakhiyan",
+    "artist": "Kumar Sanu, Kavita Krishnamurthy",
+    "album": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Glances that say too much.",
+    "youtubeId": "7k5gM4ClRRo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "suraj-hua-maddham",
@@ -1089,9 +2497,71 @@
     ],
     "whyItHits": "Sunset romance at its grandest.",
     "youtubeId": "L0zKs8i7Nc8",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
+  },
+  {
+    "id": "tere-naam",
+    "title": "Tere Naam",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "album": "Tere Naam",
+    "year": 2003,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "Devotion to the point of losing yourself.",
+    "youtubeId": "OMoU0Pfibc4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "o-jaana",
+    "title": "O Jaana",
+    "artist": "Udit Narayan, Alka Yagnik",
+    "album": "Tere Naam",
+    "year": 2003,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Love that won't take no for an answer.",
+    "youtubeId": "0pehqPZuB8A",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "ishq-bina",
+    "title": "Ishq Bina",
+    "artist": "Anuradha Sriram, A. R. Rahman, Sonu Nigam",
+    "album": "Taal",
+    "year": 1999,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "What is life without love? Rahman asks grandly.",
+    "youtubeId": "XG2RLhSIOLg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "nahin-saamne",
+    "title": "Nahin Saamne",
+    "artist": "Hariharan, Sukhwinder Singh",
+    "album": "Taal",
+    "year": 1999,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "Not in front of me, yet everywhere. Hariharan's ghazal-soaked longing.",
+    "youtubeId": "0JlcMt3l3dY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
   },
   {
     "id": "ajeeb-dastan-hai-yeh",
@@ -1104,10 +2574,10 @@
       "nostalgia"
     ],
     "whyItHits": "A strange tale: where it begins, where it ends, nobody knows.",
-    "youtubeId": "AU-hut9lGQ4",
+    "youtubeId": "AemLCefp5e4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "aap-ki-nazron-ne-samjha",
@@ -1119,10 +2589,10 @@
       "nostalgia"
     ],
     "whyItHits": "Madan Mohan's melody, Lata's grace. Timeless longing.",
-    "youtubeId": "BxG6VqAV01Y",
+    "youtubeId": "HZMVJNtn4k0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "tere-mere-milan-ki-yeh-raina",
@@ -1134,25 +2604,56 @@
       "nostalgia"
     ],
     "whyItHits": "A marriage of two singers, before ego got in.",
-    "youtubeId": "Oycdd-Ou8OE",
+    "youtubeId": "8UX-RhYBnu4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
-    "id": "aaj-phir-jeene-ki-tamanna-hai",
-    "title": "Aaj Phir Jeene Ki Tamanna Hai",
-    "artist": "Lata Mangeshkar",
+    "id": "din-dhal-jaye",
+    "title": "Din Dhal Jaye",
+    "artist": "Mohammed Rafi",
     "album": "Guide",
     "year": 1965,
     "moods": [
-      "letting-go"
+      "3am-blues",
+      "quiet-ache"
     ],
-    "whyItHits": "The joy of walking out of a cage. Freedom after a bad relationship.",
-    "youtubeId": "RHYdkkBbEVQ",
+    "whyItHits": "The day ends, the night passes, and you still haven't come.",
+    "youtubeId": "DPlCYSIXh5s",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "kya-se-kya-ho-gaya",
+    "title": "Kya Se Kya Ho Gaya",
+    "artist": "Mohammed Rafi",
+    "album": "Guide",
+    "year": 1965,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "What it all became. Rafi's wounded disbelief.",
+    "youtubeId": "1Gn0fsXVjGA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
+  },
+  {
+    "id": "yeh-duniya-agar-mil-bhi-jaye",
+    "title": "Yeh Duniya Agar Mil Bhi Jaye",
+    "artist": "Mohammed Rafi",
+    "album": "Pyaasa",
+    "year": 1957,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Even if I had the whole world, what then? Sahir's bitterest lines.",
+    "youtubeId": "vZPawv6TmEA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
   },
   {
     "id": "jaane-woh-kaise-log-the",
@@ -1166,9 +2667,25 @@
     ],
     "whyItHits": "Who were those people who found love? I only found sorrow.",
     "youtubeId": "DgoxkTjYDpQ",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "waqt-ne-kiya-kya-haseen-sitam",
+    "title": "Waqt Ne Kiya Kya Haseen Sitam",
+    "artist": "Geeta Dutt",
+    "album": "Kaagaz Ke Phool",
+    "year": 1959,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Time's beautiful cruelty. Possibly the saddest song in Hindi cinema.",
+    "youtubeId": "69vc3ov_gOU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
   },
   {
     "id": "dil-dhoondta-hai",
@@ -1181,28 +2698,56 @@
       "homesick"
     ],
     "whyItHits": "The heart looks for those idle days again.",
-    "youtubeId": "2RL0XVbs3Us",
+    "youtubeId": "8UvPlvgvW8k",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
-    "id": "kahin-door-jab-din-dhal-jaaye",
-    "title": "Kahin Door Jab Din Dhal Jaaye",
-    "artist": "Mukesh",
-    "album": "Anand",
-    "year": 1971,
+    "id": "aanewala-pal-janewala-hai",
+    "title": "Aanewala Pal Janewala Hai",
+    "artist": "Kishore Kumar",
+    "album": "Gol Maal",
+    "year": 1979,
     "moods": [
-      "3am-blues",
-      "quiet-ache",
-      "grief",
-      "lonely"
+      "nostalgia",
+      "letting-go"
     ],
-    "whyItHits": "Dusk, loneliness, and someone's memory sitting quietly in the room.",
-    "youtubeId": "6N4a-qPs6C0",
+    "whyItHits": "This moment is already leaving. Live it.",
+    "youtubeId": "PikjQIbbBtE",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "o-saathi-re",
+    "title": "O Saathi Re",
+    "artist": "Kishore Kumar",
+    "album": "Muqaddar Ka Sikandar",
+    "year": 1978,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Kishore's ache for the companion life took away.",
+    "youtubeId": "dsAmdQ-AiNk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
+  },
+  {
+    "id": "phoolon-ke-rang-se",
+    "title": "Phoolon Ke Rang Se",
+    "artist": "Kishore Kumar",
+    "album": "Prem Pujari",
+    "year": 1970,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Writing love letters with the colours of flowers.",
+    "youtubeId": "mZRJfQluJTM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
   },
   {
     "id": "zindagi-kaisi-hai-paheli",
@@ -1216,10 +2761,10 @@
       "burnt-out"
     ],
     "whyItHits": "Life is a riddle — sometimes it makes you cry, sometimes laugh.",
-    "youtubeId": "h0kD1NvMS-k",
+    "youtubeId": "02SOs2aPpEo",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "ek-akela-is-shaher-mein",
@@ -1234,9 +2779,9 @@
     ],
     "whyItHits": "Alone in this city, looking for a home. The original big-city blues.",
     "youtubeId": "EpbjO-Qdfuc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "do-deewane-shahar-mein",
@@ -1250,9 +2795,9 @@
     ],
     "whyItHits": "Two dreamers in a big city, looking for a small place of their own.",
     "youtubeId": "tLC8YVxqnVU",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "naam-gum-jaayega",
@@ -1265,10 +2810,10 @@
       "grief"
     ],
     "whyItHits": "My name will be lost; my voice will be my identity. Gulzar at his finest.",
-    "youtubeId": "YY8AGoK9MsQ",
+    "youtubeId": "OlgMlK7dvgM",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "yeh-shaam-mastani",
@@ -1281,9 +2826,24 @@
     ],
     "whyItHits": "An evening that pulls you along.",
     "youtubeId": "tNrpDUn9vxI",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "pal-pal-dil-ke-paas",
+    "title": "Pal Pal Dil Ke Paas",
+    "artist": "Kishore Kumar",
+    "album": "Blackmail",
+    "year": 1973,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "You stay close to the heart, every moment.",
+    "youtubeId": "QhKWBuJU_jY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
   },
   {
     "id": "hum-dono-do-premi",
@@ -1296,9 +2856,9 @@
     ],
     "whyItHits": "Train songs and young love.",
     "youtubeId": "tBgquvIYD-I",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "mere-sapnon-ki-rani",
@@ -1310,10 +2870,10 @@
       "nostalgia"
     ],
     "whyItHits": "Pure joy, from before any heartbreak.",
-    "youtubeId": "RVeLrwoB_xw",
+    "youtubeId": "Nw7lcCNSYy8",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "roop-tera-mastana",
@@ -1326,9 +2886,9 @@
     ],
     "whyItHits": "A rainy-night classic.",
     "youtubeId": "TgMqJQ_6ToI",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "kora-kagaz-tha-yeh-man-mera",
@@ -1340,10 +2900,41 @@
       "nostalgia"
     ],
     "whyItHits": "My heart was blank paper — you wrote on it.",
-    "youtubeId": "TnLnqmiOx4g",
+    "youtubeId": "OKHH4Tfssg8",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "chalte-chalte",
+    "title": "Chalte Chalte",
+    "artist": "Kishore Kumar",
+    "album": "Chalte Chalte",
+    "year": 1976,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Don't say goodbye while walking away.",
+    "youtubeId": "--BZTN079aA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
+  },
+  {
+    "id": "kabhi-bekasi-ne-mara",
+    "title": "Kabhi Bekasi Ne Mara",
+    "artist": "Kishore Kumar",
+    "album": "Alag Alag",
+    "year": 1985,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "Sometimes helplessness, sometimes loneliness. A late-career Kishore wound.",
+    "youtubeId": "hXs6fnJ2UDs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
   },
   {
     "id": "jeena-yahan-marna-yahan",
@@ -1356,9 +2947,9 @@
     ],
     "whyItHits": "The clown's farewell. Life goes on, here.",
     "youtubeId": "2pZOrXeWhTQ",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "kisi-ki-muskurahaton-pe",
@@ -1370,10 +2961,10 @@
       "letting-go"
     ],
     "whyItHits": "Live for someone else's smile. Old wisdom.",
-    "youtubeId": "69pPYkGiEAQ",
+    "youtubeId": "dw8lGSo6_2U",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "dost-dost-na-raha",
@@ -1386,9 +2977,25 @@
     ],
     "whyItHits": "The friend is no longer a friend, love no longer love.",
     "youtubeId": "hKA_yHqnHK0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "mere-mehboob-qayamat-hogi",
+    "title": "Mere Mehboob Qayamat Hogi",
+    "artist": "Kishore Kumar",
+    "album": "Mr. X in Bombay",
+    "year": 1964,
+    "moods": [
+      "betrayal-anger",
+      "quiet-ache"
+    ],
+    "whyItHits": "My love, if you leave, the world will end.",
+    "youtubeId": "zUANbDijWfA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
   },
   {
     "id": "abhi-na-jao-chhod-kar",
@@ -1400,10 +3007,10 @@
       "nostalgia"
     ],
     "whyItHits": "Don't go yet. The heart isn't full.",
-    "youtubeId": "oDfK3RfSlKk",
+    "youtubeId": "Lh9KKQB-n3Y",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "teri-aankhon-ke-siva",
@@ -1415,10 +3022,10 @@
       "nostalgia"
     ],
     "whyItHits": "Nothing in the world but your eyes.",
-    "youtubeId": "hD6pJW-CX0E",
+    "youtubeId": "LeKLcLXdsxY",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "chaudhvin-ka-chand",
@@ -1430,10 +3037,10 @@
       "nostalgia"
     ],
     "whyItHits": "Moonlit devotion, black and white.",
-    "youtubeId": "3z8yyUkDO-Y",
+    "youtubeId": "uEgnjhIK9sc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
   },
   {
     "id": "mujhe-teri-mohabbat-ka-sahara",
@@ -1445,10 +3052,25 @@
       "nostalgia"
     ],
     "whyItHits": "Leaning on love.",
-    "youtubeId": "Qv1idZity_c",
+    "youtubeId": "L50jhwsjKRE",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "woh-kaagaz-ki-kashti",
+    "title": "Woh Kaagaz Ki Kashti",
+    "artist": "Jagjit Singh",
+    "album": "Non-film ghazal",
+    "year": 1982,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Give back my paper boats and rainy afternoons. Childhood as heartbreak.",
+    "youtubeId": "xEdAiJiwkDE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ghazal"
   },
   {
     "id": "kal-chaudhvin-ki-raat-thi",
@@ -1461,9 +3083,9 @@
     ],
     "whyItHits": "Last night was full moon, and everyone talked of you.",
     "youtubeId": "JzaVoULkZNM",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
   },
   {
     "id": "baat-niklegi-toh-phir",
@@ -1475,10 +3097,10 @@
       "quiet-ache"
     ],
     "whyItHits": "If the matter comes up, it'll travel far. Love that can't be spoken of.",
-    "youtubeId": "4g0EDT4TY4w",
+    "youtubeId": "IhFimj8IsmU",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
   },
   {
     "id": "hazaron-khwahishen-aisi",
@@ -1492,9 +3114,9 @@
     ],
     "whyItHits": "Ghalib: a thousand desires, each worth dying for.",
     "youtubeId": "Y3sjcbtr6U0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
   },
   {
     "id": "patta-patta-boota-boota",
@@ -1506,10 +3128,10 @@
       "quiet-ache"
     ],
     "whyItHits": "Every leaf knows my state; only the flower doesn't.",
-    "youtubeId": "gYKIMnZXl5E",
+    "youtubeId": "R6g_PVmA7xc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
   },
   {
     "id": "sarakti-jaaye-hai-rukh-se-naqab",
@@ -1521,10 +3143,25 @@
       "nostalgia"
     ],
     "whyItHits": "A veil slipping slowly. Jagjit's unhurried romance.",
-    "youtubeId": "vukyvBndFR8",
+    "youtubeId": "-VfICzmowbE",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
+  },
+  {
+    "id": "tum-ko-dekha-to-yeh-khayal-aaya",
+    "title": "Tum Ko Dekha To Yeh Khayal Aaya",
+    "artist": "Jagjit Singh, Chitra Singh",
+    "album": "Saath Saath",
+    "year": 1982,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Tender and unhurried.",
+    "youtubeId": "6a9ky0LJ7BY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ghazal"
   },
   {
     "id": "ranjish-hi-sahi",
@@ -1537,10 +3174,10 @@
       "betrayal-anger"
     ],
     "whyItHits": "Come, even if it's to hurt me again. The ghazal of ghazals.",
-    "youtubeId": "Xc6uwbXpmUY",
+    "youtubeId": "8S2BB8buHug",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
   },
   {
     "id": "aaj-jaane-ki-zid-na-karo",
@@ -1553,10 +3190,10 @@
       "quiet-ache"
     ],
     "whyItHits": "Don't insist on leaving tonight.",
-    "youtubeId": "KDJL2FyRDeA",
+    "youtubeId": "C3hOqtRQ9bs",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "coke",
-    "embedOk": true
+    "genre": "coke"
   },
   {
     "id": "hungama-hai-kyon-barpa",
@@ -1569,9 +3206,24 @@
     ],
     "whyItHits": "Why the fuss? I only had a little wine. Ghalib's shrug.",
     "youtubeId": "xQsMn1kmJs4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
+  },
+  {
+    "id": "dil-mein-ek-lehar-si-uthi-hai",
+    "title": "Dil Mein Ek Lehar Si Uthi Hai",
+    "artist": "Ghulam Ali",
+    "album": "Non-film ghazal",
+    "year": 1980,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "A wave rises in the heart today.",
+    "youtubeId": "iiWOSR_2hPs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ghazal"
   },
   {
     "id": "tumhe-dillagi-bhool-jaani-padegi",
@@ -1585,9 +3237,9 @@
     ],
     "whyItHits": "You'll have to forget your playful love. Nusrat's thunderous heartbreak.",
     "youtubeId": "h7aWwlIz05Y",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
   },
   {
     "id": "afreen-afreen",
@@ -1600,9 +3252,24 @@
     ],
     "whyItHits": "Praise for a beauty that leaves you speechless.",
     "youtubeId": "-sc_Qj0gTyc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "ghazal",
-    "embedOk": true
+    "genre": "ghazal"
+  },
+  {
+    "id": "kinna-sohna",
+    "title": "Kinna Sohna",
+    "artist": "Nusrat Fateh Ali Khan",
+    "album": "Non-film qawwali",
+    "year": 1990,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "How beautiful you are. Devotion as an ache.",
+    "youtubeId": "VZnbMjKXWTY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ghazal"
   },
   {
     "id": "kuch-toh-log-kahenge",
@@ -1614,10 +3281,41 @@
       "letting-go"
     ],
     "whyItHits": "People will talk; let them.",
-    "youtubeId": "U_pAq1lUaPg",
+    "youtubeId": "QRPY7so1610",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "classic",
-    "embedOk": true
+    "genre": "classic"
+  },
+  {
+    "id": "afreen-afreen-rahat-fateh-ali-khan",
+    "title": "Afreen Afreen",
+    "artist": "Rahat Fateh Ali Khan, Momina Mustehsan",
+    "album": "Coke Studio Season 9",
+    "year": 2016,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "The modern Coke Studio take, soaring and soft.",
+    "youtubeId": "SMlGGRAB3Hc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke"
+  },
+  {
+    "id": "pasoori",
+    "title": "Pasoori",
+    "artist": "Ali Sethi, Shae Gill",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ],
+    "whyItHits": "Love across a border, a fight with fate set to a dance beat.",
+    "youtubeId": "5Eqb_-j3FDA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke"
   },
   {
     "id": "kana-yaari",
@@ -1630,10 +3328,25 @@
       "homesick"
     ],
     "whyItHits": "A Balochi lament that crossed every border.",
-    "youtubeId": "zQDAi8tI-cU",
+    "youtubeId": "lssqkQOP7Rs",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "coke",
-    "embedOk": true
+    "genre": "coke"
+  },
+  {
+    "id": "tu-jhoom",
+    "title": "Tu Jhoom",
+    "artist": "Abida Parveen, Naseebo Lal",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Two legendary voices telling you to sway through it.",
+    "youtubeId": "7D4vNcK6D38",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke"
   },
   {
     "id": "tajdar-e-haram",
@@ -1646,10 +3359,10 @@
       "burnt-out"
     ],
     "whyItHits": "Not a love song — a prayer. Calming in a way few songs are.",
-    "youtubeId": "a18py61_F_w",
+    "youtubeId": "qmBW9-fUvag",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "coke",
-    "embedOk": true
+    "genre": "coke"
   },
   {
     "id": "aaqa",
@@ -1662,10 +3375,10 @@
       "burnt-out"
     ],
     "whyItHits": "Abida Parveen's voice is a place to rest.",
-    "youtubeId": "LekqDjknArc",
+    "youtubeId": "YDtWSjIekMk",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "coke",
-    "embedOk": true
+    "genre": "coke"
   },
   {
     "id": "chaap-tilak",
@@ -1677,25 +3390,10 @@
       "nostalgia"
     ],
     "whyItHits": "Amir Khusrau's devotion, sung by two giants.",
-    "youtubeId": "7SDrjwtfKMk",
+    "youtubeId": "4xwFZyrdyi0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "coke",
-    "embedOk": true
-  },
-  {
-    "id": "laal-meri-pat",
-    "title": "Laal Meri Pat",
-    "artist": "Quratulain Balouch",
-    "album": "Coke Studio Season 10",
-    "year": 2017,
-    "moods": [
-      "letting-go"
-    ],
-    "whyItHits": "Surrender, in the most powerful voice alive.",
-    "youtubeId": "eoz9gr9QYes",
-    "lang": "hindi",
-    "genre": "coke",
-    "embedOk": true
+    "genre": "coke"
   },
   {
     "id": "chandni-raat",
@@ -1709,9 +3407,9 @@
     ],
     "whyItHits": "Moonlit night. Ali Sethi's voice like silk on a wound.",
     "youtubeId": "5NosYGbaOio",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "duur",
@@ -1725,9 +3423,9 @@
     ],
     "whyItHits": "Pakistani pop-rock about distance.",
     "youtubeId": "NgEQL8UOAG4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "tu-hai-kahan",
@@ -1741,10 +3439,10 @@
       "lonely"
     ],
     "whyItHits": "Where are you? A viral, aching question.",
-    "youtubeId": "AX6OrbgS8lI",
+    "youtubeId": "A7NDb0iDZd0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "kahani-suno-2-0",
@@ -1758,10 +3456,10 @@
       "homesick"
     ],
     "whyItHits": "'Listen to my story.' Quiet, tender, everywhere.",
-    "youtubeId": "kpDaGlHbm54",
+    "youtubeId": "4FrNiFoa3x0",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "roz-roz",
@@ -1775,9 +3473,9 @@
     ],
     "whyItHits": "Every day the same ache, sung by a band that understands.",
     "youtubeId": "xOsZj48vXGA",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "dil-mere",
@@ -1789,10 +3487,10 @@
       "quiet-ache"
     ],
     "whyItHits": "My heart, sung like a scolding.",
-    "youtubeId": "qLCLvzTGFVM",
+    "youtubeId": "jORm902Ubx4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "bandey",
@@ -1805,10 +3503,40 @@
       "burnt-out"
     ],
     "whyItHits": "A song about getting on with it.",
-    "youtubeId": "F4qqL1aBu5E",
+    "youtubeId": "3ROumzmmuIk",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
+  },
+  {
+    "id": "mishri",
+    "title": "Mishri",
+    "artist": "Anuv Jain",
+    "album": "Single",
+    "year": 2021,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Sweet as rock sugar, sad as a memory.",
+    "youtubeId": "0P3Gt-60yLc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "sajni",
+    "title": "Sajni",
+    "artist": "Jal",
+    "album": "Boondh (Album)",
+    "year": 2007,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Early-2000s Pakistani rock heartbreak.",
+    "youtubeId": "W31LlujrB08",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
   },
   {
     "id": "ek-pal-ka-jeena",
@@ -1821,10 +3549,10 @@
       "burnt-out"
     ],
     "whyItHits": "Live this moment. Then the next.",
-    "youtubeId": "kYRtDy7_t38",
+    "youtubeId": "eXr7Vr4mLO4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "kitni-haseen-zindagi",
@@ -1837,10 +3565,10 @@
       "burnt-out"
     ],
     "whyItHits": "How beautiful life is. Said as a reminder, not a fact.",
-    "youtubeId": "KgoJ1aK1AgY",
+    "youtubeId": "L5EL8BcpLsc",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
   },
   {
     "id": "tere-sang-yaara",
@@ -1852,10 +3580,10 @@
       "nostalgia"
     ],
     "whyItHits": "Simple, devoted, quietly sad.",
-    "youtubeId": "5gwy0gcjIkI",
+    "youtubeId": "gIOea2pgfIo",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "zaalima",
@@ -1867,10 +3595,10 @@
       "nostalgia"
     ],
     "whyItHits": "Cruel one, why do you look like that?",
-    "youtubeId": "hhdSyBHuI88",
+    "youtubeId": "2osiaPqMrN4",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "film",
-    "embedOk": true
+    "genre": "film"
   },
   {
     "id": "tera-zikr",
@@ -1883,9 +3611,117 @@
     ],
     "whyItHits": "Every conversation comes back to you.",
     "youtubeId": "eK0IIyBlYew",
+    "embedOk": true,
     "lang": "hindi",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
+  },
+  {
+    "id": "ek-tarfa",
+    "title": "Ek Tarfa",
+    "artist": "Darshan Raval",
+    "album": "Single",
+    "year": 2020,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "One-sided, sung honestly.",
+    "youtubeId": "TAWni8rY7Qs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "someone-like-you",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "album": "21",
+    "year": 2011,
+    "moods": [
+      "letting-go",
+      "3am-blues"
+    ],
+    "whyItHits": "The definitive 'I wish you well' song. Still undefeated at 3 AM.",
+    "youtubeId": "hLQl3WQQoQ0",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "easy-on-me",
+    "title": "Easy On Me",
+    "artist": "Adele",
+    "album": "30",
+    "year": 2021,
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "whyItHits": "Asking for gentleness after a divorce.",
+    "youtubeId": "U3ASj1L6_sY",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "hello",
+    "title": "Hello",
+    "artist": "Adele",
+    "album": "25",
+    "year": 2015,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Calling from the other side, a decade too late.",
+    "youtubeId": "YQHsXMglC9A",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "rolling-in-the-deep",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "album": "21",
+    "year": 2010,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Fury with a gospel stomp.",
+    "youtubeId": "rYEDA3JcQqw",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "love-is-a-losing-game",
+    "title": "Love Is a Losing Game",
+    "artist": "Amy Winehouse",
+    "album": "Back to Black",
+    "year": 2006,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Short, perfect and devastating.",
+    "youtubeId": "nMO5Ko_77Hk",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "back-to-black",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "album": "Back to Black",
+    "year": 2006,
+    "moods": [
+      "3am-blues",
+      "betrayal-anger"
+    ],
+    "whyItHits": "Going back to the dark after they go back to her.",
+    "youtubeId": "4Q4Gy2Z7xZ0",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
   },
   {
     "id": "skinny-love",
@@ -1899,9 +3735,348 @@
     ],
     "whyItHits": "Recorded alone in a cabin after a breakup. You can hear the cold.",
     "youtubeId": "95FyXUHv8hk",
+    "embedOk": true,
     "lang": "english",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
+  },
+  {
+    "id": "fix-you",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "album": "X&Y",
+    "year": 2005,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "When you try your best but you don't succeed.",
+    "youtubeId": "k4V3Mo61fJM",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "the-scientist",
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "album": "A Rush of Blood to the Head",
+    "year": 2002,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Wanting to go back to the start.",
+    "youtubeId": "RB-RcX5DS5A",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "liability",
+    "title": "Liability",
+    "artist": "Lorde",
+    "album": "Melodrama",
+    "year": 2017,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "Being 'too much' for people, sung to yourself.",
+    "youtubeId": "OrF_brR_IIQ",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "all-i-want",
+    "title": "All I Want",
+    "artist": "Kodaline",
+    "album": "In a Perfect World",
+    "year": 2013,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "All I want is nothing more than to hear you knocking.",
+    "youtubeId": "KngoH3VGT-c",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "jealous",
+    "title": "Jealous",
+    "artist": "Labrinth",
+    "album": "Single",
+    "year": 2014,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Jealous of the life they get without you.",
+    "youtubeId": "50VWOBi0VFs",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "say-something",
+    "title": "Say Something",
+    "artist": "A Great Big World, Christina Aguilera",
+    "album": "Is There Anybody Out There?",
+    "year": 2013,
+    "moods": [
+      "letting-go",
+      "quiet-ache"
+    ],
+    "whyItHits": "I'm giving up on you. Softly.",
+    "youtubeId": "-2U0Ivkn2Ds",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "too-good-at-goodbyes",
+    "title": "Too Good at Goodbyes",
+    "artist": "Sam Smith",
+    "album": "The Thrill of It All",
+    "year": 2017,
+    "moods": [
+      "betrayal-anger",
+      "quiet-ache"
+    ],
+    "whyItHits": "Getting too practised at leaving.",
+    "youtubeId": "fWhoE9sVSxc",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "stay-with-me",
+    "title": "Stay With Me",
+    "artist": "Sam Smith",
+    "album": "In the Lonely Hour",
+    "year": 2014,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "'This ain't love, it's clear to see.' Stay anyway.",
+    "youtubeId": "pB-5XG-DbAA",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "when-i-was-your-man",
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "album": "Unorthodox Jukebox",
+    "year": 2012,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Regret, piano, and flowers he should have bought.",
+    "youtubeId": "ekzHIouo8Q4",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "happier",
+    "title": "Happier",
+    "artist": "Ed Sheeran",
+    "album": "Divide",
+    "year": 2017,
+    "moods": [
+      "letting-go",
+      "quiet-ache"
+    ],
+    "whyItHits": "Seeing them happy with someone else.",
+    "youtubeId": "8TpcBDJZsJA",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "traitor",
+    "title": "traitor",
+    "artist": "Olivia Rodrigo",
+    "album": "SOUR",
+    "year": 2021,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Technically not cheating, emotionally a betrayal.",
+    "youtubeId": "CRrf3h9vhp8",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "drivers-license",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "album": "SOUR",
+    "year": 2021,
+    "moods": [
+      "3am-blues",
+      "nostalgia"
+    ],
+    "whyItHits": "Driving past their street, alone.",
+    "youtubeId": "ZmDBbnmKpqQ",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "good-4-u",
+    "title": "good 4 u",
+    "artist": "Olivia Rodrigo",
+    "album": "SOUR",
+    "year": 2021,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Pop-punk rage. Healthy, in moderation.",
+    "youtubeId": "gNi_6U5Pm_o",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "lose-you-to-love-me",
+    "title": "Lose You to Love Me",
+    "artist": "Selena Gomez",
+    "album": "Rare",
+    "year": 2019,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Losing them to find yourself.",
+    "youtubeId": "zlJDTxahav0",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "thank-u-next",
+    "title": "thank u, next",
+    "artist": "Ariana Grande",
+    "album": "thank u, next",
+    "year": 2018,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Grateful, honest, done.",
+    "youtubeId": "gl1aHhXnN1k",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "flowers",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "album": "Endless Summer Vacation",
+    "year": 2023,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "I can buy myself flowers.",
+    "youtubeId": "G7KNmW9a75Y",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "all-too-well-10-minute-version",
+    "title": "All Too Well (10 Minute Version)",
+    "artist": "Taylor Swift",
+    "album": "Red (Taylor's Version)",
+    "year": 2021,
+    "moods": [
+      "nostalgia",
+      "betrayal-anger"
+    ],
+    "whyItHits": "The long version of the hurt.",
+    "youtubeId": "WvMr0cVGDvw",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "someone-you-loved",
+    "title": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "album": "Divinely Uninspired to a Hellish Extent",
+    "year": 2019,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Getting used to being someone you loved.",
+    "youtubeId": "AyCrypt1pdI",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "before-you-go",
+    "title": "Before You Go",
+    "artist": "Lewis Capaldi",
+    "album": "Divinely Uninspired to a Hellish Extent",
+    "year": 2019,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Wishing you'd seen it coming.",
+    "youtubeId": "Jtauh8GcxBY",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "let-her-go",
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "album": "All the Little Lights",
+    "year": 2012,
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "whyItHits": "You only know you love her when you let her go.",
+    "youtubeId": "HTcL9WkB_wg",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "indie"
+  },
+  {
+    "id": "hurt",
+    "title": "Hurt",
+    "artist": "Johnny Cash",
+    "album": "American IV",
+    "year": 2002,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "A man at the end looking back. Devastating.",
+    "youtubeId": "SnEVnvWUJgM",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "everybody-hurts",
+    "title": "Everybody Hurts",
+    "artist": "R.E.M.",
+    "album": "Automatic for the People",
+    "year": 1992,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Hold on. Everybody hurts sometimes.",
+    "youtubeId": "5rOiW_xY-kc",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
   },
   {
     "id": "mad-world",
@@ -1915,9 +4090,86 @@
     ],
     "whyItHits": "The dreams in which I'm dying are the best I've ever had.",
     "youtubeId": "etSbOs3aUqI",
+    "embedOk": true,
     "lang": "english",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
+  },
+  {
+    "id": "the-night-we-met",
+    "title": "The Night We Met",
+    "artist": "Lord Huron",
+    "album": "Strange Trails",
+    "year": 2015,
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ],
+    "whyItHits": "Take me back to the night we met.",
+    "youtubeId": "KtlgYxa6BMU",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "indie"
+  },
+  {
+    "id": "a-case-of-you",
+    "title": "A Case of You",
+    "artist": "Joni Mitchell",
+    "album": "Blue",
+    "year": 1971,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "I could drink a case of you and still be on my feet.",
+    "youtubeId": "qAZp5JfDmz4",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "indie"
+  },
+  {
+    "id": "river",
+    "title": "River",
+    "artist": "Joni Mitchell",
+    "album": "Blue",
+    "year": 1971,
+    "moods": [
+      "3am-blues",
+      "letting-go"
+    ],
+    "whyItHits": "Wishing for a river to skate away on.",
+    "youtubeId": "F8MqF7xEGhs",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "indie"
+  },
+  {
+    "id": "un-break-my-heart",
+    "title": "Un-Break My Heart",
+    "artist": "Toni Braxton",
+    "album": "Secrets",
+    "year": 1996,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "The 90s ballad that asked the impossible.",
+    "youtubeId": "p2Rch6WvPJE",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "i-will-always-love-you",
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "album": "The Bodyguard",
+    "year": 1992,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "A goodbye so generous it becomes a blessing.",
+    "youtubeId": "T9Ybsvw_0p4",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
   },
   {
     "id": "apocalypse",
@@ -1932,9 +4184,54 @@
     ],
     "whyItHits": "Dreamy, slow, and smoky. Late-night essential.",
     "youtubeId": "sElE_BfQ67s",
+    "embedOk": true,
     "lang": "english",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
+  },
+  {
+    "id": "glimpse-of-us",
+    "title": "Glimpse of Us",
+    "artist": "Joji",
+    "album": "Smithereens",
+    "year": 2022,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Looking for someone else in the person you're with.",
+    "youtubeId": "NgsWGfUlwJI",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "heather",
+    "title": "Heather",
+    "artist": "Conan Gray",
+    "album": "Kid Krow",
+    "year": 2020,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Wishing you were the one they chose.",
+    "youtubeId": "GPUg7n8-M6o",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "need-you-now",
+    "title": "Need You Now",
+    "artist": "Lady A",
+    "album": "Need You Now",
+    "year": 2009,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "A quarter after one, a little drunk, and I need you now.",
+    "youtubeId": "PMootRNTC-A",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
   },
   {
     "id": "somebody-that-i-used-to-know",
@@ -1948,9 +4245,161 @@
     ],
     "whyItHits": "Both sides of a breakup, one after the other.",
     "youtubeId": "8UVNT4wvIGY",
+    "embedOk": true,
     "lang": "english",
-    "genre": "indie",
-    "embedOk": true
+    "genre": "indie"
+  },
+  {
+    "id": "irreplaceable",
+    "title": "Irreplaceable",
+    "artist": "Beyoncé",
+    "album": "B'Day",
+    "year": 2006,
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ],
+    "whyItHits": "To the left. Everything you own in the box.",
+    "youtubeId": "2EwViQxSJJQ",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "cry-me-a-river",
+    "title": "Cry Me a River",
+    "artist": "Justin Timberlake",
+    "album": "Justified",
+    "year": 2002,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "The ultimate 'you did this' song.",
+    "youtubeId": "DksSPZTZES0",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "jar-of-hearts",
+    "title": "Jar of Hearts",
+    "artist": "Christina Perri",
+    "album": "lovestrong.",
+    "year": 2010,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Who do you think you are?",
+    "youtubeId": "8v_4O44sfjM",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "kill-bill",
+    "title": "Kill Bill",
+    "artist": "SZA",
+    "album": "SOS",
+    "year": 2022,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Darkly funny, very petty, very catchy.",
+    "youtubeId": "SQnc1QibapQ",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "hallelujah",
+    "title": "Hallelujah",
+    "artist": "Jeff Buckley",
+    "album": "Grace",
+    "year": 1994,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "A cold and broken hallelujah.",
+    "youtubeId": "01bTOqDPmxE",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "landslide",
+    "title": "Landslide",
+    "artist": "Fleetwood Mac",
+    "album": "Fleetwood Mac",
+    "year": 1975,
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "whyItHits": "Time makes you bolder.",
+    "youtubeId": "RAkOm7XLoQQ",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "go-your-own-way",
+    "title": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "album": "Rumours",
+    "year": 1977,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "A breakup album written by the people breaking up.",
+    "youtubeId": "oiosqtFLBBA",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "dreams",
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "album": "Rumours",
+    "year": 1977,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Thunder only happens when it's raining.",
+    "youtubeId": "PgagPdVM7bk",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "yellow",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "year": 2000,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Look how they shine for you.",
+    "youtubeId": "yKNxeF4KMsY",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "love-will-tear-us-apart",
+    "title": "Love Will Tear Us Apart",
+    "artist": "Joy Division",
+    "album": "Single",
+    "year": 1980,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "The bleakest love song ever, and somehow comforting.",
+    "youtubeId": "674KGKRQBPE",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
   },
   {
     "id": "wicked-game",
@@ -1962,10 +4411,101 @@
       "3am-blues"
     ],
     "whyItHits": "Nobody loves no one. Desert-heat longing.",
-    "youtubeId": "20UpB7XwQv4",
+    "youtubeId": "jd-qI62gNJM",
+    "embedOk": true,
     "lang": "english",
-    "genre": "rock",
-    "embedOk": true
+    "genre": "rock"
+  },
+  {
+    "id": "creep",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "album": "Pablo Honey",
+    "year": 1992,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Feeling not good enough for them.",
+    "youtubeId": "9RfVp-GhKfs",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "exile",
+    "title": "Exile",
+    "artist": "Taylor Swift, Bon Iver",
+    "album": "folklore",
+    "year": 2020,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Two people arguing about who saw it ending.",
+    "youtubeId": "osdoLjUNFnA",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "indie"
+  },
+  {
+    "id": "stay",
+    "title": "Stay",
+    "artist": "Rihanna, Mikky Ekko",
+    "album": "Unapologetic",
+    "year": 2012,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Not really sure how to feel about it.",
+    "youtubeId": "JF8BRvqGCNs",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "let-it-be",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "album": "Let It Be",
+    "year": 1970,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "Words of wisdom.",
+    "youtubeId": "CGj85pVzRJs",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "tears-in-heaven",
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "album": "Rush",
+    "year": 1992,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Written from unthinkable grief.",
+    "youtubeId": "iDRJF_uvfIc",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "the-thrill-is-gone",
+    "title": "The Thrill Is Gone",
+    "artist": "B.B. King",
+    "album": "Completely Well",
+    "year": 1969,
+    "moods": [
+      "letting-go",
+      "3am-blues"
+    ],
+    "whyItHits": "The thrill is gone, and he's free from the spell.",
+    "youtubeId": "7uZgIyPEJSI",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
   },
   {
     "id": "i-d-rather-go-blind",
@@ -1977,10 +4517,55 @@
       "quiet-ache"
     ],
     "whyItHits": "Rather go blind than see you walk away.",
-    "youtubeId": "HOgcqiVWQAA",
+    "youtubeId": "Bcus42ihkTI",
+    "embedOk": true,
     "lang": "english",
-    "genre": "blues",
-    "embedOk": true
+    "genre": "blues"
+  },
+  {
+    "id": "ain-t-no-sunshine",
+    "title": "Ain't No Sunshine",
+    "artist": "Bill Withers",
+    "album": "Just As I Am",
+    "year": 1971,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "Ain't no sunshine when she's gone. Two minutes of truth.",
+    "youtubeId": "YuKfiH0Scao",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "the-tracks-of-my-tears",
+    "title": "The Tracks of My Tears",
+    "artist": "Smokey Robinson & The Miracles",
+    "album": "Going to a Go-Go",
+    "year": 1965,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Smiling on the outside.",
+    "youtubeId": "UiFP7p7JNE0",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "i-put-a-spell-on-you",
+    "title": "I Put a Spell on You",
+    "artist": "Nina Simone",
+    "album": "I Put a Spell on You",
+    "year": 1965,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Nina making obsession sound regal.",
+    "youtubeId": "WCjzNfJLHa0",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
   },
   {
     "id": "gloomy-sunday",
@@ -1993,10 +4578,25 @@
       "grief"
     ],
     "whyItHits": "The most famous sad song of the 1940s.",
-    "youtubeId": "E0FAIs234R4",
+    "youtubeId": "XQ2AuLaClmk",
+    "embedOk": true,
     "lang": "english",
-    "genre": "jazz",
-    "embedOk": true
+    "genre": "jazz"
+  },
+  {
+    "id": "stormy-weather",
+    "title": "Stormy Weather",
+    "artist": "Etta James",
+    "album": "At Last!",
+    "year": 1960,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "Don't know why there's no sun up in the sky.",
+    "youtubeId": "4tByuW8Svvo",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
   },
   {
     "id": "cry-to-me",
@@ -2008,10 +4608,192 @@
       "quiet-ache"
     ],
     "whyItHits": "Soul for when you need someone to cry to.",
-    "youtubeId": "j7IogNgNtPM",
+    "youtubeId": "W6bum-WsLH0",
+    "embedOk": true,
     "lang": "english",
-    "genre": "blues",
-    "embedOk": true
+    "genre": "blues"
+  },
+  {
+    "id": "crying",
+    "title": "Crying",
+    "artist": "Roy Orbison",
+    "album": "Crying",
+    "year": 1961,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "That impossible high note at the end.",
+    "youtubeId": "YATnSLAo9Tg",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "since-i-ve-been-loving-you",
+    "title": "Since I've Been Loving You",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin III",
+    "year": 1970,
+    "moods": [
+      "3am-blues",
+      "betrayal-anger"
+    ],
+    "whyItHits": "Seven minutes of slow, burning blues.",
+    "youtubeId": "vcIem-L398w",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "red-house",
+    "title": "Red House",
+    "artist": "Jimi Hendrix",
+    "album": "Are You Experienced",
+    "year": 1967,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Hendrix plays the blues straight.",
+    "youtubeId": "HVaCfwjl_gM",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "born-under-a-bad-sign",
+    "title": "Born Under a Bad Sign",
+    "artist": "Albert King",
+    "album": "Born Under a Bad Sign",
+    "year": 1967,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "If it wasn't for bad luck...",
+    "youtubeId": "u1MUHFYII9A",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "have-you-ever-loved-a-woman",
+    "title": "Have You Ever Loved a Woman",
+    "artist": "Derek and the Dominos",
+    "album": "Layla and Other Assorted Love Songs",
+    "year": 1970,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Loving someone you can't have.",
+    "youtubeId": "HhObJK26vhQ",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "cry-me-a-river-julie-london",
+    "title": "Cry Me a River",
+    "artist": "Julie London",
+    "album": "Julie Is Her Name",
+    "year": 1955,
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ],
+    "whyItHits": "Velvet revenge.",
+    "youtubeId": "9o79K-BUEW8",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "jazz"
+  },
+  {
+    "id": "feeling-good",
+    "title": "Feeling Good",
+    "artist": "Nina Simone",
+    "album": "I Put a Spell on You",
+    "year": 1965,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "A new dawn, a new day. For the morning after.",
+    "youtubeId": "oHRNrgDIJfo",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "at-last",
+    "title": "At Last",
+    "artist": "Etta James",
+    "album": "At Last!",
+    "year": 1960,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Lonely days are over. For later.",
+    "youtubeId": "1qJU8G7gR_g",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "don-t-explain",
+    "title": "Don't Explain",
+    "artist": "Billie Holiday",
+    "album": "Single",
+    "year": 1946,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Knowing, and choosing not to hear it.",
+    "youtubeId": "3t0zgxqNXj4",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "jazz"
+  },
+  {
+    "id": "these-arms-of-mine",
+    "title": "These Arms of Mine",
+    "artist": "Otis Redding",
+    "album": "Pain in My Heart",
+    "year": 1964,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "Pure yearning, early Otis.",
+    "youtubeId": "GVbTE4wCbpw",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "try-a-little-tenderness",
+    "title": "Try a Little Tenderness",
+    "artist": "Otis Redding",
+    "album": "Complete & Unbelievable",
+    "year": 1966,
+    "moods": [
+      "letting-go"
+    ],
+    "whyItHits": "A slow build into joy.",
+    "youtubeId": "CjO7qdADCyQ",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
+  },
+  {
+    "id": "hound-dog",
+    "title": "Hound Dog",
+    "artist": "Big Mama Thornton",
+    "album": "Single",
+    "year": 1953,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "The original. Furious and funny.",
+    "youtubeId": "AueZSrRKILQ",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "blues"
   },
   {
     "id": "blue-in-green",
@@ -2025,10 +4807,40 @@
       "lonely"
     ],
     "whyItHits": "Five minutes of sad, blue light.",
-    "youtubeId": "gHhos66MWK8",
+    "youtubeId": "TLDflhhdPCg",
+    "embedOk": true,
     "lang": "instrumental",
-    "genre": "jazz",
-    "embedOk": true
+    "genre": "jazz"
+  },
+  {
+    "id": "round-midnight",
+    "title": "'Round Midnight",
+    "artist": "Thelonious Monk",
+    "album": "Genius of Modern Music",
+    "year": 1947,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "Written for exactly this hour.",
+    "youtubeId": "Dj_XxuEQTnY",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz"
+  },
+  {
+    "id": "naima",
+    "title": "Naima",
+    "artist": "John Coltrane",
+    "album": "Giant Steps",
+    "year": 1960,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "A ballad of devotion, all breath and patience.",
+    "youtubeId": "bPAC6zt_1ZM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz"
   },
   {
     "id": "my-funny-valentine",
@@ -2040,10 +4852,103 @@
       "nostalgia"
     ],
     "whyItHits": "Chet's soft, sad voice and trumpet.",
-    "youtubeId": "Yv2zRkgLk0I",
+    "youtubeId": "5bGjPjbXdYo",
+    "embedOk": true,
     "lang": "english",
-    "genre": "jazz",
-    "embedOk": true
+    "genre": "jazz"
+  },
+  {
+    "id": "autumn-leaves",
+    "title": "Autumn Leaves",
+    "artist": "Cannonball Adderley, Miles Davis",
+    "album": "Somethin' Else",
+    "year": 1958,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "Falling leaves, falling love.",
+    "youtubeId": "CpB7-8SGlJ0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz"
+  },
+  {
+    "id": "in-a-sentimental-mood",
+    "title": "In a Sentimental Mood",
+    "artist": "Duke Ellington, John Coltrane",
+    "album": "Duke Ellington & John Coltrane",
+    "year": 1963,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Exactly what the title says.",
+    "youtubeId": "5AhdgAcV0KM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz"
+  },
+  {
+    "id": "peace-piece",
+    "title": "Peace Piece",
+    "artist": "Bill Evans",
+    "album": "Everybody Digs Bill Evans",
+    "year": 1958,
+    "moods": [
+      "letting-go",
+      "3am-blues"
+    ],
+    "whyItHits": "Six minutes of quiet. A piano breathing.",
+    "youtubeId": "-49G2-0GBSA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz"
+  },
+  {
+    "id": "lush-life",
+    "title": "Lush Life",
+    "artist": "John Coltrane, Johnny Hartman",
+    "album": "John Coltrane and Johnny Hartman",
+    "year": 1963,
+    "moods": [
+      "3am-blues"
+    ],
+    "whyItHits": "A week in Paris will ease the bite of it.",
+    "youtubeId": "n06mA8qlY58",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "jazz"
+  },
+  {
+    "id": "i-fall-in-love-too-easily",
+    "title": "I Fall in Love Too Easily",
+    "artist": "Chet Baker",
+    "album": "Chet Baker Sings",
+    "year": 1954,
+    "moods": [
+      "quiet-ache"
+    ],
+    "whyItHits": "The problem, named.",
+    "youtubeId": "4NGoi0WooAM",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "jazz"
+  },
+  {
+    "id": "misty",
+    "title": "Misty",
+    "artist": "Erroll Garner",
+    "album": "Contrasts",
+    "year": 1954,
+    "moods": [
+      "nostalgia"
+    ],
+    "whyItHits": "Fog, piano, longing.",
+    "youtubeId": "52Etc-M6kM8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz"
   },
   {
     "id": "body-and-soul",
@@ -2056,9 +4961,9 @@
     ],
     "whyItHits": "The saxophone solo that changed jazz.",
     "youtubeId": "054VmYS_9C8",
+    "embedOk": true,
     "lang": "instrumental",
-    "genre": "jazz",
-    "embedOk": true
+    "genre": "jazz"
   },
   {
     "id": "waltz-for-debby",
@@ -2071,10 +4976,25 @@
       "burnt-out"
     ],
     "whyItHits": "A small, tender waltz at the Village Vanguard.",
-    "youtubeId": "Az4SnX521pI",
+    "youtubeId": "wCINvavqFXk",
+    "embedOk": true,
     "lang": "instrumental",
-    "genre": "jazz",
-    "embedOk": true
+    "genre": "jazz"
+  },
+  {
+    "id": "moanin",
+    "title": "Moanin'",
+    "artist": "Art Blakey & The Jazz Messengers",
+    "album": "Moanin'",
+    "year": 1958,
+    "moods": [
+      "betrayal-anger"
+    ],
+    "whyItHits": "Bluesy swagger. Strut it off.",
+    "youtubeId": "fsJ3JjpZyoA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz"
   },
   {
     "id": "take-five",
@@ -2087,10 +5007,10 @@
       "burnt-out"
     ],
     "whyItHits": "Take five. Breathe.",
-    "youtubeId": "wOKMoKyj5l8",
+    "youtubeId": "-DHuW1h1wHw",
+    "embedOk": true,
     "lang": "instrumental",
-    "genre": "jazz",
-    "embedOk": true
+    "genre": "jazz"
   },
   {
     "id": "so-what",
@@ -2103,10 +5023,10 @@
       "burnt-out"
     ],
     "whyItHits": "So what? Cool indifference, borrowed for a night.",
-    "youtubeId": "dF31W04wggk",
+    "youtubeId": "ylXk1LBvIqU",
+    "embedOk": true,
     "lang": "instrumental",
-    "genre": "jazz",
-    "embedOk": true
+    "genre": "jazz"
   },
   {
     "id": "mix-lbdcqfju1cy",
