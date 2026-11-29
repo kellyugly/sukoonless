@@ -1,23 +1,41 @@
 /**
  * Site settings an owner can change without touching any other code.
  *
- * WHISPERS — how new whispers reach you (no database needed):
- *   1. Make a Google Form with ONE "Paragraph" question (e.g. "Your whisper").
- *      In Settings → Responses, turn OFF "Collect email addresses".
- *   2. Click ⋮ → "Get pre-filled link", type anything, click "Get link", copy it.
- *      It looks like:  https://docs.google.com/forms/d/e/XXXX/viewform?usp=pp_url&entry.123456=hello
- *   3. Paste below:   action = the same address with "viewform" changed to "formResponse"
- *                     field  = the "entry.123456" part
- *   4. Read new whispers in the form's Responses tab. To approve one, add it to
- *      data/whispers.json (GitHub's web editor is fine) — the site updates itself.
- * Until this is filled in, the "send" button explains that whispers open soon.
+ * WHISPERS — new whispers go to a Google Form only you can read (no database).
+ *   1. Make a Google Form with ONE "Paragraph" question, e.g. "Your whisper".
+ *      (Settings → Responses → make sure "Collect email addresses" is OFF.)
+ *      Optional: a second "Short answer" question called "Mood".
+ *   2. Click ⋮ (top right) → "Get pre-filled link". Type "hello" in the whisper
+ *      box (and "mood" in the mood box if you made one), click "Get link", then "Copy link".
+ *   3. Paste that whole link between the quotes below and save. That's it —
+ *      the "Send whisper" button goes live on the next deploy.
+ *   4. New whispers appear in the form's "Responses" tab. To approve one, add it
+ *      to data/whispers.json.
  */
+export const WHISPER_PREFILLED_LINK =
+  "https://docs.google.com/forms/d/e/1FAIpQLSfvEPmDjiGvvCSimjuCg8nUtI-JL4w8o4GHq-pKnr90LUjhzw/viewform?usp=pp_url&entry.1665215347=hello";
+
+/** Turns the pre-filled link into the address and field names the form needs. */
+function parseFormLink(link: string) {
+  try {
+    if (!link) return null;
+    const u = new URL(link);
+    if (!/docs\.google\.com$/.test(u.hostname) || !u.pathname.includes("/forms/")) return null;
+    const action = `${u.origin}${u.pathname.replace(/\/viewform$/, "/formResponse")}`;
+    const entries = [...u.searchParams.entries()].filter(([k]) => k.startsWith("entry."));
+    if (!entries.length) return null;
+    const textEntry = entries.find(([, v]) => v.toLowerCase() !== "mood") ?? entries[0];
+    const moodEntry = entries.find(([k, v]) => k !== textEntry[0] && v.toLowerCase() === "mood");
+    return { action, field: textEntry[0], moodField: moodEntry?.[0] ?? "" };
+  } catch {
+    return null;
+  }
+}
+
+const parsed = parseFormLink(WHISPER_PREFILLED_LINK);
+
 export const SITE = {
-  whisperForm: {
-    action: "", // e.g. "https://docs.google.com/forms/d/e/XXXX/formResponse"
-    field: "", // e.g. "entry.123456"
-    moodField: "", // optional second short-answer question for the mood, e.g. "entry.654321"
-  },
+  whisperForm: parsed ?? { action: "", field: "", moodField: "" },
 };
 
 export const whispersOpen = () => Boolean(SITE.whisperForm.action && SITE.whisperForm.field);

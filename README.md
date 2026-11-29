@@ -36,26 +36,16 @@ midnight and 5 AM unless switched off). Everything is written in English script.
    live site in about a minute.
 
 ## Whispers: how new lines arrive and get approved
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/CONTRIBUTING.md
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/LICENSE
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/next-env.d.ts
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/next.config.mjs
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/package-lock.json
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/package.json
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/postcss.config.mjs
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/public
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/README.md
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/src
-/Users/sangeeta/Documents/Craft Anything/build-a-scalable-open-source-web/app/tsconfig.json
+
 No database is needed. Visitors' whispers go to a Google Form that only you can read:
 
 1. Create a Google Form with one **Paragraph** question ("Your whisper"). In *Settings → Responses*
-   turn **off** "Collect email addresses". Optional: add a short-answer question "Mood".
-2. *⋮ → Get pre-filled link*, type anything, *Get link*, copy it. It looks like
-   `https://docs.google.com/forms/d/e/XXXX/viewform?usp=pp_url&entry.123456=hello`.
-3. In `src/lib/site.ts`, set `action` to that address with `viewform` changed to `formResponse`
-   (everything after `?` removed), `field` to `entry.123456`, and `moodField` to the mood question's
-   `entry.…` if you added one. Save — the send button goes live.
+   make sure "Collect email addresses" is **off**. Optional: add a short-answer question "Mood".
+2. Click *⋮ → Get pre-filled link*. Type `hello` in the whisper box (and `mood` in the mood box if
+   you added one), click *Get link*, then *Copy link*.
+3. Paste that whole link into `WHISPER_PREFILLED_LINK` in `src/lib/site.ts` (GitHub's web editor:
+   open the file, click the pencil, paste between the quotes, *Commit changes*). The send button goes
+   live on the next deploy.
 4. Read new whispers in the form's **Responses** tab. To approve one, add it to
    `data/whispers.json` (copy an existing entry, change `id`, `text`, `moods`, `date`, and remove
    `"seed": true`). Before anything is sent, the site blocks links, handles, numbers and emails,
