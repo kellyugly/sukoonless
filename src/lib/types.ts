@@ -1,0 +1,144 @@
+/**
+ * Content model for Sukoonless.
+ *
+ * Every JSON file in /data maps to one of these interfaces. Each field name
+ * mirrors a future database column, so moving to Supabase / PostgreSQL later
+ * is a straight table-per-file import (arrays become text[] columns).
+ */
+
+export const MOOD_IDS = [
+  "3am-blues",
+  "quiet-ache",
+  "betrayal-anger",
+  "letting-go",
+  "nostalgia",
+] as const;
+
+export type MoodId = (typeof MOOD_IDS)[number];
+
+export interface Mood {
+  id: MoodId;
+  label: string;
+  hint: string;
+}
+
+/** data/hindi-songs.json */
+export interface Song {
+  id: string;
+  title: string;
+  /** hindi = Hindi/Hindustani vocals, english = English vocals, instrumental = no lyrics (jazz, mixes). */
+  lang?: "hindi" | "english" | "instrumental";
+  /** Shelf on the music page. */
+  genre?: "film" | "classic" | "ghazal" | "indie" | "coke" | "pop" | "rock" | "blues" | "jazz" | "catjazz";
+  artist: string;
+  /** Film or album name. Use "Single (Indie)" for non-film releases. */
+  album: string;
+  year: number;
+  moods: MoodId[];
+  /** One or two honest sentences. No hype. */
+  whyItHits: string;
+  /** Official upload ID (11 chars) from the label or artist channel. */
+  youtubeId?: string;
+  /** Spotify track ID (22 chars). */
+  spotifyId?: string;
+  /**
+   * true when this upload was checked to play inside other websites, even
+   * from a local preview. Some labels only allow playback on YouTube itself or
+   * on public domains; those still get a card and an "Open on YouTube" link.
+   */
+  embedOk?: boolean;
+  featured?: boolean;
+}
+
+export const DIALOGUE_LANGUAGES = ["Hindi", "English"] as const;
+export type DialogueLanguage = (typeof DIALOGUE_LANGUAGES)[number];
+
+export const DIALOGUE_SOURCES = ["Bollywood", "Hollywood", "OTT Series"] as const;
+export type DialogueSource = (typeof DIALOGUE_SOURCES)[number];
+
+/** data/dialogues.json */
+export interface Dialogue {
+  id: string;
+  quote: string;
+  /** English translation for non-English lines. */
+  translation?: string;
+  character: string;
+  title: string;
+  year: number;
+  language: DialogueLanguage;
+  source: DialogueSource;
+  moods: MoodId[];
+  /** Official clip of the scene, if one exists. */
+  sceneYoutubeId?: string;
+  /** Official scene/trailer upload whose thumbnail illustrates the card. */
+  thumbYoutubeId?: string;
+  spotlight?: boolean;
+}
+
+/** data/movies.json */
+export interface Movie {
+  id: string;
+  title: string;
+  year: number;
+  format: "Film" | "Series";
+  language: string;
+  origin: "Bollywood" | "Indian Cinema" | "Hollywood" | "Indian OTT" | "International" | "International OTT";
+  moods: MoodId[];
+  /** Spoiler-free, honest, two sentences max. */
+  summary: string;
+  /** Platforms at time of curation. Availability varies by country. */
+  whereToWatch: string[];
+  trailerYoutubeId?: string;
+}
+
+export const ARTICLE_CATEGORIES = ["even-they-break", "voices-interviews"] as const;
+export type ArticleCategory = (typeof ARTICLE_CATEGORIES)[number];
+
+export interface SourceRef {
+  label: string;
+  url?: string;
+}
+
+/** data/articles.json */
+export interface Article {
+  slug: string;
+  title: string;
+  dek: string;
+  category: ArticleCategory;
+  /** Person the piece is about. */
+  subject: string;
+  author: string;
+  /** ISO date, YYYY-MM-DD */
+  date: string;
+  readMinutes: number;
+  moods: MoodId[];
+  /** Paragraphs, plain text. */
+  body: string[];
+  sources?: SourceRef[];
+  trending?: boolean;
+  /** india = story about Indian public figures (shown first in Hindi mode). */
+  region?: "india" | "global";
+  /** Related official video (song, trailer, talk). Its thumbnail is the cover. */
+  videoYoutubeId?: string;
+  videoLabel?: string;
+}
+
+/** data/whispers.json — approved anonymous lines for the whispers wall. */
+export interface Whisper {
+  id: string;
+  /** One line, no names, no contact details. Max 180 characters. */
+  text: string;
+  moods: MoodId[];
+  /** Date approved, YYYY-MM-DD. */
+  date: string;
+  /** true = written by the Sukoonless team to start the wall. */
+  seed?: boolean;
+}
+
+/** data/memes.json — text-only, original, kind. */
+export interface Meme {
+  id: string;
+  setup: string;
+  punchline: string;
+  moods: MoodId[];
+}

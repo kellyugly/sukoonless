@@ -1,0 +1,259 @@
+[
+  {
+    "id": "fine",
+    "setup": "Me at 9 PM: I'm completely fine, actually.",
+    "punchline": "Me at 2:47 AM: *plays Channa Mereya for the 11th time*",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "gym",
+    "setup": "Everyone: Hit the gym, delete the number, glow up.",
+    "punchline": "Me: Hit snooze, archived the chat, glowing from my phone screen.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "playlist",
+    "setup": "My playlist names, in order:",
+    "punchline": "'vibes' → 'sad vibes' → 'do not open' → 'ghazals only'",
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "seen",
+    "setup": "Them: *views my story within 4 minutes*",
+    "punchline": "My brain: so you're saying there's a chance. My friends: there is not.",
+    "moods": [
+      "letting-go",
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "chai",
+    "setup": "Mom: Why are you awake?",
+    "punchline": "Me: Just making chai. (It is 3 AM. I am staring at a wall.)",
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "closure",
+    "setup": "Closure, as promised by the movies: one rain-soaked speech.",
+    "punchline": "Closure, in real life: realising on a random Tuesday that you didn't think about them at all.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "jagjit",
+    "setup": "Age 17: Jagjit Singh is for uncles.",
+    "punchline": "Age 27 after one breakup: Jagjit Singh is my therapist.",
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "anger",
+    "setup": "Me, drafting the perfect angry paragraph:",
+    "punchline": "Also me, deleting it and texting my best friend 'he/she/they said WHAT' instead. Growth.",
+    "moods": [
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "spotify-wrapped",
+    "setup": "Spotify Wrapped: Your top artist was Arijit Singh.",
+    "punchline": "Me: Yes. And?",
+    "moods": [
+      "3am-blues",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "cat-knows",
+    "setup": "My cat, watching me cry to Jagjit Singh at 2 AM:",
+    "punchline": "*slowly blinks* *knocks glass off table* — honestly, fair feedback.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "healing-era",
+    "setup": "Day 1 of my healing era: journaling, yoga, green tea.",
+    "punchline": "Day 3: Maggi, Devdas, and a 47-minute voice note to my best friend.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "last-seen",
+    "setup": "Me: I've totally moved on.",
+    "punchline": "Also me: knows their 'last seen' pattern better than my own sleep schedule.",
+    "moods": [
+      "3am-blues",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "photo-delete",
+    "setup": "Deleting their photos, a timeline:",
+    "punchline": "Delete. Recently deleted. Stare. Restore. Archive. Hide archive. Sigh.",
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "aunty",
+    "setup": "Aunty at the wedding: Beta, when is your turn?",
+    "punchline": "Me, who just got dumped over a 'k': soon aunty, very soon.",
+    "moods": [
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "overthinking",
+    "setup": "Them: 'ok'",
+    "punchline": "My brain, at 3 AM, composing a 12-chapter analysis titled 'What Did They Mean By ok'.",
+    "moods": [
+      "3am-blues",
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "rain",
+    "setup": "It's raining.",
+    "punchline": "Bollywood has trained me to stand at the window and feel things professionally.",
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "closure-talk",
+    "setup": "Me: I just want closure.",
+    "punchline": "Also me: has had 14 closure conversations. It's less closure, more a series.",
+    "moods": [
+      "letting-go",
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "gym-sad",
+    "setup": "Went to the gym to forget them.",
+    "punchline": "The gym speaker played Channa Mereya. I'm suing.",
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "friend-group",
+    "setup": "My friends after the breakup: we never liked them anyway.",
+    "punchline": "Me: WHY DIDN'T ANYONE SAY SO.",
+    "moods": [
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "chai-again",
+    "setup": "Chai count today: 6.",
+    "punchline": "Emotional state: steeped.",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "cat-therapy",
+    "setup": "Therapist: Do you have a support system?",
+    "punchline": "Me: I have a cat who sits on my laptop whenever I start typing a text to my ex.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "playlist-2",
+    "setup": "Made a 'happy songs only' playlist to heal.",
+    "punchline": "It's 40% Arijit. Somehow it's still sad.",
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "mom-food",
+    "setup": "Mom doesn't know about the breakup.",
+    "punchline": "Mom: *makes my favourite food for no reason* — she knows.",
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "glow-up",
+    "setup": "Breakup glow-up plan: new haircut, new wardrobe, new me.",
+    "punchline": "Actual result: same me, slightly shorter bangs I regret.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "auto-ride",
+    "setup": "Auto-rickshaw at night + earphones + Mohit Chauhan =",
+    "punchline": "Main character of a film nobody's watching. Including me.",
+    "moods": [
+      "3am-blues",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "birthday",
+    "setup": "Their birthday reminder popped up.",
+    "punchline": "I didn't text. I did, however, eat cake. In their honour. Out of spite.",
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "ghazal-age",
+    "setup": "Ghazals at 18: boring.",
+    "punchline": "Ghazals at 28: 'Hoshwalon Ko Khabar Kya' and I'm weeping into my dal.",
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "progress",
+    "setup": "Healing isn't linear.",
+    "punchline": "It's a scribble a cat made on the floor with a ball of wool. But it's moving.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "sleep",
+    "setup": "Me at 11 PM: early night today.",
+    "punchline": "Me at 3:12 AM: watching a 2009 interview of my ex's favourite actor.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "mutuals",
+    "setup": "Unfollowed them. Still follow their cousin, their dog and their college canteen page.",
+    "punchline": "For research.",
+    "moods": [
+      "betrayal-anger",
+      "nostalgia"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+"use client";
+
+import { CatFigure, type Coat, type Pose } from "./Cat";
+
+export function PageIntro({
+  eyebrow,
+  title,
+  children,
+  cat,
+}: {
+  eyebrow: string;
+  title: string;
+  children?: React.ReactNode;
+  /** A drawn cat beside the heading, in a pose that suits the page. */
+  cat?: { pose: Pose; coat?: Coat };
+}) {
+  return (
+    <header className={`mx-auto grid max-w-page items-end gap-10 px-5 pt-14 pb-10 sm:pt-20 sm:pb-12 ${cat ? "lg:grid-cols-[1.6fr_1fr]" : ""}`}>
+      <div>
+        <p className="eyebrow">{eyebrow}</p>
+        <h1 className="mt-4 max-w-3xl font-serif text-4xl leading-tight tracking-tight text-paper sm:text-6xl">{title}</h1>
+        {children && <div className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">{children}</div>}
+      </div>
+      {cat && (
+        <div className="relative hidden lg:block" aria-hidden>
+          <div className="absolute inset-x-6 bottom-2 h-10 rounded-full bg-amber/10 blur-2xl" />
+          <CatFigure pose={cat.pose} coat={cat.coat ?? "black"} className="relative mx-auto w-full max-w-[22rem]" />
+          <div className="mx-auto h-px max-w-[22rem] bg-line" />
+        </div>
+      )}
+    </header>
+  );
+}

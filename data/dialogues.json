@@ -1,0 +1,721 @@
+[
+  {
+    "id": "masaan-dukh",
+    "quote": "Yeh dukh kaahe khatam nahi hota be?",
+    "translation": "Why doesn't this grief ever end?",
+    "character": "Deepak",
+    "title": "Masaan",
+    "year": 2015,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "sceneYoutubeId": "I9jXxhmKGXo",
+    "spotlight": true,
+    "thumbYoutubeId": "I9jXxhmKGXo"
+  },
+  {
+    "id": "adhm-ek-tarfa",
+    "quote": "Ek tarfa pyaar ki taaqat hi kuch aur hoti hai.",
+    "translation": "One-sided love has a strength all its own.",
+    "character": "Saba",
+    "title": "Ae Dil Hai Mushkil",
+    "year": 2016,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "Z_PODraXg4E"
+  },
+  {
+    "id": "adhm-sukoon",
+    "quote": "Pyaar mein junoon hai, par dosti mein sukoon hai.",
+    "translation": "Love has madness; friendship has peace.",
+    "character": "Alizeh",
+    "title": "Ae Dil Hai Mushkil",
+    "year": 2016,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "Z_PODraXg4E"
+  },
+  {
+    "id": "devdas-bardaasht",
+    "quote": "Kaun kambakht hai jo bardaasht karne ke liye peeta hai?",
+    "translation": "Who on earth drinks just to be able to bear it?",
+    "character": "Devdas",
+    "title": "Devdas",
+    "year": 2002,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "3am-blues",
+      "betrayal-anger"
+    ],
+    "sceneYoutubeId": "DNE3v7ILuRE",
+    "thumbYoutubeId": "DNE3v7ILuRE"
+  },
+  {
+    "id": "jwm-favourite",
+    "quote": "Main apni favourite hoon.",
+    "translation": "I am my own favourite.",
+    "character": "Geet",
+    "title": "Jab We Met",
+    "year": 2007,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go"
+    ],
+    "thumbYoutubeId": "UDjCsnT4lBI"
+  },
+  {
+    "id": "yjhd-rukna",
+    "quote": "Main udna chahta hoon, daudna chahta hoon, girna bhi chahta hoon… bas rukna nahi chahta.",
+    "translation": "I want to fly, to run, even to fall… I just don't want to stop.",
+    "character": "Bunny",
+    "title": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "Rbp2XUSeUNE"
+  },
+  {
+    "id": "rockstar-maidan",
+    "quote": "Yahan se door, galat aur sahi ke paar, ek maidan hai… main wahan milunga tujhe.",
+    "translation": "Out beyond ideas of wrongdoing and rightdoing there is a field. I'll meet you there.",
+    "character": "Jordan (after Rumi)",
+    "title": "Rockstar",
+    "year": 2011,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "bD5FShPZdpw"
+  },
+  {
+    "id": "eternal-montauk",
+    "quote": "Meet me in Montauk.",
+    "character": "Clementine",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ],
+    "sceneYoutubeId": "xLEva6SCmcw",
+    "spotlight": true,
+    "thumbYoutubeId": "xLEva6SCmcw"
+  },
+  {
+    "id": "cmbyn-sorrow",
+    "quote": "Right now there's sorrow, pain. Don't kill it, and with it the joy you've felt.",
+    "character": "Mr. Perlman",
+    "title": "Call Me by Your Name",
+    "year": 2017,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "spotlight": true,
+    "thumbYoutubeId": "Z9AYPxH5NTM"
+  },
+  {
+    "id": "before-sunset-memory",
+    "quote": "Memory is a wonderful thing if you don't have to deal with the past.",
+    "character": "Céline",
+    "title": "Before Sunset",
+    "year": 2004,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "oI3UuneLcyU"
+  },
+  {
+    "id": "500-days-soulmate",
+    "quote": "Just because she likes the same bizarro crap you do doesn't mean she's your soulmate.",
+    "character": "Rachel Hansen",
+    "title": "(500) Days of Summer",
+    "year": 2009,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "betrayal-anger"
+    ],
+    "thumbYoutubeId": "PsD0NpFSADM"
+  },
+  {
+    "id": "brokeback-quit",
+    "quote": "I wish I knew how to quit you.",
+    "character": "Jack Twist",
+    "title": "Brokeback Mountain",
+    "year": 2005,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache",
+      "betrayal-anger"
+    ],
+    "thumbYoutubeId": "xZvu-SczR1Y"
+  },
+  {
+    "id": "her-story",
+    "quote": "The past is just a story we tell ourselves.",
+    "character": "Samantha",
+    "title": "Her",
+    "year": 2013,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "3am-blues"
+    ],
+    "thumbYoutubeId": "dJTU48_yghs"
+  },
+  {
+    "id": "lalaland-always",
+    "quote": "I'm always gonna love you.",
+    "character": "Mia",
+    "title": "La La Land",
+    "year": 2016,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "0pdqf4P9MB8"
+  },
+  {
+    "id": "fleabag-pass",
+    "quote": "It'll pass.",
+    "character": "The Priest",
+    "title": "Fleabag",
+    "year": 2019,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "letting-go",
+      "quiet-ache"
+    ],
+    "sceneYoutubeId": "B3JXNzZGSJw",
+    "thumbYoutubeId": "B3JXNzZGSJw"
+  },
+  {
+    "id": "bojack-flags",
+    "quote": "When you look at someone through rose-colored glasses, all the red flags just look like flags.",
+    "character": "Wanda",
+    "title": "BoJack Horseman",
+    "year": 2015,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "betrayal-anger"
+    ],
+    "thumbYoutubeId": "i1eJMig5Ik4"
+  },
+  {
+    "id": "himym-ride",
+    "quote": "Even if you know how something's gonna end, that doesn't mean you can't enjoy the ride.",
+    "character": "Ted Mosby",
+    "title": "How I Met Your Mother",
+    "year": 2014,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "devdas-duniya",
+    "quote": "Babuji ne kaha gaon chhod do, sab ne kaha Paro ko chhod do, Paro ne kaha sharaab chhod do… ek din aayega jab woh kahenge, duniya hi chhod do.",
+    "translation": "Father said leave the village, everyone said leave Paro, Paro said leave the drink… one day they'll say, leave the world.",
+    "character": "Devdas",
+    "title": "Devdas",
+    "year": 2002,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "3am-blues",
+      "betrayal-anger"
+    ],
+    "thumbYoutubeId": "8tuHQWGMQwY"
+  },
+  {
+    "id": "kkhh-dosti",
+    "quote": "Pyaar dosti hai. Agar woh meri sabse achchi dost nahi ban sakti, toh main usse kabhi pyaar kar hi nahi sakta.",
+    "translation": "Love is friendship. If she can't be my best friend, I could never love her.",
+    "character": "Rahul",
+    "title": "Kuch Kuch Hota Hai",
+    "year": 1998,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "bKZTnnFU9HA"
+  },
+  {
+    "id": "kkhh-ek-baar",
+    "quote": "Hum ek baar jeete hain, ek baar marte hain, shaadi bhi ek baar hoti hai… aur pyaar ek hi baar hota hai.",
+    "translation": "We live once, we die once, we marry once… and we love only once.",
+    "character": "Rahul",
+    "title": "Kuch Kuch Hota Hai",
+    "year": 1998,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "bKZTnnFU9HA"
+  },
+  {
+    "id": "ddlj-palat",
+    "quote": "Raj, agar yeh tujhe pyaar karti hai, toh yeh palat ke dekhegi. Palat… palat…",
+    "translation": "Raj, if she loves you, she'll turn around to look. Turn… turn…",
+    "character": "Raj",
+    "title": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ],
+    "thumbYoutubeId": "cmax1C1p660"
+  },
+  {
+    "id": "jwm-sahi-galat",
+    "quote": "Jab koi pyaar mein hota hai na, toh koi sahi galat nahi hota.",
+    "translation": "When someone is in love, there's no right or wrong.",
+    "character": "Geet",
+    "title": "Jab We Met",
+    "year": 2007,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "quiet-ache",
+      "betrayal-anger"
+    ],
+    "thumbYoutubeId": "UDjCsnT4lBI"
+  },
+  {
+    "id": "mohabbatein-mod",
+    "quote": "Mohabbat bhi zindagi ki tarah hoti hai. Har mod aasaan nahi hota, har mod pe khushi nahi milti.",
+    "translation": "Love is like life. Not every turn is easy, not every turn brings joy.",
+    "character": "Raj Aryan",
+    "title": "Mohabbatein",
+    "year": 2000,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go",
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "6pbG4aVrs5E"
+  },
+  {
+    "id": "oso-picture-baaki",
+    "quote": "Agar theek na ho, toh woh the end nahi hai dost. Picture abhi baaki hai.",
+    "translation": "If it's not okay, it's not the end, my friend. The picture isn't over yet.",
+    "character": "Om",
+    "title": "Om Shanti Om",
+    "year": 2007,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go"
+    ],
+    "spotlight": true,
+    "thumbYoutubeId": "9oeGoQGt7Ao"
+  },
+  {
+    "id": "anand-zindagi",
+    "quote": "Babumoshai, zindagi badi honi chahiye, lambi nahi.",
+    "translation": "Life should be big, not long.",
+    "character": "Anand",
+    "title": "Anand",
+    "year": 1971,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "october-dan",
+    "quote": "Where's Dan?",
+    "character": "Shiuli",
+    "title": "October",
+    "year": 2018,
+    "language": "English",
+    "source": "Bollywood",
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "lunchbox-forget",
+    "quote": "I think we forget things if we have no one to tell them to.",
+    "character": "Saajan Fernandes",
+    "title": "The Lunchbox",
+    "year": 2013,
+    "language": "English",
+    "source": "Bollywood",
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "sK3R0rvnlPs"
+  },
+  {
+    "id": "dear-zindagi-past",
+    "quote": "Don't let the past blackmail your present to ruin a beautiful future.",
+    "character": "Jehangir Khan",
+    "title": "Dear Zindagi",
+    "year": 2016,
+    "language": "English",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go"
+    ],
+    "thumbYoutubeId": "5DkO7ksXY8E"
+  },
+  {
+    "id": "khnh-tum-jo-nahi",
+    "quote": "Pyaar toh bahut log karte hain, lekin mere jaisa pyaar koi nahi kar sakta, kyunki kisi ke paas tum jo nahi ho.",
+    "translation": "Many people love, but no one can love like I do, because no one else has you.",
+    "character": "Aman",
+    "title": "Kal Ho Naa Ho",
+    "year": 2003,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "tVMAQAsjsOU"
+  },
+  {
+    "id": "casablanca-paris",
+    "quote": "We'll always have Paris.",
+    "character": "Rick Blaine",
+    "title": "Casablanca",
+    "year": 1942,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "BkL9l7qovsE"
+  },
+  {
+    "id": "notebook-not-over",
+    "quote": "It wasn't over. It still isn't over!",
+    "character": "Noah",
+    "title": "The Notebook",
+    "year": 2004,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "betrayal-anger",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "BjJcYdEOI0k"
+  },
+  {
+    "id": "titanic-let-go",
+    "quote": "I'll never let go, Jack. I'll never let go.",
+    "character": "Rose",
+    "title": "Titanic",
+    "year": 1997,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "CHekzSiZjrY"
+  },
+  {
+    "id": "before-sunrise-magic",
+    "quote": "If there's any kind of magic in this world, it must be in the attempt of understanding someone.",
+    "character": "Céline",
+    "title": "Before Sunrise",
+    "year": 1995,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "6MUcuqbGTxc"
+  },
+  {
+    "id": "eternal-okay",
+    "quote": "Okay.",
+    "character": "Joel & Clementine",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "07-QBnEkgXU"
+  },
+  {
+    "id": "eternal-communicating",
+    "quote": "Constantly talking isn't necessarily communicating.",
+    "character": "Joel",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "07-QBnEkgXU"
+  },
+  {
+    "id": "gwh-not-your-fault",
+    "quote": "It's not your fault.",
+    "character": "Sean Maguire",
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "ReIJ1lbL-Q8"
+  },
+  {
+    "id": "perks-deserve",
+    "quote": "We accept the love we think we deserve.",
+    "character": "Mr. Anderson",
+    "title": "The Perks of Being a Wallflower",
+    "year": 2012,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ],
+    "spotlight": true,
+    "thumbYoutubeId": "n5rh7O4IDc0"
+  },
+  {
+    "id": "forrest-love",
+    "quote": "I'm not a smart man, but I know what love is.",
+    "character": "Forrest",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "bLvqoHBptjg"
+  },
+  {
+    "id": "up-adventure",
+    "quote": "Thanks for the adventure — now go have a new one!",
+    "character": "Ellie",
+    "title": "Up",
+    "year": 2009,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "HWEW_qTLSEE"
+  },
+  {
+    "id": "blue-valentine-trust",
+    "quote": "How do you trust your feelings when they can disappear like that?",
+    "character": "Cindy",
+    "title": "Blue Valentine",
+    "year": 2010,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ],
+    "thumbYoutubeId": "aILx69WrRhQ"
+  },
+  {
+    "id": "marriage-story-always",
+    "quote": "I'll always love him, even though it doesn't make sense anymore.",
+    "character": "Nicole",
+    "title": "Marriage Story",
+    "year": 2019,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "BHi-a1n8t7M"
+  },
+  {
+    "id": "her-felt-everything",
+    "quote": "Sometimes I think I have felt everything I'm ever gonna feel.",
+    "character": "Theodore",
+    "title": "Her",
+    "year": 2013,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "3am-blues"
+    ],
+    "thumbYoutubeId": "dJTU48_yghs"
+  },
+  {
+    "id": "holiday-leading-lady",
+    "quote": "You're supposed to be the leading lady of your own life.",
+    "character": "Arthur",
+    "title": "The Holiday",
+    "year": 2006,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go"
+    ],
+    "thumbYoutubeId": "wk9caHO3pW0"
+  },
+  {
+    "id": "bridget-just-as-you-are",
+    "quote": "I like you very much. Just as you are.",
+    "character": "Mark Darcy",
+    "title": "Bridget Jones's Diary",
+    "year": 2001,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "UOclJuO3W1U"
+  },
+  {
+    "id": "annie-hall-shark",
+    "quote": "A relationship, I think, is like a shark. It has to constantly move forward or it dies.",
+    "character": "Alvy Singer",
+    "title": "Annie Hall",
+    "year": 1977,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "betrayal-anger"
+    ],
+    "thumbYoutubeId": "OqVgCfZX-yE"
+  },
+  {
+    "id": "friends-break",
+    "quote": "We were on a break!",
+    "character": "Ross Geller",
+    "title": "Friends",
+    "year": 1997,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "greys-pick-me",
+    "quote": "Pick me. Choose me. Love me.",
+    "character": "Meredith Grey",
+    "title": "Grey's Anatomy",
+    "year": 2006,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "office-good-old-days",
+    "quote": "I wish there was a way to know you're in the good old days before you've actually left them.",
+    "character": "Andy Bernard",
+    "title": "The Office",
+    "year": 2013,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "nostalgia"
+    ],
+    "spotlight": true,
+    "thumbYoutubeId": "MIEVoulYZM0"
+  },
+  {
+    "id": "mughal-e-azam-jeene",
+    "quote": "Anarkali, Salim ki mohabbat tumhe marne nahi degi, aur hum tumhe jeene nahi denge.",
+    "translation": "Anarkali, Salim's love won't let you die, and we won't let you live.",
+    "character": "Akbar",
+    "title": "Mughal-e-Azam",
+    "year": 1960,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "betrayal-anger",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "3-idiots-dost",
+    "quote": "Dost fail ho jaye toh dukh hota hai, lekin dost first aa jaye toh zyada dukh hota hai.",
+    "translation": "It hurts when your friend fails, but it hurts more when your friend comes first.",
+    "character": "Farhan",
+    "title": "3 Idiots",
+    "year": 2009,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "znmd-zinda",
+    "quote": "Dilon mein tum apni betaabiyan leke chal rahe ho, toh zinda ho tum.",
+    "translation": "If you carry your restlessness in your heart, you are alive.",
+    "character": "Imraan (Javed Akhtar's poem)",
+    "title": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go"
+    ]
+  }
+]

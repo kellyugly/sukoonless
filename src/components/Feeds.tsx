@@ -1,0 +1,344 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import type { Article, ArticleCategory, Dialogue, DialogueLanguage, DialogueSource, Meme, Movie, Song } from "@/lib/types";
+import { DIALOGUE_LANGUAGES, DIALOGUE_SOURCES } from "@/lib/types";
+import { byMood, useMood } from "./MoodProvider";
+import { MoodPills, Pill } from "./MoodPills";
+import { ArticleRow, DialogueCard, MemeCard, MovieCard, SongCard, SongRow } from "./Cards";
+import { Empty } from "./Home";
+import { LoadMore, useInfinite } from "./Infinite";
+import { usePlayer } from "./Player";
+import { Vinyl } from "./Cat";
+import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
+import { Shelves } from "./Shelves";
+
+function Count({ n, noun }: { n: number; noun: string }) {
+  return (
+    <p className="text-sm text-faint" aria-live="polite">
+      {n} {noun}
+      {n === 1 ? "" : "s"}
+    </p>
+  );
+}
+
+/* ---------------------------------------------------------------- Music */
+
+export function MusicFeed({ songs: all }: { songs: Song[] }) {
+  const { mood } = useMood();
+  const { playAll } = usePlayer();
+  const { lang, t } = usePrefs();
+  const songs = useMemo(() => songsFor(all, lang), [all, lang]);
+  const [view, setView] = useState<"cards" | "list">("cards");
+  const [q, setQ] = useState("");
+
+  const list = useMemo(() => {
+    const q2 = q.trim().toLowerCase();
+    return byMood(songs, mood).filter(
+      (s) => !q2 || `${s.title} ${s.artist} ${s.album}`.toLowerCase().includes(q2),
+    );
+  }, [songs, mood, q]);
+  const inf = useInfinite(list, `${mood}|${q}|${view}|${lang}`, view === "list" ? 40 : 12);
+
+  return (
+    <>
+      <div className="flex flex-col gap-6">
+        <div className="flex flex-wrap items-center gap-3">
+          <button type="button" className="btn-jazz" onClick={() => playAll(list)}>
+            <Vinyl className="h-8 w-8" /> {t("music.playAll")} {list.length}
+          </button>
+          <button type="button" className="btn-ghost" onClick={() => playAll(list, { shuffle: true })}>
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" /></svg>
+            {t("music.shuffle")}
+          </button>
+          <label className="ml-auto flex min-w-56 flex-1 items-center gap-2 rounded-full border border-line px-4 py-2 text-sm text-muted focus-within:border-dusk sm:flex-none">
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <input
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              placeholder={t("music.search")}
+              className="w-full bg-transparent text-paper placeholder:text-faint focus:outline-none"
+              aria-label="Search songs"
+            />
+          </label>
+        </div>
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <MoodPills />
+          <div className="flex items-center gap-4">
+            <Count n={list.length} noun="track" />
+            <div role="group" aria-label="View" className="flex rounded-full border border-line p-0.5 text-xs">
+              {(["cards", "list"] as const).map((v) => (
+                <button
+                  key={v}
+                  type="button"
+                  aria-pressed={view === v}
+                  onClick={() => setView(v)}
+                  className={`cursor-pointer rounded-full px-3 py-1 capitalize ${view === v ? "bg-paper text-night" : "text-muted hover:text-paper"}`}
+                >
+                  {v === "list" ? "Tracklist" : "Cards"}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {!q && <Shelves songs={byMood(songs, mood)} />}
+
+      <h2 className="mt-20 mb-2 font-serif text-3xl text-paper">{t("music.everything")}</h2>
+      <div className="mt-6">
+        {list.length === 0 ? (
+          <Empty />
+        ) : view === "cards" ? (
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {inf.shown.map((s) => (
+              <SongCard key={s.id} song={s} queue={list} />
+            ))}
+          </div>
+        ) : (
+          <ol className="card divide-y divide-line/50 p-2">
+            {inf.shown.map((s, i) => (
+              <SongRow key={s.id} song={s} queue={list} n={i + 1} />
+            ))}
+          </ol>
+        )}
+        {list.length > 0 && <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />}
+      </div>
+    </>
+  );
+}
+
+/* ------------------------------------------------------------ Dialogues */
+
+export function DialoguesVault({ dialogues: all }: { dialogues: Dialogue[] }) {
+  const { mood } = useMood();
+  const { lang: siteLang } = usePrefs();
+  const dialogues = useMemo(() => dialoguesFor(all, siteLang), [all, siteLang]);
+  const [lang, setLang] = useState<DialogueLanguage | null>(null);
+  const [source, setSource] = useState<DialogueSource | null>(null);
+
+  const list = useMemo(
+    () => byMood(dialogues, mood).filter((d) => (!lang || d.language === lang) && (!source || d.source === source)),
+    [dialogues, mood, lang, source],
+  );
+  const inf = useInfinite(list, `${mood}|${lang}|${source}|${siteLang}`, 10);
+
+  return (
+    <>
+      <div className="card space-y-5 p-5 sm:p-6">
+        <FilterRow label="Language">
+          <Pill tone="dusk" active={lang === null} onClick={() => setLang(null)}>Any</Pill>
+          {DIALOGUE_LANGUAGES.map((l) => (
+            <Pill key={l} tone="dusk" active={lang === l} onClick={() => setLang(lang === l ? null : l)}>
+              {l}
+            </Pill>
+          ))}
+        </FilterRow>
+        <FilterRow label="Source">
+          <Pill tone="dusk" active={source === null} onClick={() => setSource(null)}>Any</Pill>
+          {DIALOGUE_SOURCES.map((s) => (
+            <Pill key={s} tone="dusk" active={source === s} onClick={() => setSource(source === s ? null : s)}>
+              {s}
+            </Pill>
+          ))}
+        </FilterRow>
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+          <p className="eyebrow w-24 shrink-0 pt-3">Mood</p>
+          <MoodPills className="min-w-0" />
+        </div>
+      </div>
+
+      <div className="mt-6 flex justify-end">
+        <Count n={list.length} noun="dialogue" />
+      </div>
+      <div className="mt-4">
+        {list.length ? (
+          <>
+            <div className="grid gap-6 md:grid-cols-2">
+              {inf.shown.map((d) => (
+                <DialogueCard key={d.id} d={d} />
+              ))}
+            </div>
+            <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />
+          </>
+        ) : (
+          <Empty text="No dialogues match all of those filters yet." />
+        )}
+      </div>
+    </>
+  );
+}
+
+function FilterRow({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+      <p className="eyebrow w-24 shrink-0">{label}</p>
+      <div role="group" aria-label={label} className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 sm:mx-0 sm:flex-wrap sm:px-0">
+        {children}
+      </div>
+    </div>
+  );
+}
+
+/* ---------------------------------------------------------------- Watch */
+
+type Region = "all" | "india" | "global";
+
+export function WatchFeed({ movies: all }: { movies: Movie[] }) {
+  const { mood } = useMood();
+  const { lang } = usePrefs();
+  const movies = useMemo(() => moviesFor(all, lang), [all, lang]);
+  const [region, setRegion] = useState<Region>("all");
+  const [format, setFormat] = useState<"all" | Movie["format"]>("all");
+
+  const list = useMemo(
+    () =>
+      byMood(movies, mood).filter((m) => {
+        const indian = m.origin === "Bollywood" || m.origin === "Indian OTT" || m.origin === "Indian Cinema";
+        if (region === "india" && !indian) return false;
+        if (region === "global" && indian) return false;
+        if (format !== "all" && m.format !== format) return false;
+        return true;
+      }),
+    [movies, mood, region, format],
+  );
+  const inf = useInfinite(list, `${mood}|${region}|${format}|${lang}`, 12);
+
+  return (
+    <>
+      <div className="card space-y-5 p-5 sm:p-6">
+        <FilterRow label="From">
+          <Pill tone="dusk" active={region === "all"} onClick={() => setRegion("all")}>Everywhere</Pill>
+          <Pill tone="dusk" active={region === "india"} onClick={() => setRegion("india")}>Indian cinema & OTT</Pill>
+          <Pill tone="dusk" active={region === "global"} onClick={() => setRegion("global")}>Hollywood & international</Pill>
+        </FilterRow>
+        <FilterRow label="Format">
+          <Pill tone="dusk" active={format === "all"} onClick={() => setFormat("all")}>Both</Pill>
+          <Pill tone="dusk" active={format === "Film"} onClick={() => setFormat("Film")}>Films</Pill>
+          <Pill tone="dusk" active={format === "Series"} onClick={() => setFormat("Series")}>Series</Pill>
+        </FilterRow>
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+          <p className="eyebrow w-24 shrink-0 pt-3">Mood</p>
+          <MoodPills className="min-w-0" />
+        </div>
+      </div>
+      <div className="mt-6 flex justify-end">
+        <Count n={list.length} noun="title" />
+      </div>
+      <div className="mt-4">
+        {list.length ? (
+          <>
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {inf.shown.map((m) => (
+                <MovieCard key={m.id} m={m} />
+              ))}
+            </div>
+            <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />
+          </>
+        ) : (
+          <Empty />
+        )}
+      </div>
+    </>
+  );
+}
+
+/* ---------------------------------------------------------------- Reads */
+
+export function ReadsFeed({
+  articles,
+  categories,
+}: {
+  articles: Article[];
+  categories: Record<ArticleCategory, { label: string; blurb: string }>;
+}) {
+  const { mood } = useMood();
+  const { lang } = usePrefs();
+  const [cat, setCat] = useState<ArticleCategory | null>(null);
+  const list = useMemo(() => byMood(articlesFor(articles, lang), mood).filter((a) => !cat || a.category === cat), [articles, mood, cat, lang]);
+  const inf = useInfinite(list, `${mood}|${cat}`, 8);
+
+  return (
+    <div className="grid gap-12 lg:grid-cols-[1fr_18rem]">
+      <div className="min-w-0">
+        <div role="tablist" aria-label="Categories" className="no-scrollbar -mx-5 flex gap-6 overflow-x-auto border-b border-line px-5 sm:mx-0 sm:px-0">
+          <Tab active={cat === null} onClick={() => setCat(null)}>All</Tab>
+          {(Object.keys(categories) as ArticleCategory[]).map((c) => (
+            <Tab key={c} active={cat === c} onClick={() => setCat(c)}>
+              {categories[c].label}
+            </Tab>
+          ))}
+        </div>
+        {cat && <p className="mt-5 max-w-2xl font-serif text-lg text-muted italic">{categories[cat].blurb}</p>}
+        <div className="mt-6">
+          {list.length ? (
+            <>
+              {inf.shown.map((a) => (
+                <ArticleRow key={a.slug} a={a} />
+              ))}
+              <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />
+            </>
+          ) : (
+            <Empty />
+          )}
+        </div>
+      </div>
+
+      <aside className="space-y-8 lg:sticky lg:top-28 lg:self-start">
+        <div>
+          <p className="eyebrow mb-4">Filter by mood</p>
+          <MoodPills />
+        </div>
+        <div className="card p-5">
+          <p className="eyebrow">How we write</p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">
+            We only draw on what people have said publicly themselves. No speculation, no blame, no “who did it” — just what the headlines missed.
+          </p>
+        </div>
+      </aside>
+    </div>
+  );
+}
+
+function Tab({ active, onClick, children }: { active: boolean; onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button
+      type="button"
+      role="tab"
+      aria-selected={active}
+      onClick={onClick}
+      className={`-mb-px shrink-0 cursor-pointer border-b py-3 text-sm whitespace-nowrap transition-colors ${
+        active ? "border-amber text-paper" : "border-transparent text-muted hover:text-paper"
+      }`}
+    >
+      {children}
+    </button>
+  );
+}
+
+/* -------------------------------------------------------------- Lighter */
+
+export function LighterFeed({ memes }: { memes: Meme[] }) {
+  const { mood } = useMood();
+  const list = useMemo(() => byMood(memes, mood), [memes, mood]);
+  const inf = useInfinite(list, `${mood}`, 15);
+  return (
+    <>
+      <MoodPills />
+      <div className="mt-10">
+        {list.length ? (
+          <>
+            <div className="columns-1 gap-6 sm:columns-2 lg:columns-3 [&>*]:mb-6 [&>*]:break-inside-avoid">
+              {inf.shown.map((m) => (
+                <MemeCard key={m.id} m={m} />
+              ))}
+            </div>
+            <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />
+          </>
+        ) : (
+          <Empty />
+        )}
+      </div>
+    </>
+  );
+}
