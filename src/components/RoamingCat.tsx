@@ -2,7 +2,8 @@
 
 /**
  * A cat that lives along the bottom of the page. It strolls about at its own
- * pace, sits, curls up and purrs, and sometimes bats a ball of wool around.
+ * pace, sits and slow-blinks, grooms a paw, curls up and purrs, and sometimes
+ * wiggles and pounces on a ball of wool.
  * Tap it and it purrs. It never blocks anything, stays out of the player's way,
  * keeps still for people who prefer reduced motion, and can be sent to sleep
  * from the footer.
@@ -59,10 +60,13 @@ export function RoamingCat() {
         setPose("sit");
         later(3 + Math.random() * 5, next);
       });
-    } else if (r < 0.65) {
+    } else if (r < 0.58) {
       setPose("sit");
       later(5 + Math.random() * 6, next);
-    } else if (r < 0.85) {
+    } else if (r < 0.68) {
+      setPose("groom");
+      later(4 + Math.random() * 4, next);
+    } else if (r < 0.86) {
       setPose("loaf");
       later(12 + Math.random() * 14, next);
     } else {

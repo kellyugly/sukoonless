@@ -12,6 +12,10 @@ export const MOOD_IDS = [
   "betrayal-anger",
   "letting-go",
   "nostalgia",
+  "lonely",
+  "grief",
+  "burnt-out",
+  "homesick",
 ] as const;
 
 export type MoodId = (typeof MOOD_IDS)[number];
@@ -133,6 +137,24 @@ export interface Whisper {
   date: string;
   /** true = written by the Sukoonless team to start the wall. */
   seed?: boolean;
+}
+
+export const SHELF_KINDS = ["book", "poetry", "essay", "podcast"] as const;
+export type ShelfKind = (typeof SHELF_KINDS)[number];
+
+/** data/shelf.json — books, poetry, essays and podcasts, sorted by mood. */
+export interface ShelfItem {
+  id: string;
+  kind: ShelfKind;
+  title: string;
+  /** Author, poet, or podcast host(s). */
+  by: string;
+  year: number;
+  /** Language it is read or heard in. */
+  lang: "hindi" | "english";
+  moods: MoodId[];
+  /** One or two honest sentences, in our own words. */
+  note: string;
 }
 
 /** data/memes.json — text-only, original, kind. */

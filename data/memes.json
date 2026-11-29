@@ -81,7 +81,8 @@
     "setup": "My cat, watching me cry to Jagjit Singh at 2 AM:",
     "punchline": "*slowly blinks* *knocks glass off table* — honestly, fair feedback.",
     "moods": [
-      "3am-blues"
+      "3am-blues",
+      "lonely"
     ]
   },
   {
@@ -89,7 +90,8 @@
     "setup": "Day 1 of my healing era: journaling, yoga, green tea.",
     "punchline": "Day 3: Maggi, Devdas, and a 47-minute voice note to my best friend.",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "burnt-out"
     ]
   },
   {
@@ -167,7 +169,8 @@
     "setup": "Chai count today: 6.",
     "punchline": "Emotional state: steeped.",
     "moods": [
-      "quiet-ache"
+      "quiet-ache",
+      "burnt-out"
     ]
   },
   {
@@ -175,7 +178,8 @@
     "setup": "Therapist: Do you have a support system?",
     "punchline": "Me: I have a cat who sits on my laptop whenever I start typing a text to my ex.",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "lonely"
     ]
   },
   {
@@ -193,7 +197,8 @@
     "punchline": "Mom: *makes my favourite food for no reason* — she knows.",
     "moods": [
       "quiet-ache",
-      "nostalgia"
+      "nostalgia",
+      "homesick"
     ]
   },
   {
@@ -201,7 +206,8 @@
     "setup": "Breakup glow-up plan: new haircut, new wardrobe, new me.",
     "punchline": "Actual result: same me, slightly shorter bangs I regret.",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "burnt-out"
     ]
   },
   {
@@ -210,7 +216,8 @@
     "punchline": "Main character of a film nobody's watching. Including me.",
     "moods": [
       "3am-blues",
-      "nostalgia"
+      "nostalgia",
+      "lonely"
     ]
   },
   {
@@ -244,7 +251,8 @@
     "setup": "Me at 11 PM: early night today.",
     "punchline": "Me at 3:12 AM: watching a 2009 interview of my ex's favourite actor.",
     "moods": [
-      "3am-blues"
+      "3am-blues",
+      "lonely"
     ]
   },
   {
@@ -254,6 +262,132 @@
     "moods": [
       "betrayal-anger",
       "nostalgia"
+    ]
+  },
+  {
+    "id": "overtime",
+    "setup": "Boss: Can you stay late tonight?",
+    "punchline": "Me, already emotionally clocked out since 2022: of course.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "weekend",
+    "setup": "Plan for the weekend: rest, reset, recover.",
+    "punchline": "Actual weekend: one nap, three reels, Sunday dread at 4 PM.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "hostel-maggi",
+    "setup": "Hostel at midnight: two-minute Maggi.",
+    "punchline": "Home at midnight: Mom making parathas without asking. I miss it in my bones.",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "video-call",
+    "setup": "Family video call:",
+    "punchline": "Dad's forehead, Mom shouting 'can you hear me', the dog's nose. Ten out of ten, best call of the week.",
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "crowd",
+    "setup": "Me at a party with forty people:",
+    "punchline": "Petting the host's cat in the corner. The cat gets it.",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "groupchat",
+    "setup": "Group chat: 284 unread messages.",
+    "punchline": "Also me: nobody really knows how I'm doing. Both are true.",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "grief-wave",
+    "setup": "Grief is weird.",
+    "punchline": "Fine all week, then a song in a supermarket and I'm standing in the cereal aisle crying.",
+    "moods": [
+      "grief"
+    ]
+  },
+  {
+    "id": "their-number",
+    "setup": "Still haven't deleted their number.",
+    "punchline": "Not to text. Just because deleting it feels like losing them twice.",
+    "moods": [
+      "grief",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "selfcare",
+    "setup": "Self-care Pinterest: bubble baths, candles, journaling.",
+    "punchline": "Self-care reality: drank water, replied to one email, called it a win.",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "cat-boss",
+    "setup": "Cat watching me work late:",
+    "punchline": "Sits on the keyboard. Types 'jjjjjjjj'. Is right. Time to stop.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "new-city",
+    "setup": "New city, day 1: so exciting!",
+    "punchline": "New city, day 9: googling 'where to buy proper chai near me' at 11 PM.",
+    "moods": [
+      "homesick",
+      "lonely"
+    ]
+  },
+  {
+    "id": "talk-to-plants",
+    "setup": "Living alone update:",
+    "punchline": "Have started saying 'good morning' to my plants. They're good listeners.",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "sunday-call",
+    "setup": "Mom on the Sunday call: 'You sound tired.'",
+    "punchline": "Me, who said one word: how. How does she always know.",
+    "moods": [
+      "homesick",
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "old-photos",
+    "setup": "Opened old photos to find one document.",
+    "punchline": "Two hours later: crying at a 2016 picture of a birthday cake.",
+    "moods": [
+      "nostalgia",
+      "grief"
+    ]
+  },
+  {
+    "id": "on-leave",
+    "setup": "Out-of-office reply:",
+    "punchline": "'I'm away and will respond when I'm a person again.' Wish I could send it.",
+    "moods": [
+      "burnt-out"
     ]
   }
 ]

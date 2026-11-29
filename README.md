@@ -4,7 +4,7 @@
 
 *Sukoon* is the Hindi-Urdu word for peace — the calm after a storm. **Sukoonless** is how people
 arrive here after a heartbreak: restless, sleepless, a little lost. This is a quiet, late-night
-corner of the internet to sit with that until some of the sukoon comes back. No logins, no
+corner of the internet to sit with that — after heartbreak, grief, loneliness, burnout or a long way from home — until some of the sukoon comes back. No logins, no
 tracking walls, no hosted media.
 
 ## Pages
@@ -16,6 +16,7 @@ tracking walls, no hosted media.
 | `/dialogues` | Dialogues vault, filter by language / source / mood, copy, share, watch scene |
 | `/watch` | Films & series with spoiler-free notes, trailer pictures and where to stream |
 | `/reads` | *Even They Break* and *Voices & Interviews*, each with its own article page |
+| `/shelf` | Bookshelf & podcasts: books, poetry, essays and podcasts in Hindi and English, sorted by mood (`shelf.json`) |
 | `/lighter` | Kind, text-only jokes (`memes.json`) |
 | `/whispers` | Anonymous one-line whispers, read and approved by a person before they appear |
 | `/no-contact` | Days since you last texted them — kept only in your browser, with gentle milestone notes |

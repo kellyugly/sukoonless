@@ -1,14 +1,174 @@
 [
-  { "id": "w-two-cups", "text": "I still take two cups out of the cupboard in the morning.", "moods": ["quiet-ache"], "date": "2026-11-20", "seed": true },
-  { "id": "w-voice-note", "text": "I listen to one old voice note on bad nights. Just the first four seconds.", "moods": ["3am-blues", "nostalgia"], "date": "2026-11-20", "seed": true },
-  { "id": "w-route", "text": "I take the long way home so I don't pass their street.", "moods": ["quiet-ache"], "date": "2026-11-20", "seed": true },
-  { "id": "w-deleted", "text": "Deleted the number. Still know it by heart.", "moods": ["letting-go"], "date": "2026-11-20", "seed": true },
-  { "id": "w-mom", "text": "My mother didn't ask anything. She just made my favourite dal. That was enough.", "moods": ["quiet-ache"], "date": "2026-11-20", "seed": true },
-  { "id": "w-angry", "text": "I'm allowed to be angry about it and still wish them well. Both are true today.", "moods": ["betrayal-anger", "letting-go"], "date": "2026-11-20", "seed": true },
-  { "id": "w-3am", "text": "3:14 AM. Not texting. Just here instead.", "moods": ["3am-blues"], "date": "2026-11-20", "seed": true },
-  { "id": "w-song", "text": "There's one song I skip now. I hope one day I won't need to.", "moods": ["nostalgia"], "date": "2026-11-20", "seed": true },
-  { "id": "w-first-laugh", "text": "Laughed properly today for the first time in weeks. Felt guilty, then didn't.", "moods": ["letting-go"], "date": "2026-11-20", "seed": true },
-  { "id": "w-friend", "text": "Thank you to the friend who sat on the phone with me for two hours saying nothing.", "moods": ["quiet-ache"], "date": "2026-11-20", "seed": true },
-  { "id": "w-cooking", "text": "Learning to cook for one. Burnt the rice. Ate it anyway.", "moods": ["letting-go"], "date": "2026-11-20", "seed": true },
-  { "id": "w-rain", "text": "It rained today and I didn't think of them. Small wins.", "moods": ["letting-go", "nostalgia"], "date": "2026-11-20", "seed": true }
+  {
+    "id": "w-two-cups",
+    "text": "I still take two cups out of the cupboard in the morning.",
+    "moods": [
+      "quiet-ache"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-voice-note",
+    "text": "I listen to one old voice note on bad nights. Just the first four seconds.",
+    "moods": [
+      "3am-blues",
+      "nostalgia",
+      "grief"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-route",
+    "text": "I take the long way home so I don't pass their street.",
+    "moods": [
+      "quiet-ache"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-deleted",
+    "text": "Deleted the number. Still know it by heart.",
+    "moods": [
+      "letting-go"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-mom",
+    "text": "My mother didn't ask anything. She just made my favourite dal. That was enough.",
+    "moods": [
+      "quiet-ache",
+      "homesick"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-angry",
+    "text": "I'm allowed to be angry about it and still wish them well. Both are true today.",
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-3am",
+    "text": "3:14 AM. Not texting. Just here instead.",
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-song",
+    "text": "There's one song I skip now. I hope one day I won't need to.",
+    "moods": [
+      "nostalgia"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-first-laugh",
+    "text": "Laughed properly today for the first time in weeks. Felt guilty, then didn't.",
+    "moods": [
+      "letting-go"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-friend",
+    "text": "Thank you to the friend who sat on the phone with me for two hours saying nothing.",
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-cooking",
+    "text": "Learning to cook for one. Burnt the rice. Ate it anyway.",
+    "moods": [
+      "letting-go",
+      "lonely"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-rain",
+    "text": "It rained today and I didn't think of them. Small wins.",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "date": "2026-11-20",
+    "seed": true
+  },
+  {
+    "id": "w-hostel",
+    "text": "First Diwali away from home. Video-called the whole family and lit one diya on my windowsill.",
+    "moods": [
+      "homesick"
+    ],
+    "date": "2026-11-29",
+    "seed": true
+  },
+  {
+    "id": "w-grandad",
+    "text": "I still dial Nanu's number some evenings, just to hear it ring.",
+    "moods": [
+      "grief"
+    ],
+    "date": "2026-11-29",
+    "seed": true
+  },
+  {
+    "id": "w-office",
+    "text": "I cried in the office lift today and then presented like nothing happened.",
+    "moods": [
+      "burnt-out"
+    ],
+    "date": "2026-11-29",
+    "seed": true
+  },
+  {
+    "id": "w-weekend",
+    "text": "Spent the whole weekend not talking to anyone. It was peaceful, then it wasn't.",
+    "moods": [
+      "lonely"
+    ],
+    "date": "2026-11-29",
+    "seed": true
+  },
+  {
+    "id": "w-sleep",
+    "text": "Slept eight hours for the first time this month. Felt like a small miracle.",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "date": "2026-11-29",
+    "seed": true
+  },
+  {
+    "id": "w-dog",
+    "text": "Our dog still waits at the door at 7. So do I, a little.",
+    "moods": [
+      "grief",
+      "quiet-ache"
+    ],
+    "date": "2026-11-29",
+    "seed": true
+  }
 ]

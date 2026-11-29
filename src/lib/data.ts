@@ -11,18 +11,21 @@ import moviesJson from "@data/movies.json";
 import articlesJson from "@data/articles.json";
 import memesJson from "@data/memes.json";
 import whispersJson from "@data/whispers.json";
+import shelfJson from "@data/shelf.json";
 
 import {
   ARTICLE_CATEGORIES,
   DIALOGUE_LANGUAGES,
   DIALOGUE_SOURCES,
   MOOD_IDS,
+  SHELF_KINDS,
   type Article,
   type Dialogue,
   type Meme,
   type Movie,
   type Song,
   type Whisper,
+  type ShelfItem,
 } from "./types";
 
 function fail(file: string, id: string, msg: string): never {
@@ -89,7 +92,15 @@ whispers.forEach((w) => {
   if (w.text.length > 180) fail("whispers.json", w.id, "keep whispers to 180 characters");
 });
 
+const shelf = shelfJson as ShelfItem[];
+checkCommon("shelf.json", shelf);
+shelf.forEach((b) => {
+  if (!(SHELF_KINDS as readonly string[]).includes(b.kind)) fail("shelf.json", b.id, `kind must be ${SHELF_KINDS.join(", ")}`);
+  if (b.lang !== "hindi" && b.lang !== "english") fail("shelf.json", b.id, "lang must be hindi or english");
+});
+
 export const getSongs = (): Song[] => songs;
+export const getShelf = (): ShelfItem[] => shelf;
 export const getDialogues = (): Dialogue[] => dialogues;
 export const getMovies = (): Movie[] => movies;
 export const getArticles = (): Article[] => articles;

@@ -10,7 +10,8 @@
     "source": "Bollywood",
     "moods": [
       "3am-blues",
-      "quiet-ache"
+      "quiet-ache",
+      "grief"
     ],
     "sceneYoutubeId": "I9jXxhmKGXo",
     "spotlight": true,
@@ -87,7 +88,8 @@
     "source": "Bollywood",
     "moods": [
       "letting-go",
-      "nostalgia"
+      "nostalgia",
+      "burnt-out"
     ],
     "thumbYoutubeId": "Rbp2XUSeUNE"
   },
@@ -132,7 +134,8 @@
     "source": "Hollywood",
     "moods": [
       "quiet-ache",
-      "letting-go"
+      "letting-go",
+      "grief"
     ],
     "spotlight": true,
     "thumbYoutubeId": "Z9AYPxH5NTM"
@@ -146,7 +149,8 @@
     "language": "English",
     "source": "Hollywood",
     "moods": [
-      "nostalgia"
+      "nostalgia",
+      "homesick"
     ],
     "thumbYoutubeId": "oI3UuneLcyU"
   },
@@ -188,7 +192,8 @@
     "source": "Hollywood",
     "moods": [
       "letting-go",
-      "3am-blues"
+      "3am-blues",
+      "lonely"
     ],
     "thumbYoutubeId": "dJTU48_yghs"
   },
@@ -216,7 +221,8 @@
     "source": "OTT Series",
     "moods": [
       "letting-go",
-      "quiet-ache"
+      "quiet-ache",
+      "grief"
     ],
     "sceneYoutubeId": "B3JXNzZGSJw",
     "thumbYoutubeId": "B3JXNzZGSJw"
@@ -302,7 +308,8 @@
     "source": "Bollywood",
     "moods": [
       "nostalgia",
-      "3am-blues"
+      "3am-blues",
+      "homesick"
     ],
     "thumbYoutubeId": "cmax1C1p660"
   },
@@ -346,7 +353,8 @@
     "language": "Hindi",
     "source": "Bollywood",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "burnt-out"
     ],
     "spotlight": true,
     "thumbYoutubeId": "9oeGoQGt7Ao"
@@ -362,7 +370,8 @@
     "source": "Bollywood",
     "moods": [
       "letting-go",
-      "nostalgia"
+      "nostalgia",
+      "grief"
     ]
   },
   {
@@ -375,7 +384,8 @@
     "source": "Bollywood",
     "moods": [
       "quiet-ache",
-      "3am-blues"
+      "3am-blues",
+      "grief"
     ]
   },
   {
@@ -388,7 +398,8 @@
     "source": "Bollywood",
     "moods": [
       "3am-blues",
-      "quiet-ache"
+      "quiet-ache",
+      "lonely"
     ],
     "thumbYoutubeId": "sK3R0rvnlPs"
   },
@@ -401,7 +412,8 @@
     "language": "English",
     "source": "Bollywood",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "burnt-out"
     ],
     "thumbYoutubeId": "5DkO7ksXY8E"
   },
@@ -430,7 +442,8 @@
     "source": "Hollywood",
     "moods": [
       "nostalgia",
-      "letting-go"
+      "letting-go",
+      "homesick"
     ],
     "thumbYoutubeId": "BkL9l7qovsE"
   },
@@ -511,7 +524,8 @@
     "source": "Hollywood",
     "moods": [
       "quiet-ache",
-      "letting-go"
+      "letting-go",
+      "grief"
     ],
     "thumbYoutubeId": "ReIJ1lbL-Q8"
   },
@@ -554,7 +568,8 @@
     "source": "Hollywood",
     "moods": [
       "letting-go",
-      "nostalgia"
+      "nostalgia",
+      "grief"
     ],
     "thumbYoutubeId": "HWEW_qTLSEE"
   },
@@ -595,7 +610,8 @@
     "language": "English",
     "source": "Hollywood",
     "moods": [
-      "3am-blues"
+      "3am-blues",
+      "lonely"
     ],
     "thumbYoutubeId": "dJTU48_yghs"
   },
@@ -608,7 +624,8 @@
     "language": "English",
     "source": "Hollywood",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "burnt-out"
     ],
     "thumbYoutubeId": "wk9caHO3pW0"
   },
@@ -661,7 +678,8 @@
     "source": "OTT Series",
     "moods": [
       "quiet-ache",
-      "3am-blues"
+      "3am-blues",
+      "lonely"
     ]
   },
   {
@@ -673,7 +691,8 @@
     "language": "English",
     "source": "OTT Series",
     "moods": [
-      "nostalgia"
+      "nostalgia",
+      "homesick"
     ],
     "spotlight": true,
     "thumbYoutubeId": "MIEVoulYZM0"
@@ -715,7 +734,241 @@
     "language": "Hindi",
     "source": "Bollywood",
     "moods": [
+      "letting-go",
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "ted-lasso-curious",
+    "quote": "Be curious, not judgmental.",
+    "character": "Ted Lasso (quoting Walt Whitman)",
+    "title": "Ted Lasso",
+    "year": 2021,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "soul-every-minute",
+    "quote": "I'm going to live every minute of it.",
+    "character": "Joe Gardner",
+    "title": "Soul",
+    "year": 2020,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out",
       "letting-go"
+    ],
+    "thumbYoutubeId": "xOsLIiBStEs"
+  },
+  {
+    "id": "lady-bird-attention",
+    "quote": "Don't you think maybe they are the same thing? Love and attention?",
+    "character": "Sister Sarah Joan",
+    "title": "Lady Bird",
+    "year": 2017,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "cNi_HC839Wo"
+  },
+  {
+    "id": "nemo-keep-swimming",
+    "quote": "Just keep swimming.",
+    "character": "Dory",
+    "title": "Finding Nemo",
+    "year": 2003,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "9oQ628Seb9w"
+  },
+  {
+    "id": "frozen-melting",
+    "quote": "Some people are worth melting for.",
+    "character": "Olaf",
+    "title": "Frozen",
+    "year": 2013,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia",
+      "lonely"
+    ],
+    "thumbYoutubeId": "TbQm5doF_Uc"
+  },
+  {
+    "id": "lion-king-past",
+    "quote": "Oh yes, the past can hurt. But the way I see it, you can either run from it, or learn from it.",
+    "character": "Rafiki",
+    "title": "The Lion King",
+    "year": 1994,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "grief"
+    ],
+    "thumbYoutubeId": "lFzVJEksoDY"
+  },
+  {
+    "id": "gwtw-tomorrow",
+    "quote": "After all, tomorrow is another day!",
+    "character": "Scarlett O'Hara",
+    "title": "Gone with the Wind",
+    "year": 1939,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go"
+    ],
+    "thumbYoutubeId": "0X94oZgJis4"
+  },
+  {
+    "id": "ferris-life-moves",
+    "quote": "Life moves pretty fast. If you don't stop and look around once in a while, you could miss it.",
+    "character": "Ferris Bueller",
+    "title": "Ferris Bueller's Day Off",
+    "year": 1986,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "0ZDbKhkLxTs"
+  },
+  {
+    "id": "notting-hill-girl",
+    "quote": "I'm also just a girl, standing in front of a boy, asking him to love her.",
+    "character": "Anna Scott",
+    "title": "Notting Hill",
+    "year": 1999,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "thumbYoutubeId": "4RI0QvaGoiI"
+  },
+  {
+    "id": "jerry-maguire-hello",
+    "quote": "You had me at hello.",
+    "character": "Dorothy Boyd",
+    "title": "Jerry Maguire",
+    "year": 1996,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "KUd3gwaf0KQ"
+  },
+  {
+    "id": "shawshank-busy-living",
+    "quote": "Get busy living, or get busy dying.",
+    "character": "Andy Dufresne",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "NmzuHjWmXOc"
+  },
+  {
+    "id": "shawshank-hope",
+    "quote": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+    "character": "Andy Dufresne",
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "NmzuHjWmXOc"
+  },
+  {
+    "id": "batman-fall",
+    "quote": "Why do we fall? So we can learn to pick ourselves up.",
+    "character": "Thomas Wayne",
+    "title": "Batman Begins",
+    "year": 2005,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "grief"
+    ],
+    "thumbYoutubeId": "neY2xVmOfUM"
+  },
+  {
+    "id": "azkaban-light",
+    "quote": "Happiness can be found even in the darkest of times, if one only remembers to turn on the light.",
+    "character": "Albus Dumbledore",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "thumbYoutubeId": "VwErvYgoH70"
+  },
+  {
+    "id": "philosopher-dwell",
+    "quote": "It does not do to dwell on dreams and forget to live.",
+    "character": "Albus Dumbledore",
+    "title": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "VyHV0BRtdxo"
+  },
+  {
+    "id": "3-idiots-all-is-well",
+    "quote": "All is well.",
+    "character": "Rancho",
+    "title": "3 Idiots",
+    "year": 2009,
+    "language": "English",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out",
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "3-idiots-kaabil",
+    "quote": "Kaabil bano, kaamyabi jhak maar ke peeche aayegi.",
+    "translation": "Become capable; success will follow you anyway.",
+    "character": "Rancho",
+    "title": "3 Idiots",
+    "year": 2009,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out"
     ]
   }
 ]

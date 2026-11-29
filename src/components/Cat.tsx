@@ -1,49 +1,112 @@
 /**
  * Sukoonless cats: original drawings made in code (no photos, no paintings,
- * no outside artwork). One cat, black or white, in a few natural poses:
- * walking, sitting, lying in a loaf and purring, playing with a ball of wool.
+ * no outside artwork). Soft, round and a little chubby: big heads, fluffy
+ * tails, bean paws. One cat, black or white, in natural poses — walking,
+ * sitting with a slow blink, grooming a paw, loafing and purring, and
+ * wiggling before pouncing on a ball of wool.
  */
 
 export type Coat = "black" | "white";
-export type Pose = "walk" | "sit" | "loaf" | "play";
+export type Pose = "walk" | "sit" | "groom" | "loaf" | "play";
 
-const COATS: Record<Coat, { fur: string; edge: string; shade: string; eye: string; nose: string; inner: string }> = {
-  black: { fur: "#0d0e11", edge: "#2c2d34", shade: "#191a1f", eye: "#d8b25a", nose: "#3a3237", inner: "#2a2228" },
-  white: { fur: "#ece7df", edge: "#b8b0a5", shade: "#d6cfc4", eye: "#8fb08a", nose: "#d9a4a0", inner: "#e2bdb6" },
+interface Palette {
+  fur: string;
+  edge: string;
+  shade: string;
+  light: string;
+  eye: string;
+  pupil: string;
+  nose: string;
+  inner: string;
+  blush: string;
+  lid: string;
+}
+
+const COATS: Record<Coat, Palette> = {
+  black: { fur: "#15161a", edge: "#34353d", shade: "#0c0d10", light: "#26272e", eye: "#e8c25e", pupil: "#0b0b0d", nose: "#4a3a40", inner: "#4a3640", blush: "#d98a8a", lid: "#8a8790" },
+  white: { fur: "#f3efe8", edge: "#c9c1b5", shade: "#ddd6cb", light: "#ffffff", eye: "#8db6a0", pupil: "#1d2a24", nose: "#e7a3a3", inner: "#f0c2bf", blush: "#f0a6a6", lid: "#9b9389" },
 };
 
-/** Side-view cat facing right. Animations are CSS classes defined in globals.css. */
-export function CatFigure({ coat = "black", pose = "sit", className = "" }: { coat?: Coat; pose?: Pose; className?: string }) {
-  const c = COATS[coat];
-  const leg = { stroke: c.fur, strokeWidth: 5.5, strokeLinecap: "round" as const, fill: "none" };
-  const farLeg = { ...leg, stroke: c.shade };
-  const whiskers = (x: number, y: number) => (
-    <g stroke={c.edge} strokeWidth="0.6" opacity="0.8">
-      <path d={`M${x} ${y} l9 -1.5 M${x} ${y + 1.5} l9 1.5 M${x} ${y + 3} l8 3.5`} />
+/* ------------------------------------------------------------- face bits */
+
+function Ear({ d, inner, c }: { d: string; inner: string; c: Palette }) {
+  return (
+    <>
+      <path d={d} fill={c.fur} stroke={c.edge} strokeWidth="0.7" strokeLinejoin="round" />
+      <path d={inner} fill={c.inner} />
+    </>
+  );
+}
+
+function Eye({ x, y, c, r = 1 }: { x: number; y: number; c: Palette; r?: number }) {
+  return (
+    <g className="cat-blink">
+      <ellipse cx={x} cy={y} rx={2.9 * r} ry={3.4 * r} fill={c.eye} />
+      <ellipse cx={x + 0.2} cy={y + 0.2} rx={1.2 * r} ry={2.6 * r} fill={c.pupil} />
+      <circle cx={x + 0.9 * r} cy={y - 1.2 * r} r={0.85 * r} fill="#fff" />
     </g>
   );
+}
+
+function SleepyEye({ x, y, c }: { x: number; y: number; c: Palette }) {
+  return <path d={`M${x - 2.6} ${y} q2.6 2.2 5.2 0`} stroke={c.lid} strokeWidth="1.2" fill="none" strokeLinecap="round" />;
+}
+
+function Muzzle({ x, y, c }: { x: number; y: number; c: Palette }) {
+  return (
+    <g>
+      <path d={`M${x - 1.6} ${y} h3.2 l-1.6 1.9 Z`} fill={c.nose} />
+      <path d={`M${x} ${y + 1.9} q-1.6 1.8 -3.2 0.5 M${x} ${y + 1.9} q1.6 1.8 3.2 0.5`} stroke={c.edge} strokeWidth="0.7" fill="none" strokeLinecap="round" />
+      <g stroke={c.edge} strokeWidth="0.45" opacity="0.9">
+        <path d={`M${x - 4} ${y + 1} l-10 -2 M${x - 4} ${y + 2.4} l-10 1 M${x + 4} ${y + 1} l10 -2 M${x + 4} ${y + 2.4} l10 1`} />
+      </g>
+    </g>
+  );
+}
+
+function Blush({ x, y, c }: { x: number; y: number; c: Palette }) {
+  return <ellipse cx={x} cy={y} rx="2.6" ry="1.4" fill={c.blush} opacity="0.35" />;
+}
+
+/** Leg with a little bean paw, rotating from the hip. */
+function Leg({ x, top, bottom, c, far = false, cls = "" }: { x: number; top: number; bottom: number; c: Palette; far?: boolean; cls?: string }) {
+  const fill = far ? c.shade : c.fur;
+  return (
+    <g className={cls}>
+      <rect x={x - 4.5} y={top} width="9" height={bottom - top} rx="4.5" fill={fill} stroke={far ? "none" : c.edge} strokeWidth="0.5" />
+      <ellipse cx={x + 1.2} cy={bottom - 1} rx="5.6" ry="3.4" fill={fill} stroke={far ? "none" : c.edge} strokeWidth="0.5" />
+    </g>
+  );
+}
+
+/* --------------------------------------------------------------- figure */
+
+/** Cat facing right. Animations are CSS classes defined in globals.css. */
+export function CatFigure({ coat = "black", pose = "sit", className = "" }: { coat?: Coat; pose?: Pose; className?: string }) {
+  const c = COATS[coat];
 
   if (pose === "walk") {
     return (
-      <svg viewBox="0 0 120 72" className={className} aria-hidden>
+      <svg viewBox="0 0 132 84" className={className} aria-hidden>
         <g className="cat-bob">
-          <path className="cat-tail" d="M29 37 C16 32 11 20 17 10" stroke={c.fur} strokeWidth="5" strokeLinecap="round" fill="none" />
-          <path className="cat-leg-a" d="M37 46 L35 65" {...farLeg} />
-          <path className="cat-leg-b" d="M76 45 L75 65" {...farLeg} />
-          <path d="M26 38 C26 28 44 25 60 27 C74 28 84 30 86 38 C88 46 80 50 66 50 C52 51 36 51 30 48 C27 46 26 42 26 38Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
-          <path className="cat-leg-b" d="M43 46 L44 65" {...leg} />
-          <path className="cat-leg-a" d="M82 45 L84 65" {...leg} />
-          <path d="M78 32 C84 26 88 24 92 25 L95 36 C89 38 84 40 80 42 Z" fill={c.fur} />
+          <path className="cat-tail" d="M36 48 C22 47 13 37 15 22 C16 14 25 13 25 20 C24 30 29 38 41 41 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+          <Leg x={44} top={56} bottom={80} c={c} far cls="cat-leg-a" />
+          <Leg x={80} top={56} bottom={80} c={c} far cls="cat-leg-b" />
+          <path d="M30 51 C30 39 44 34 60 34 C78 34 91 40 91 51 C91 62 79 67 61 67 C43 67 30 63 30 51 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+          <path d="M40 40 C50 36 66 35 78 38" stroke={c.light} strokeWidth="1.2" fill="none" strokeLinecap="round" opacity="0.6" />
+          <Leg x={52} top={58} bottom={80} c={c} cls="cat-leg-b" />
+          <Leg x={86} top={56} bottom={80} c={c} cls="cat-leg-a" />
           <g className="cat-ear">
-            <path d="M89 23 L90 11 L97 19 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.5" strokeLinejoin="round" />
-            <path d="M91 20 L91.5 14 L95 18.5 Z" fill={c.inner} />
+            <Ear c={c} d="M87 27 Q85 11 93 13 Q98 17 99 22 Z" inner="M89 24 Q88 15 93 16 Q96 19 96 22 Z" />
           </g>
-          <path d="M98 18 L104 9 L106 22 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.5" strokeLinejoin="round" />
-          <circle cx="97" cy="28" r="9.5" fill={c.fur} stroke={c.edge} strokeWidth="0.5" />
-          <ellipse cx="104" cy="31.5" rx="4.6" ry="3.6" fill={c.fur} />
-          <ellipse className="cat-blink" cx="100.5" cy="26" rx="1.6" ry="1.9" fill={c.eye} />
-          <circle cx="108.4" cy="30" r="0.9" fill={c.nose} />
-          {whiskers(105, 32)}
+          <Ear c={c} d="M103 21 Q107 9 114 13 Q116 22 114 29 Z" inner="M105 21 Q108 13 112 15 Q113 21 112 26 Z" />
+          <circle cx="100" cy="35" r="16.5" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+          <path d="M85 41 l-3 3 l4 0 l-2 3 l5 -1.5" fill={c.fur} />
+          <Eye x={98} y={33} c={c} />
+          <Eye x={108.5} y={33} c={c} r={0.9} />
+          <Blush x={95} y={39} c={c} />
+          <Blush x={111} y={39} c={c} />
+          <Muzzle x={104} y={38.5} c={c} />
         </g>
       </svg>
     );
@@ -51,98 +114,121 @@ export function CatFigure({ coat = "black", pose = "sit", className = "" }: { co
 
   if (pose === "loaf") {
     return (
-      <svg viewBox="0 0 120 72" className={className} aria-hidden>
+      <svg viewBox="0 0 120 84" className={className} aria-hidden>
         <g className="cat-breathe">
-          <path d="M24 62 C22 48 36 41 56 41 C74 41 86 47 88 56 C89 62 84 65 76 65 L30 65 C26 65 24 64 24 62Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
-          <path d="M30 61 C34 69 62 69 82 64" stroke={c.fur} strokeWidth="5" strokeLinecap="round" fill="none" />
+          <path d="M22 78 C18 60 34 47 56 47 C77 47 92 56 94 69 C95 75 90 79 82 79 L30 79 C25 79 22 79 22 78 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+          <path d="M34 54 C44 49 60 48 72 51" stroke={c.light} strokeWidth="1.2" fill="none" strokeLinecap="round" opacity="0.6" />
         </g>
-        <path d="M80 41 L81 29 L88 37 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.5" strokeLinejoin="round" />
-        <path d="M90 36 L96 28 L98 41 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.5" strokeLinejoin="round" />
-        <circle cx="89" cy="47" r="9.5" fill={c.fur} stroke={c.edge} strokeWidth="0.5" />
-        <ellipse cx="95" cy="51" rx="4.2" ry="3.2" fill={c.fur} />
-        <path d="M89 46 q2 1.6 4 0" stroke={c.eye} strokeWidth="1.1" fill="none" strokeLinecap="round" />
-        <circle cx="99" cy="49.5" r="0.8" fill={c.nose} />
-        {whiskers(96, 51)}
+        <path d="M28 75 C32 86 72 86 90 77 C94 75 92 70 88 72 C72 79 46 79 34 72 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+        <Ear c={c} d="M78 47 Q76 33 84 35 Q88 39 89 43 Z" inner="M80 45 Q79 37 83 38 Q86 41 86 44 Z" />
+        <Ear c={c} d="M93 42 Q97 31 104 35 Q106 43 104 49 Z" inner="M95 42 Q98 35 102 37 Q103 42 102 46 Z" />
+        <circle cx="90" cy="56" r="15" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+        <SleepyEye x={85} y={56} c={c} />
+        <SleepyEye x={95.5} y={56} c={c} />
+        <Blush x={83} y={61} c={c} />
+        <Blush x={98} y={61} c={c} />
+        <Muzzle x={90.3} y={60} c={c} />
       </svg>
     );
   }
 
   if (pose === "play") {
     return (
-      <svg viewBox="0 0 132 72" className={className} aria-hidden>
-        <path className="cat-tail-up" d="M24 46 C14 40 12 26 20 18" stroke={c.fur} strokeWidth="5" strokeLinecap="round" fill="none" />
-        <path d="M34 52 L33 66" {...farLeg} />
-        <path d="M22 52 C22 42 34 38 50 40 C66 42 78 48 84 54 C86 58 82 63 74 63 L34 63 C26 63 22 58 22 52Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
-        <path d="M40 54 L41 66" {...leg} />
-        <path d="M74 58 L72 66" {...farLeg} />
-        <path className="cat-swipe" d="M80 56 L97 63" {...leg} />
-        <path d="M83 45 L85 34 L91 42 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.5" strokeLinejoin="round" />
-        <path d="M92 41 L99 33 L100 46 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.5" strokeLinejoin="round" />
-        <circle cx="91" cy="52" r="9" fill={c.fur} stroke={c.edge} strokeWidth="0.5" />
-        <ellipse cx="97.5" cy="55.5" rx="4.2" ry="3.2" fill={c.fur} />
-        <ellipse cx="94.5" cy="50" rx="1.7" ry="2.1" fill={c.eye} />
-        <circle cx="101.5" cy="54" r="0.8" fill={c.nose} />
-        <g className="cat-yarn">
-          <circle cx="115" cy="60" r="6.5" fill="#b9684f" />
-          <path d="M109 58 C113 55 118 56 121 60 M110 62 C114 59 118 61 120 64 M113 54 C115 58 115 62 112 66" stroke="#8c4a37" strokeWidth="0.9" fill="none" />
+      <svg viewBox="0 0 144 84" className={className} aria-hidden>
+        <g className="cat-wiggle">
+          <path className="cat-tail-up" d="M28 56 C16 50 12 36 18 24 C21 18 28 20 26 26 C22 35 26 46 34 50 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+          <Leg x={36} top={58} bottom={78} c={c} far />
+          <path d="M22 60 C20 46 32 40 50 42 C68 44 82 52 88 62 C90 68 84 72 74 72 L36 72 C28 72 22 68 22 60 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+          <Leg x={44} top={60} bottom={78} c={c} />
         </g>
-        <path d="M109 64 C100 69 88 66 78 69" stroke="#b9684f" strokeWidth="0.9" fill="none" />
+        <Leg x={78} top={64} bottom={78} c={c} far />
+        <g className="cat-swipe">
+          <rect x="84" y="66" width="20" height="8.5" rx="4.25" fill={c.fur} stroke={c.edge} strokeWidth="0.5" />
+          <ellipse cx="104" cy="70" rx="4.4" ry="4" fill={c.fur} stroke={c.edge} strokeWidth="0.5" />
+        </g>
+        <Ear c={c} d="M84 52 Q82 38 90 40 Q94 44 95 48 Z" inner="M86 50 Q85 42 89 43 Q92 46 92 49 Z" />
+        <Ear c={c} d="M98 47 Q102 36 109 40 Q111 48 109 54 Z" inner="M100 47 Q103 40 107 42 Q108 47 107 51 Z" />
+        <circle cx="96" cy="60" r="14.5" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+        <Eye x={92} y={59} c={c} r={1.1} />
+        <Eye x={101.5} y={59} c={c} r={1} />
+        <Muzzle x={97} y={64} c={c} />
+        <g className="cat-yarn">
+          <circle cx="126" cy="72" r="7.5" fill="#c4775c" />
+          <path d="M119 70 C123 66 129 67 133 72 M120 75 C124 71 129 73 132 77 M123 65 C126 70 126 75 122 79" stroke="#924f3a" strokeWidth="0.9" fill="none" />
+        </g>
+        <path d="M119 77 C108 82 94 79 84 82" stroke="#c4775c" strokeWidth="0.9" fill="none" />
       </svg>
     );
   }
 
-  // sit
+  // sit & groom share the body
+  const groom = pose === "groom";
   return (
-    <svg viewBox="0 0 120 72" className={className} aria-hidden>
-      <path className="cat-tail-flick" d="M40 66 C54 70 72 70 88 64" stroke={c.fur} strokeWidth="5" strokeLinecap="round" fill="none" />
-      <path d="M40 66 C30 66 28 52 36 44 C42 38 52 38 58 44 C62 50 62 66 52 66 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
-      <path d="M52 66 C54 52 56 40 62 32 C66 28 72 28 74 34 C76 44 72 58 70 66 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
-      <path d="M63 46 L62 66" {...leg} />
-      <path d="M69 46 L69 66" {...leg} />
-      <g className="cat-ear">
-        <path d="M62 18 L63 6 L70 14 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.5" strokeLinejoin="round" />
-        <path d="M64 15 L64.5 9 L68 13.5 Z" fill={c.inner} />
+    <svg viewBox="0 0 120 92" className={className} aria-hidden>
+      <path className="cat-tail-flick" d="M40 86 C54 93 84 93 98 84 C103 81 100 76 95 78 C82 85 58 86 44 81 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+      <path d="M38 86 C28 86 27 67 35 57 C42 48 51 45 61 45 C72 45 80 51 84 61 C88 72 86 86 77 86 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+      <path d="M56 56 C58 66 66 68 70 58" fill={c.light} opacity="0.35" />
+      <Leg x={56} top={64} bottom={86} c={c} />
+      {!groom && <Leg x={68} top={64} bottom={86} c={c} />}
+      <g className={groom ? "cat-groom-head" : "cat-head-tilt"}>
+        <g className="cat-ear">
+          <Ear c={c} d="M51 27 Q48 9 58 11 Q63 15 65 19 Z" inner="M53 24 Q52 14 57 15 Q61 18 62 21 Z" />
+        </g>
+        <Ear c={c} d="M70 18 Q76 7 84 11 Q86 20 83 28 Z" inner="M72 19 Q77 11 81 14 Q82 20 80 25 Z" />
+        <circle cx="67" cy="34" r="18" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+        <path d="M51 42 l-3 2.5 l4 0.5 l-2 3 l5 -1" fill={c.fur} />
+        <path d="M83 42 l3 2.5 l-4 0.5 l2 3 l-5 -1" fill={c.fur} />
+        {groom ? (
+          <>
+            <SleepyEye x={61} y={33} c={c} />
+            <SleepyEye x={73} y={33} c={c} />
+          </>
+        ) : (
+          <>
+            <Eye x={61} y={32.5} c={c} />
+            <Eye x={73} y={32.5} c={c} />
+          </>
+        )}
+        <Blush x={57} y={39} c={c} />
+        <Blush x={77} y={39} c={c} />
+        <Muzzle x={67} y={38} c={c} />
+        {groom && <path d="M65.5 42.5 q1.5 2.6 3 0" fill="#e58f97" />}
       </g>
-      <path d="M72 13 L78 5 L80 18 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.5" strokeLinejoin="round" />
-      <circle cx="70.5" cy="23" r="9.5" fill={c.fur} stroke={c.edge} strokeWidth="0.5" />
-      <ellipse cx="77" cy="26.5" rx="4.4" ry="3.4" fill={c.fur} />
-      <ellipse className="cat-blink" cx="74" cy="21" rx="1.6" ry="1.9" fill={c.eye} />
-      <circle cx="81" cy="25" r="0.9" fill={c.nose} />
-      {whiskers(78, 27)}
+      {groom && (
+        <g className="cat-groom-paw">
+          <rect x="63" y="44" width="9" height="22" rx="4.5" fill={c.fur} stroke={c.edge} strokeWidth="0.5" />
+          <ellipse cx="68" cy="45" rx="5.4" ry="4" fill={c.fur} stroke={c.edge} strokeWidth="0.5" />
+        </g>
+      )}
     </svg>
   );
 }
 
-/** Small front-facing cat face (header, player). */
+/** Small front-facing cat face (header). */
 export function CatMascot({ className = "", sleepy = false, coat = "black" }: { className?: string; sleepy?: boolean; coat?: Coat }) {
   const c = COATS[coat];
   return (
     <svg viewBox="0 0 48 48" className={className} aria-hidden>
-      <circle cx="24" cy="24" r="23" fill="#1c1d22" stroke="#d49a6a66" />
+      <circle cx="24" cy="24" r="23" fill="#1f2026" stroke="#d49a6a66" />
       <g className="cat-ear">
-        <path d="M11 22 L12 7 L22 15 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" strokeLinejoin="round" />
-        <path d="M13.5 18 L14 11 L19 15 Z" fill={c.inner} />
+        <Ear c={c} d="M9 24 Q7 7 16 9 Q20 12 22 15 Z" inner="M11 21 Q10 12 15 12 Q18 14 19 16 Z" />
       </g>
-      <path d="M37 22 L36 7 L26 15 Z" fill={c.fur} stroke={c.edge} strokeWidth="0.6" strokeLinejoin="round" />
-      <path d="M34.5 18 L34 11 L29 15 Z" fill={c.inner} />
-      <ellipse cx="24" cy="27" rx="14" ry="12.5" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
+      <Ear c={c} d="M39 24 Q41 7 32 9 Q28 12 26 15 Z" inner="M37 21 Q38 12 33 12 Q30 14 29 16 Z" />
+      <ellipse cx="24" cy="27.5" rx="15" ry="13.5" fill={c.fur} stroke={c.edge} strokeWidth="0.6" />
       {sleepy ? (
-        <g stroke={c.eye} strokeWidth="1.3" fill="none" strokeLinecap="round">
-          <path d="M16.5 25 q2.5 2 5 0" />
-          <path d="M26.5 25 q2.5 2 5 0" />
-        </g>
+        <>
+          <SleepyEye x={18.5} y={26} c={c} />
+          <SleepyEye x={29.5} y={26} c={c} />
+        </>
       ) : (
-        <g className="cat-blink" fill={c.eye}>
-          <ellipse cx="19" cy="25" rx="2.6" ry="3" />
-          <ellipse cx="29" cy="25" rx="2.6" ry="3" />
-          <ellipse cx="19" cy="25" rx="0.9" ry="2.4" fill="#0b0b0d" />
-          <ellipse cx="29" cy="25" rx="0.9" ry="2.4" fill="#0b0b0d" />
-        </g>
+        <>
+          <Eye x={18.5} y={26} c={c} r={1.05} />
+          <Eye x={29.5} y={26} c={c} r={1.05} />
+        </>
       )}
-      <path d="M22.6 30 h2.8 l-1.4 1.6 Z" fill={c.nose} />
-      <g stroke={c.edge} strokeWidth="0.5">
-        <path d="M18 31 l-8 -1 M18 32.5 l-8 1.5 M30 31 l8 -1 M30 32.5 l8 1.5" />
-      </g>
+      <Blush x={14.5} y={32} c={c} />
+      <Blush x={33.5} y={32} c={c} />
+      <Muzzle x={24} y={31} c={c} />
     </svg>
   );
 }
@@ -219,14 +305,16 @@ export function WindowScene({ className = "", spinning = false }: { className?: 
 
       {/* cat from behind, watching the rain */}
       <g>
-        <path className="cat-tail-flick" d="M326 386 C352 390 372 384 374 370 C375 360 368 354 360 358" stroke={c.fur} strokeWidth="9" strokeLinecap="round" fill="none" />
-        <path d="M266 389 C258 352 270 318 300 311 C330 318 342 352 334 389 Z" fill={c.fur} stroke={c.edge} strokeWidth="1" />
-        <path d="M282 388 C282 372 290 360 300 358 C310 360 318 372 318 388" fill="none" stroke={c.edge} strokeWidth="0.8" opacity="0.6" />
+        <path className="cat-tail-flick" d="M322 386 C350 392 376 386 378 368 C379 356 368 350 362 356 C358 360 364 364 366 368 C364 378 346 380 324 378 Z" fill={c.fur} stroke={c.edge} strokeWidth="1" />
+        <path d="M262 389 C254 352 268 320 300 314 C332 320 346 352 338 389 Z" fill={c.fur} stroke={c.edge} strokeWidth="1" />
+        <path d="M276 340 C284 326 294 322 300 322" stroke={c.light} strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.5" />
         <g className="cat-ear">
-          <path d="M280 290 L282 258 L298 276 Z" fill={c.fur} stroke={c.edge} strokeWidth="1" strokeLinejoin="round" />
+          <path d="M276 292 Q272 258 290 262 Q298 270 300 278 Z" fill={c.fur} stroke={c.edge} strokeWidth="1" strokeLinejoin="round" />
         </g>
-        <path d="M302 276 L318 258 L320 290 Z" fill={c.fur} stroke={c.edge} strokeWidth="1" strokeLinejoin="round" />
-        <ellipse cx="300" cy="294" rx="23" ry="21" fill={c.fur} stroke={c.edge} strokeWidth="1" />
+        <path d="M300 278 Q302 270 310 262 Q328 258 324 292 Z" fill={c.fur} stroke={c.edge} strokeWidth="1" strokeLinejoin="round" />
+        <ellipse className="cat-head-tilt" cx="300" cy="296" rx="27" ry="24" fill={c.fur} stroke={c.edge} strokeWidth="1" />
+        <path d="M273 300 l-5 3 l6 1 l-3 4 l7 -2" fill={c.fur} />
+        <path d="M327 300 l5 3 l-6 1 l3 4 l-7 -2" fill={c.fur} />
       </g>
     </svg>
   );

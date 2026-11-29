@@ -13,6 +13,7 @@ const NAV: { href: string; key: StrKey }[] = [
   { href: "/dialogues/", key: "nav.dialogues" },
   { href: "/watch/", key: "nav.watch" },
   { href: "/reads/", key: "nav.reads" },
+  { href: "/shelf/", key: "nav.shelf" },
   { href: "/lighter/", key: "nav.lighter" },
   { href: "/whispers/", key: "nav.whispers" },
   { href: "/no-contact/", key: "nav.nocontact" },

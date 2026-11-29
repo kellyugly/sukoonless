@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s · Sukoonless",
   },
   description:
-    "No noise. Just the blues, the stories, and a place to sit with it. Hindi and English heartbreak songs, movie dialogues, a watchlist and gentle reads — no login needed.",
+    "No noise. Just the blues, the stories, and a place to sit with it. For heartbreak, loneliness, grief, burnout and homesick nights — Hindi and English songs, film lines, a watchlist, books and gentle reads. No login needed.",
   openGraph: {
     title: "Sukoonless",
     description: "No noise. Just the blues, the stories, and a place to sit with it.",

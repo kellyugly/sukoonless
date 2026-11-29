@@ -95,9 +95,10 @@ export function WhySukoonless({ compact = false }: { compact?: boolean }) {
         hard day.
       </p>
       <p className={`mt-3 leading-relaxed text-muted ${compact ? "text-sm" : ""}`}>
-        Sukoonless is how most of us arrive here: restless, sleepless, a little lost after someone left. This is a
-        place to sit with that — songs, lines, films and other people&apos;s stories — until a little of the sukoon
-        comes back. No login, no noise, no rush.
+        Sukoonless is how most of us arrive here: restless, sleepless, a little lost. Maybe someone left. Maybe someone
+        died, or home is far away, or work has emptied you out, or the room is full and you still feel alone. This is a
+        place to sit with that — songs, lines, films, books and other people&apos;s stories — until a little of the
+        sukoon comes back. No login, no noise, no rush.
       </p>
     </div>
   );

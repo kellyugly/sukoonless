@@ -26,7 +26,6 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
           <SukoonMark size="xl" animate />
         </h1>
         <p className="mt-5 max-w-xl animate-fade-in text-lg leading-relaxed text-muted sm:text-xl">{t("tagline")}</p>
-        <p className="mt-3 max-w-xl animate-fade-in font-serif text-base text-paper/80 italic">{WELCOME_LINE}</p>
         <RotatingDialogue dialogues={dialoguesFor(dialogues, lang)} />
         <RandomTrack songs={songs} />
       </div>
@@ -59,8 +58,10 @@ function RotatingDialogue({ dialogues }: { dialogues: Dialogue[] }) {
   if (!d) return null;
 
   return (
+    <>
+    <p className="mt-12 max-w-xl text-sm text-muted italic">{WELCOME_LINE}</p>
     <div
-      className="mt-10 max-w-2xl border-l border-amber/40 pl-6 sm:pl-8"
+      className="mt-4 max-w-2xl border-l border-amber/40 pl-6 sm:pl-8"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-roledescription="rotating quote"
@@ -81,6 +82,7 @@ function RotatingDialogue({ dialogues }: { dialogues: Dialogue[] }) {
         </button>
       </div>
     </div>
+    </>
   );
 }
 
