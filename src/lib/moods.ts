@@ -1,6 +1,7 @@
 import type { Mood, MoodId } from "./types";
 
 export const MOODS: Mood[] = [
+  { id: "sukoon", label: "Sukoon", hint: "A little peace. Breathe out, slow down, stay a while." },
   { id: "3am-blues", label: "3 AM Blues", hint: "Can't sleep, can't stop thinking." },
   { id: "quiet-ache", label: "Quiet Ache", hint: "Nothing dramatic. Just heavy." },
   { id: "betrayal-anger", label: "Betrayal & Anger", hint: "It wasn't fair, and you're allowed to say so." },

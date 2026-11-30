@@ -7,6 +7,7 @@
  */
 
 export const MOOD_IDS = [
+  "sukoon",
   "3am-blues",
   "quiet-ache",
   "betrayal-anger",
@@ -26,6 +27,9 @@ export interface Mood {
   hint: string;
 }
 
+export const JAZZ_STYLES = ["vocal", "soul", "cool", "bossa", "catjazz"] as const;
+export type JazzStyle = (typeof JAZZ_STYLES)[number];
+
 /** data/hindi-songs.json */
 export interface Song {
   id: string;
@@ -34,6 +38,8 @@ export interface Song {
   lang?: "hindi" | "english" | "instrumental";
   /** Shelf on the music page. */
   genre?: "film" | "classic" | "ghazal" | "indie" | "coke" | "pop" | "rock" | "blues" | "jazz" | "catjazz";
+  /** For jazz: vocal, soul jazz, cool & modal instrumentals, bossa nova, or a cat-jazz night mix. */
+  jazzStyle?: JazzStyle;
   artist: string;
   /** Film or album name. Use "Single (Indie)" for non-film releases. */
   album: string;

@@ -39,7 +39,8 @@
     "punchline": "Me: Just making chai. (It is 3 AM. I am staring at a wall.)",
     "moods": [
       "3am-blues",
-      "quiet-ache"
+      "quiet-ache",
+      "sukoon"
     ]
   },
   {
@@ -135,7 +136,8 @@
     "punchline": "Bollywood has trained me to stand at the window and feel things professionally.",
     "moods": [
       "nostalgia",
-      "quiet-ache"
+      "quiet-ache",
+      "sukoon"
     ]
   },
   {
@@ -179,7 +181,8 @@
     "punchline": "Me: I have a cat who sits on my laptop whenever I start typing a text to my ex.",
     "moods": [
       "letting-go",
-      "lonely"
+      "lonely",
+      "sukoon"
     ]
   },
   {
@@ -361,7 +364,8 @@
     "setup": "Living alone update:",
     "punchline": "Have started saying 'good morning' to my plants. They're good listeners.",
     "moods": [
-      "lonely"
+      "lonely",
+      "sukoon"
     ]
   },
   {
@@ -504,7 +508,8 @@
     "punchline": "main character in a film with no plot and excellent cinematography.",
     "moods": [
       "nostalgia",
-      "3am-blues"
+      "3am-blues",
+      "sukoon"
     ]
   },
   {
@@ -588,7 +593,8 @@
     "punchline": "Proof I can still take care of something. Maybe even me.",
     "moods": [
       "letting-go",
-      "burnt-out"
+      "burnt-out",
+      "sukoon"
     ]
   },
   {
@@ -597,7 +603,8 @@
     "punchline": "free therapy, two hours, no co-pay.",
     "moods": [
       "homesick",
-      "nostalgia"
+      "nostalgia",
+      "sukoon"
     ]
   },
   {
@@ -621,7 +628,8 @@
     "setup": "Doctor: drink more water.",
     "punchline": "Me, on my fourth chai: hydrated, emotionally.",
     "moods": [
-      "burnt-out"
+      "burnt-out",
+      "sukoon"
     ]
   },
   {
@@ -662,7 +670,8 @@
     "setup": "Healing is not linear.",
     "punchline": "It's a spiral staircase, and I'm on step 3 with snacks.",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "sukoon"
     ]
   },
   {
@@ -734,7 +743,8 @@
     "setup": "Me trying to be productive:",
     "punchline": "My cat, loafing in the sun: \"Why?\"",
     "moods": [
-      "burnt-out"
+      "burnt-out",
+      "sukoon"
     ]
   },
   {
@@ -952,7 +962,8 @@
     "setup": "Not chasing anything anymore.",
     "punchline": "Except sleep. Sleep, please come back.",
     "moods": [
-      "burnt-out"
+      "burnt-out",
+      "sukoon"
     ]
   },
   {
@@ -1000,7 +1011,8 @@
     "setup": "Instead of a rebound,",
     "punchline": "I bought a plant. It's thriving. I'm… working on it.",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "sukoon"
     ]
   },
   {
@@ -1008,7 +1020,8 @@
     "setup": "Missed call from Mom.",
     "punchline": "Calls back. Thirty minutes about the neighbour's cousin's wedding. Best call of the week.",
     "moods": [
-      "homesick"
+      "homesick",
+      "sukoon"
     ]
   },
   {
@@ -1024,7 +1037,8 @@
     "setup": "No closure?",
     "punchline": "That's fine. Cake has closure. Cake always ends well.",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "sukoon"
     ]
   },
   {
@@ -1080,7 +1094,8 @@
     "setup": "A year ago I'd have cried about this.",
     "punchline": "Today I cried about it but also drank water. Growth.",
     "moods": [
-      "letting-go"
+      "letting-go",
+      "sukoon"
     ]
   }
 ]

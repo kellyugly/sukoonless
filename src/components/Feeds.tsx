@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { Bookshelf } from "./Shelf";
-import type { Article, ArticleCategory, Dialogue, DialogueLanguage, DialogueSource, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
+import type { Article, ArticleCategory, Dialogue, DialogueLanguage, DialogueSource, JazzStyle, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
 import { DIALOGUE_LANGUAGES, DIALOGUE_SOURCES } from "@/lib/types";
 import { byMood, useMood } from "./MoodProvider";
 import { MoodPills, Pill } from "./MoodPills";
@@ -25,6 +25,26 @@ function Count({ n, noun }: { n: number; noun: string }) {
 
 /* ---------------------------------------------------------------- Music */
 
+/** Music shelves (genres). Jazz gathers every kind of jazz, cat-jazz mixes included. */
+const SHELVES: { id: string; label: string; match: (s: Song) => boolean }[] = [
+  { id: "jazz", label: "Jazz", match: (s) => s.genre === "jazz" || s.genre === "catjazz" },
+  { id: "blues", label: "Blues & soul", match: (s) => s.genre === "blues" },
+  { id: "film", label: "Bollywood", match: (s) => s.genre === "film" },
+  { id: "classic", label: "Old gold", match: (s) => s.genre === "classic" },
+  { id: "ghazal", label: "Ghazals", match: (s) => s.genre === "ghazal" },
+  { id: "coke", label: "Coke Studio", match: (s) => s.genre === "coke" },
+  { id: "indie", label: "Indie", match: (s) => s.genre === "indie" },
+  { id: "pop", label: "English pop & rock", match: (s) => s.genre === "pop" || s.genre === "rock" },
+];
+const JAZZ: { id: JazzStyle; label: string; hint: string }[] = [
+  { id: "catjazz", label: "Cat jazz mixes", hint: "Long, soft night-jazz mixes with a sleepy cat. Put one on and let the room go quiet." },
+  { id: "vocal", label: "Vocal jazz", hint: "Billie, Ella, Nat, Chet, Sinatra, Norah, Laufey: voices for the small hours." },
+  { id: "soul", label: "Soul jazz", hint: "Warm grooves, Hammond organ and gospel-tinged horns." },
+  { id: "cool", label: "Cool & modal", hint: "Miles, Coltrane, Monk, Bill Evans: wordless, slow and deep." },
+  { id: "bossa", label: "Bossa nova", hint: "Soft Brazilian guitar and sea-breeze sax." },
+];
+const jazzStyleOf = (s: Song): JazzStyle | undefined => (s.genre === "catjazz" ? "catjazz" : s.jazzStyle);
+
 export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPicks }) {
   const { mood } = useMood();
   const { playAll } = usePlayer();
@@ -32,14 +52,34 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
   const songs = useMemo(() => songsFor(all, lang), [all, lang]);
   const [view, setView] = useState<"cards" | "list">("cards");
   const [q, setQ] = useState("");
+  const [shelf, setShelf] = useState<string | null>(null);
+  const [jazz, setJazz] = useState<JazzStyle | null>(null);
 
+  // /music/?shelf=jazz (or ?shelf=catjazz) opens straight onto a shelf.
+  useEffect(() => {
+    const p = new URLSearchParams(window.location.search).get("shelf");
+    if (p === "catjazz") {
+      setShelf("jazz");
+      setJazz("catjazz");
+    } else if (p && SHELVES.some((x) => x.id === p)) setShelf(p);
+  }, []);
+
+  const shelfDef = SHELVES.find((x) => x.id === shelf);
   const list = useMemo(() => {
     const q2 = q.trim().toLowerCase();
     return byMood(songs, mood).filter(
-      (s) => !q2 || `${s.title} ${s.artist} ${s.album}`.toLowerCase().includes(q2),
+      (s) =>
+        (!shelfDef || shelfDef.match(s)) &&
+        (shelf !== "jazz" || !jazz || jazzStyleOf(s) === jazz) &&
+        (!q2 || `${s.title} ${s.artist} ${s.album}`.toLowerCase().includes(q2)),
     );
-  }, [songs, mood, q]);
-  const inf = useInfinite(list, `${mood}|${q}|${view}|${lang}`, view === "list" ? 40 : 12);
+  }, [songs, mood, q, shelfDef, shelf, jazz]);
+  const inf = useInfinite(list, `${mood}|${q}|${view}|${lang}|${shelf}|${jazz}`, view === "list" ? 40 : 12);
+  const jazzDef = JAZZ.find((j) => j.id === jazz);
+  const pickShelf = (id: string | null) => {
+    setShelf(id);
+    setJazz(null);
+  };
 
   return (
     <>
@@ -82,12 +122,42 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
             </div>
           </div>
         </div>
+        <div className="card space-y-4 p-5 sm:p-6">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+            <p className="eyebrow w-24 shrink-0 pt-3">Shelf</p>
+            <div role="group" aria-label="Music shelf" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
+              <Pill tone="dusk" active={shelf === null} onClick={() => pickShelf(null)}>Everything</Pill>
+              {SHELVES.map((x) => (
+                <Pill key={x.id} tone="dusk" active={shelf === x.id} onClick={() => pickShelf(shelf === x.id ? null : x.id)}>
+                  
+                  {x.label}
+                </Pill>
+              ))}
+            </div>
+          </div>
+          {shelf === "jazz" && (
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+              <p className="eyebrow w-24 shrink-0 pt-3">Jazz</p>
+              <div className="min-w-0">
+                <div role="group" aria-label="Kind of jazz" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
+                  <Pill active={jazz === null} onClick={() => setJazz(null)}>All jazz</Pill>
+                  {JAZZ.map((j) => (
+                    <Pill key={j.id} active={jazz === j.id} onClick={() => setJazz(jazz === j.id ? null : j.id)}>
+                      {j.label}
+                    </Pill>
+                  ))}
+                </div>
+                <p className="mt-3 text-sm text-muted">{jazzDef ? jazzDef.hint : "Every kind of jazz in one place: vocal, soul, cool & modal, bossa nova and the cat-jazz night mixes."}</p>
+              </div>
+            </div>
+          )}
+        </div>
       </div>
 
-      {!q && <MoodRows picks={picks} songs={all} only={mood} />}
+      {!q && !shelf && <MoodRows picks={picks} songs={all} only={mood} />}
 
-      <div className="mt-20 mb-2 flex flex-wrap items-end justify-between gap-4">
-        <h2 className="font-serif text-3xl text-paper">{t("music.everything")}</h2>
+      <div className={`${shelf ? "mt-12" : "mt-20"} mb-2 flex flex-wrap items-end justify-between gap-4`}>
+        <h2 className="font-serif text-3xl text-paper">{shelf === "jazz" ? jazzDef?.label ?? "All jazz" : shelfDef ? shelfDef.label : t("music.everything")}</h2>
         <div role="tablist" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-sm">
           {([
             ["both", "All"],
