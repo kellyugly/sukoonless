@@ -599,5 +599,488 @@
       "homesick",
       "nostalgia"
     ]
+  },
+  {
+    "id": "ex-playlist",
+    "setup": "Me: I've moved on.",
+    "punchline": "Also me: still hasn't renamed the playlist they made.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "3am-clarity",
+    "setup": "3 AM brain:",
+    "punchline": "\"Remember that thing you said in 2014?\"",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "chai-cure",
+    "setup": "Doctor: drink more water.",
+    "punchline": "Me, on my fourth chai: hydrated, emotionally.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "cat-judges",
+    "setup": "My cat watching me cry to Arijit for the third night:",
+    "punchline": "\"This is not the content I signed up for.\"",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "unsend",
+    "setup": "Typing a long message to them at 1 AM,",
+    "punchline": "then deleting it and sending it to the Notes app like a coward. Growth.",
+    "moods": [
+      "3am-blues",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "mom-knows",
+    "setup": "Me: I'm fine.",
+    "punchline": "Mom, from 800 km away: \"Kya hua? Awaaz kyun aisi hai?\"",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "monday-me",
+    "setup": "Me on Sunday night: this week I'll be productive.",
+    "punchline": "Me on Monday at 11 AM: on my third 'quick' break.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "healing-glow",
+    "setup": "Healing is not linear.",
+    "punchline": "It's a spiral staircase, and I'm on step 3 with snacks.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "rain-sad",
+    "setup": "It started raining,",
+    "punchline": "so naturally I am now the main character of a 2008 Mohit Chauhan song.",
+    "moods": [
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "block-unblock",
+    "setup": "Blocked them for my peace.",
+    "punchline": "Unblocked them to check if they're also suffering. They were not.",
+    "moods": [
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "friend-advice",
+    "setup": "Me giving my friends advice: just walk away, you deserve better.",
+    "punchline": "Me in my own situation: \"but what if he changes?\"",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "overthink-text",
+    "setup": "They replied \"ok.\"",
+    "punchline": "With a full stop. I have now written a thesis on it.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "new-hobby",
+    "setup": "Picked up a new hobby to distract myself.",
+    "punchline": "It's checking their Spotify activity.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "ghazal-phase",
+    "setup": "Turned 25 and suddenly",
+    "punchline": "Jagjit Singh understands me better than anyone alive.",
+    "moods": [
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "office-face",
+    "setup": "My face in the 10 AM meeting",
+    "punchline": "after crying to Lata Mangeshkar till 3 AM: \"Great point, Rahul.\"",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "pillow-talk",
+    "setup": "Nobody:",
+    "punchline": "My pillow at 2 AM: \"So… want to replay every mistake you've made?\"",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "cat-loaf",
+    "setup": "Me trying to be productive:",
+    "punchline": "My cat, loafing in the sun: \"Why?\"",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "leftover-dal",
+    "setup": "Mom's dal in the freezer",
+    "punchline": "is the closest I get to a hug these days.",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "airport-cry",
+    "setup": "Airport after visiting home:",
+    "punchline": "an Olympic-level holding-it-in event.",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "gym-heartbreak",
+    "setup": "Started going to the gym for my mental health.",
+    "punchline": "Now I'm sad AND sore.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "savings",
+    "setup": "Tried to save money this month.",
+    "punchline": "Then a bad day happened and Swiggy happened.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "old-song-ambush",
+    "setup": "Walking in the mall, totally fine,",
+    "punchline": "and then the speakers play OUR song. Thanks, universe.",
+    "moods": [
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "mutual-friends",
+    "setup": "Breakup rule nobody tells you:",
+    "punchline": "you also have to break up with half the group chat.",
+    "moods": [
+      "betrayal-anger",
+      "lonely"
+    ]
+  },
+  {
+    "id": "insta-story",
+    "setup": "Posted a 'living my best life' story,",
+    "punchline": "then watched who saw it 40 times.",
+    "moods": [
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "sleep-schedule",
+    "setup": "My sleep schedule:",
+    "punchline": "a work of abstract art. Nobody understands it, least of all me.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "closure-speech",
+    "setup": "Practised my closure speech in the shower for a week.",
+    "punchline": "Saw them and said: \"Oh hi, haan sab badhiya.\"",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "weekend-plans",
+    "setup": "Weekend plans:",
+    "punchline": "lie down, stare at the ceiling fan, think about life. Very full schedule.",
+    "moods": [
+      "burnt-out",
+      "lonely"
+    ]
+  },
+  {
+    "id": "phone-gallery",
+    "setup": "Scrolling the gallery for one document,",
+    "punchline": "accidentally ending up in 2019. Lost two hours. Worth it.",
+    "moods": [
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "cooking-sad",
+    "setup": "Tried to make Mom's rajma.",
+    "punchline": "It tasted like missing home and a bit of burnt pressure cooker.",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "therapist",
+    "setup": "Therapist: and how did that make you feel?",
+    "punchline": "Me: [plays an entire Coke Studio album]",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "cat-walk-on-keyboard",
+    "setup": "Was about to text my ex.",
+    "punchline": "My cat walked across the keyboard and sent 'jjjjjjjjj' to my boss instead. Saved, sort of.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "new-me",
+    "setup": "New year, new me.",
+    "punchline": "Same playlist though.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "weather-mood",
+    "setup": "Weather: sunny.",
+    "punchline": "Me: still in my monsoon heartbreak era.",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "hostel-call",
+    "setup": "Calling home from the hostel:",
+    "punchline": "\"Khaana kha liya?\" \"Haan.\" (Ate Maggi. Again.)",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "career-advice",
+    "setup": "Everyone: follow your passion.",
+    "punchline": "My passion: lying down to 'night jazz' videos.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "two-ticks",
+    "setup": "Two blue ticks and no reply",
+    "punchline": "is a genre of pain in itself.",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "reading-list",
+    "setup": "Bought five books about healing.",
+    "punchline": "Reading them? That's next week's healing.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "dog-cat-friend",
+    "setup": "Humans hurt me, so",
+    "punchline": "I'm only speaking to the neighbour's cat now. She's very understanding.",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "emotional-damage",
+    "setup": "Me: I'm emotionally strong.",
+    "punchline": "Also me: tears at a dog food advert.",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "night-walk",
+    "setup": "Went for a night walk to clear my head.",
+    "punchline": "Came back with a samosa and the same thoughts.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "fake-busy",
+    "setup": "Pretending to be busy so I don't look lonely",
+    "punchline": "is a full-time job, unpaid.",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "birthday-wish",
+    "setup": "Them wishing me happy birthday after the breakup:",
+    "punchline": "my heart's software crashed.",
+    "moods": [
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "aunties",
+    "setup": "Aunty: beta, shaadi kab?",
+    "punchline": "Me: aunty, I can't even pick a Netflix show.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "soft-life",
+    "setup": "Not chasing anything anymore.",
+    "punchline": "Except sleep. Sleep, please come back.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "grief-snack",
+    "setup": "Grief comes in waves.",
+    "punchline": "So do my snack cravings. Coincidence? I think not.",
+    "moods": [
+      "grief"
+    ]
+  },
+  {
+    "id": "old-voice-note",
+    "setup": "Found an old voice note from someone I miss.",
+    "punchline": "Listened 14 times. Didn't cry. (Cried.)",
+    "moods": [
+      "grief"
+    ]
+  },
+  {
+    "id": "playlist-titles",
+    "setup": "My playlists:",
+    "punchline": "'Calm', 'Calmer', 'Why Am I Like This', 'Jagjit Only'.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "silent-treatment",
+    "setup": "Gave them the silent treatment.",
+    "punchline": "They didn't notice. Now I'm just quiet.",
+    "moods": [
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "tea-break",
+    "setup": "Five-minute tea break",
+    "punchline": "that turned into a 40-minute life review with the office chaiwala.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "rebound-plant",
+    "setup": "Instead of a rebound,",
+    "punchline": "I bought a plant. It's thriving. I'm… working on it.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "call-mom-back",
+    "setup": "Missed call from Mom.",
+    "punchline": "Calls back. Thirty minutes about the neighbour's cousin's wedding. Best call of the week.",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "sad-songs-only",
+    "setup": "Friends: let's play something happy!",
+    "punchline": "Me with the aux: Agar Tum Saath Ho.",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "closure-cake",
+    "setup": "No closure?",
+    "punchline": "That's fine. Cake has closure. Cake always ends well.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "bed-rot",
+    "setup": "Doctors hate this one trick:",
+    "punchline": "lying in bed until the sadness gets bored and leaves.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "hindi-english-mix",
+    "setup": "Heartbreak in English: I'm sad.",
+    "punchline": "Heartbreak in Hindi: dil toot gaya, chai bana do.",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "moving-on-stats",
+    "setup": "Days since I last thought of them: 0.",
+    "punchline": "But the minutes in between are getting longer.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "2am-cooking",
+    "setup": "2 AM cooking show:",
+    "punchline": "starring me, an egg and existential dread.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "wfh",
+    "setup": "Working from home means",
+    "punchline": "my cat now attends every meeting and has opinions.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "old-letters",
+    "setup": "Cleaned my room, found old letters,",
+    "punchline": "now sitting on the floor in a nostalgia coma.",
+    "moods": [
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "growth",
+    "setup": "A year ago I'd have cried about this.",
+    "punchline": "Today I cried about it but also drank water. Growth.",
+    "moods": [
+      "letting-go"
+    ]
   }
 ]

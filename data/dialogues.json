@@ -1163,5 +1163,689 @@
       "nostalgia"
     ],
     "thumbYoutubeId": "bLvqoHBptjg"
+  },
+  {
+    "id": "yeh-jawaani-hai-deewani-yaadein-mithai-ke-di",
+    "quote": "Yaadein mithai ke dibbe ki tarah hoti hain. Ek baar khula toh sirf ek tukda nahi kha paoge.",
+    "translation": "Memories are like a box of sweets. Once it's open, you can't stop at one piece.",
+    "character": "Naina",
+    "title": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "Rbp2XUSeUNE"
+  },
+  {
+    "id": "yeh-jawaani-hai-deewani-kitna-bhi-try-karo-l",
+    "quote": "Kitna bhi try karo, life mein kuch na kuch toh chhootega hi. Toh jahan hai, wahin ka maza lete hain.",
+    "translation": "However hard you try, you'll miss something in life. So enjoy where you are.",
+    "character": "Naina",
+    "title": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "Rbp2XUSeUNE"
+  },
+  {
+    "id": "kal-ho-naa-ho-hanso-jiyo-muskurao-",
+    "quote": "Hanso, jiyo, muskurao. Kya pata kal ho naa ho.",
+    "translation": "Laugh, live, smile. Who knows if tomorrow will come.",
+    "character": "Aman",
+    "title": "Kal Ho Naa Ho",
+    "year": 2003,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "grief",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "tVMAQAsjsOU"
+  },
+  {
+    "id": "dear-zindagi-genius-woh-nahi-jisk",
+    "quote": "Genius woh nahi jiske paas har sawaal ka jawaab ho. Genius woh hai jo jawaab tak pahunchne ka patience rakhe.",
+    "translation": "A genius isn't someone with every answer. It's someone with the patience to reach it.",
+    "character": "Jug",
+    "title": "Dear Zindagi",
+    "year": 2016,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "5DkO7ksXY8E"
+  },
+  {
+    "id": "anand-anand-mara-nahi-anan",
+    "quote": "Anand mara nahi. Anand marte nahi.",
+    "translation": "Anand didn't die. People like Anand don't die.",
+    "character": "Babu Moshai",
+    "title": "Anand",
+    "year": 1971,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "grief"
+    ]
+  },
+  {
+    "id": "om-shanti-om-kehte-hain-agar-kisi",
+    "quote": "Kehte hain agar kisi cheez ko dil se chaaho, toh poori kaayanat usse tumse milane ki koshish mein lag jaati hai.",
+    "translation": "They say if you want something with all your heart, the whole universe conspires to bring it to you.",
+    "character": "Om",
+    "title": "Om Shanti Om",
+    "year": 2007,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "gully-boy-apna-time-aayega",
+    "quote": "Apna time aayega.",
+    "translation": "My time will come.",
+    "character": "Murad",
+    "title": "Gully Boy",
+    "year": 2019,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "JfbxcD6biOk"
+  },
+  {
+    "id": "chak-de-india-sattar-minute-hai-tu",
+    "quote": "Sattar minute hai tumhare paas. Shayad tumhari zindagi ke sabse khaas sattar minute.",
+    "translation": "You have seventy minutes. Maybe the most important seventy minutes of your life.",
+    "character": "Kabir Khan",
+    "title": "Chak De! India",
+    "year": 2007,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "6a0-dSMWm5g"
+  },
+  {
+    "id": "rang-de-basanti-zindagi-jeene-ke-do-",
+    "quote": "Zindagi jeene ke do hi tareeke hote hain. Ek, jo ho raha hai hone do, bardaasht karte jao. Ya phir zimmedaari uthao usse badalne ki.",
+    "translation": "There are only two ways to live. Let things happen and endure them, or take responsibility for changing them.",
+    "character": "DJ",
+    "title": "Rang De Basanti",
+    "year": 2006,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out",
+      "betrayal-anger"
+    ],
+    "thumbYoutubeId": "QHhnhqxB4E8"
+  },
+  {
+    "id": "3-idiots-dil-bahut-darpok-hot",
+    "quote": "Dil bahut darpok hota hai. Usse bewakoof bana ke rakhna padta hai.",
+    "translation": "The heart is a coward. You have to fool it a little.",
+    "character": "Rancho",
+    "title": "3 Idiots",
+    "year": 2009,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "dhadkan-main-tumhe-bhool-jao",
+    "quote": "Main tumhe bhool jaoon yeh ho nahi sakta, aur tum mujhe bhool jao yeh main hone nahi doonga.",
+    "translation": "I can't forget you, and I won't let you forget me.",
+    "character": "Dev",
+    "title": "Dhadkan",
+    "year": 2000,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "quiet-ache",
+      "betrayal-anger"
+    ]
+  },
+  {
+    "id": "baazigar-haar-kar-jeetne-wale",
+    "quote": "Haar kar jeetne wale ko baazigar kehte hain.",
+    "translation": "The one who wins after losing is called a champion.",
+    "character": "Ajay",
+    "title": "Baazigar",
+    "year": 1993,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "deewaar-mere-paas-maa-hai",
+    "quote": "Mere paas maa hai.",
+    "translation": "I have mother.",
+    "character": "Ravi",
+    "title": "Deewaar",
+    "year": 1975,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "shershaah-yeh-dil-maange-more",
+    "quote": "Yeh dil maange more!",
+    "translation": "This heart wants more!",
+    "character": "Vikram Batra",
+    "title": "Shershaah",
+    "year": 2021,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "grief"
+    ],
+    "thumbYoutubeId": "Q0FTXnefVBA"
+  },
+  {
+    "id": "sultan-koi-tumhe-tab-tak-na",
+    "quote": "Koi tumhe tab tak nahi hara sakta, jab tak tum khud se na haar jao.",
+    "translation": "No one can defeat you until you defeat yourself.",
+    "character": "Sultan",
+    "title": "Sultan",
+    "year": 2016,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "highway-jahan-se-aayi-hoon-w",
+    "quote": "Jahan se aayi hoon wahan wapas nahi jaana chahti, aur jahan ja rahi hoon wahan pahunchna nahi chahti. Par yeh raasta bahut achha hai.",
+    "translation": "I don't want to go back to where I came from, or reach where I'm going. But this road is lovely.",
+    "character": "Veera",
+    "title": "Highway",
+    "year": 2014,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "HomXjXjVJb0"
+  },
+  {
+    "id": "amar-prem-pushpa-i-hate-tears",
+    "quote": "Pushpa, I hate tears.",
+    "character": "Anand Babu",
+    "title": "Amar Prem",
+    "year": 1972,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "anand-zindagi-badi-honi-ch",
+    "quote": "Zindagi badi honi chahiye, lambi nahi.",
+    "translation": "Life should be big, not long.",
+    "character": "Anand",
+    "title": "Anand",
+    "year": 1971,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "grief",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "good-will-hunting-you-ll-have-bad-time",
+    "quote": "You'll have bad times, but it'll always wake you up to the good stuff you weren't paying attention to.",
+    "character": "Sean",
+    "title": "Good Will Hunting",
+    "year": 1997,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "before-midnight-if-you-want-true-lov",
+    "quote": "If you want true love, then this is it. This is real life. It's not perfect, but it's real.",
+    "character": "Jesse",
+    "title": "Before Midnight",
+    "year": 2013,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "NRVLVPWzeek"
+  },
+  {
+    "id": "lost-in-translation-the-more-you-know-wh",
+    "quote": "The more you know who you are and what you want, the less you let things upset you.",
+    "character": "Bob",
+    "title": "Lost in Translation",
+    "year": 2003,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely"
+    ],
+    "thumbYoutubeId": "W6iVPCRflQM"
+  },
+  {
+    "id": "the-perks-of-being-a-wal-and-in-this-moment-i",
+    "quote": "And in this moment, I swear we are infinite.",
+    "character": "Charlie",
+    "title": "The Perks of Being a Wallflower",
+    "year": 2012,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "dead-poets-society-carpe-diem-seize-the",
+    "quote": "Carpe diem. Seize the day, boys. Make your lives extraordinary.",
+    "character": "John Keating",
+    "title": "Dead Poets Society",
+    "year": 1989,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "ye4KFyWu2do"
+  },
+  {
+    "id": "inside-out-crying-helps-me-slow",
+    "quote": "Crying helps me slow down and obsess over the weight of life's problems.",
+    "character": "Sadness",
+    "title": "Inside Out",
+    "year": 2015,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "yRUAzGQ3nSY"
+  },
+  {
+    "id": "kung-fu-panda-yesterday-is-history",
+    "quote": "Yesterday is history, tomorrow is a mystery, but today is a gift. That is why it is called the present.",
+    "character": "Oogway",
+    "title": "Kung Fu Panda",
+    "year": 2008,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "PXi3Mv6KMzY"
+  },
+  {
+    "id": "bojack-horseman-it-gets-easier-every",
+    "quote": "It gets easier. Every day it gets a little easier. But you gotta do it every day — that's the hard part.",
+    "character": "Jogging Baboon",
+    "title": "BoJack Horseman",
+    "year": 2016,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "i1eJMig5Ik4"
+  },
+  {
+    "id": "friends-welcome-to-the-real-",
+    "quote": "Welcome to the real world. It sucks. You're gonna love it.",
+    "character": "Monica",
+    "title": "Friends",
+    "year": 1994,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "8wThS5WCzs4"
+  },
+  {
+    "id": "how-i-met-your-mother-nothing-good-ever-ha",
+    "quote": "Nothing good ever happens after 2 AM.",
+    "character": "Ted's mom",
+    "title": "How I Met Your Mother",
+    "year": 2006,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "3am-blues"
+    ],
+    "thumbYoutubeId": "cjJLEYMzpjc"
+  },
+  {
+    "id": "grey-s-anatomy-you-re-my-person",
+    "quote": "You're my person.",
+    "character": "Cristina",
+    "title": "Grey's Anatomy",
+    "year": 2005,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "ted-lasso-i-believe-in-hope-i-",
+    "quote": "I believe in hope. I believe in Believe.",
+    "character": "Ted",
+    "title": "Ted Lasso",
+    "year": 2020,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "after-life-hope-is-everything",
+    "quote": "Hope is everything.",
+    "character": "Anne",
+    "title": "After Life",
+    "year": 2019,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "grief"
+    ],
+    "thumbYoutubeId": "eIGGKSHMQOM"
+  },
+  {
+    "id": "brooklyn-homesickness-is-like",
+    "quote": "Homesickness is like most sicknesses. It will make you feel wretched, and then it will move on to somebody else.",
+    "character": "Father Flood",
+    "title": "Brooklyn",
+    "year": 2015,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "homesick"
+    ],
+    "thumbYoutubeId": "15syDwC000k"
+  },
+  {
+    "id": "manchester-by-the-sea-i-can-t-beat-it-i-ca",
+    "quote": "I can't beat it. I can't beat it.",
+    "character": "Lee",
+    "title": "Manchester by the Sea",
+    "year": 2016,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief"
+    ],
+    "thumbYoutubeId": "gsVoD0pTge0"
+  },
+  {
+    "id": "silver-linings-playbook-the-world-will-break",
+    "quote": "The world will break your heart ten ways to Sunday. That's guaranteed.",
+    "character": "Pat Sr.",
+    "title": "Silver Linings Playbook",
+    "year": 2012,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "kVS-6k2tQAA"
+  },
+  {
+    "id": "the-lord-of-the-rings-th-all-we-have-to-decid",
+    "quote": "All we have to decide is what to do with the time that is given to us.",
+    "character": "Gandalf",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "V75dMMIW2B4"
+  },
+  {
+    "id": "the-lord-of-the-rings-th-there-s-some-good-in",
+    "quote": "There's some good in this world, Mr. Frodo, and it's worth fighting for.",
+    "character": "Sam",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "harry-potter-and-the-dea-of-course-it-is-happ",
+    "quote": "Of course it is happening inside your head, Harry, but why on earth should that mean that it is not real?",
+    "character": "Dumbledore",
+    "title": "Harry Potter and the Deathly Hallows – Part 2",
+    "year": 2011,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief"
+    ],
+    "thumbYoutubeId": "mObK5XD8udk"
+  },
+  {
+    "id": "harry-potter-and-the-dea-after-all-this-time-",
+    "quote": "After all this time? Always.",
+    "character": "Snape",
+    "title": "Harry Potter and the Deathly Hallows – Part 2",
+    "year": 2011,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "mObK5XD8udk"
+  },
+  {
+    "id": "the-pursuit-of-happyness-don-t-ever-let-someb",
+    "quote": "Don't ever let somebody tell you you can't do something. Not even me.",
+    "character": "Chris",
+    "title": "The Pursuit of Happyness",
+    "year": 2006,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "DMOBlEcRuw8"
+  },
+  {
+    "id": "into-the-wild-happiness-only-real-",
+    "quote": "Happiness only real when shared.",
+    "character": "Chris",
+    "title": "Into the Wild",
+    "year": 2007,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely"
+    ],
+    "thumbYoutubeId": "XZG1FzyB8DI"
+  },
+  {
+    "id": "midnight-in-paris-nostalgia-is-denial-",
+    "quote": "Nostalgia is denial. Denial of the painful present.",
+    "character": "Paul",
+    "title": "Midnight in Paris",
+    "year": 2011,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "FAfR8omt-CY"
+  },
+  {
+    "id": "when-harry-met-sally-when-you-realize-you",
+    "quote": "When you realize you want to spend the rest of your life with somebody, you want the rest of your life to start as soon as possible.",
+    "character": "Harry",
+    "title": "When Harry Met Sally...",
+    "year": 1989,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely"
+    ],
+    "thumbYoutubeId": "-E10AcydCuk"
+  },
+  {
+    "id": "love-actually-if-you-look-for-it-i",
+    "quote": "If you look for it, I've got a sneaky feeling you'll find that love actually is all around.",
+    "character": "The Prime Minister",
+    "title": "Love Actually",
+    "year": 2003,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely"
+    ],
+    "thumbYoutubeId": "H9Z3_ifFheQ"
+  },
+  {
+    "id": "interstellar-love-is-the-one-thin",
+    "quote": "Love is the one thing we're capable of perceiving that transcends dimensions of time and space.",
+    "character": "Brand",
+    "title": "Interstellar",
+    "year": 2014,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief",
+      "homesick"
+    ],
+    "thumbYoutubeId": "zSWdZVtXT7E"
+  },
+  {
+    "id": "the-truman-show-in-case-i-don-t-see-",
+    "quote": "In case I don't see ya, good afternoon, good evening, and good night!",
+    "character": "Truman",
+    "title": "The Truman Show",
+    "year": 1998,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go"
+    ],
+    "thumbYoutubeId": "dlnmQbPGuls"
+  },
+  {
+    "id": "the-great-gatsby-can-t-repeat-the-pas",
+    "quote": "Can't repeat the past? Why of course you can!",
+    "character": "Gatsby",
+    "title": "The Great Gatsby",
+    "year": 2013,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "rARN6agiW7o"
+  },
+  {
+    "id": "this-is-us-there-s-no-lemon-so-",
+    "quote": "There's no lemon so sour that you can't make something resembling lemonade.",
+    "character": "Dr. K",
+    "title": "This Is Us",
+    "year": 2016,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "grief"
+    ],
+    "thumbYoutubeId": "OkTEQwsE8l4"
+  },
+  {
+    "id": "rocky-balboa-it-ain-t-about-how-h",
+    "quote": "It ain't about how hard you hit. It's about how hard you can get hit and keep moving forward.",
+    "character": "Rocky",
+    "title": "Rocky Balboa",
+    "year": 2006,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "the-secret-life-of-walte-to-see-the-world-thi",
+    "quote": "To see the world, things dangerous to come to, to see behind walls, draw closer, to find each other and to feel. That is the purpose of life.",
+    "character": "Life magazine motto",
+    "title": "The Secret Life of Walter Mitty",
+    "year": 2013,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out",
+      "lonely"
+    ],
+    "thumbYoutubeId": "QD6cy4PBQPI"
+  },
+  {
+    "id": "parks-and-recreation-treat-yo-self",
+    "quote": "Treat yo' self.",
+    "character": "Tom & Donna",
+    "title": "Parks and Recreation",
+    "year": 2011,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "5IZWeAwdJ-s"
+  },
+  {
+    "id": "the-bear-every-second-counts",
+    "quote": "Every second counts.",
+    "character": "Richie",
+    "title": "The Bear",
+    "year": 2023,
+    "language": "English",
+    "source": "OTT Series",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "gBmkI4jlaIo"
   }
 ]

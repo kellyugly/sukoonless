@@ -988,5 +988,444 @@
       "burnt-out"
     ],
     "note": "Bedtime stories where nothing much happens, on purpose. For the 3 AM mind."
+  },
+  {
+    "id": "the-unbearable-lightness-of-being",
+    "kind": "book",
+    "title": "The Unbearable Lightness of Being",
+    "by": "Milan Kundera",
+    "year": 1984,
+    "lang": "english",
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "note": "Love, chance and how heavy or light a life can feel."
+  },
+  {
+    "id": "never-let-me-go",
+    "kind": "book",
+    "title": "Never Let Me Go",
+    "by": "Kazuo Ishiguro",
+    "year": 2005,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "nostalgia"
+    ],
+    "note": "A quiet novel about friendship and the shortness of everything."
+  },
+  {
+    "id": "a-little-life",
+    "kind": "book",
+    "title": "A Little Life",
+    "by": "Hanya Yanagihara",
+    "year": 2015,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "lonely"
+    ],
+    "note": "Friendship carrying unbearable pain. Read only on a strong day."
+  },
+  {
+    "id": "conversations-with-friends",
+    "kind": "book",
+    "title": "Conversations with Friends",
+    "by": "Sally Rooney",
+    "year": 2017,
+    "lang": "english",
+    "moods": [
+      "betrayal-anger",
+      "lonely"
+    ],
+    "note": "Messy, clever people hurting each other gently."
+  },
+  {
+    "id": "the-bridges-of-madison-county",
+    "kind": "book",
+    "title": "The Bridges of Madison County",
+    "by": "Robert James Waller",
+    "year": 1992,
+    "lang": "english",
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "note": "Four days of love that last a lifetime."
+  },
+  {
+    "id": "kafka-on-the-shore",
+    "kind": "book",
+    "title": "Kafka on the Shore",
+    "by": "Haruki Murakami",
+    "year": 2002,
+    "lang": "english",
+    "moods": [
+      "lonely",
+      "homesick"
+    ],
+    "note": "A runaway, a talking cat and a dream-like search for home."
+  },
+  {
+    "id": "sputnik-sweetheart",
+    "kind": "book",
+    "title": "Sputnik Sweetheart",
+    "by": "Haruki Murakami",
+    "year": 1999,
+    "lang": "english",
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "note": "Loving someone who loves someone else. Short and lonely."
+  },
+  {
+    "id": "the-kite-runner",
+    "kind": "book",
+    "title": "The Kite Runner",
+    "by": "Khaled Hosseini",
+    "year": 2003,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "betrayal-anger"
+    ],
+    "note": "A betrayal in childhood, and a long road to make it right."
+  },
+  {
+    "id": "a-thousand-splendid-suns",
+    "kind": "book",
+    "title": "A Thousand Splendid Suns",
+    "by": "Khaled Hosseini",
+    "year": 2007,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "lonely"
+    ],
+    "note": "Two women in Kabul who find strength in each other."
+  },
+  {
+    "id": "small-things-like-these",
+    "kind": "book",
+    "title": "Small Things Like These",
+    "by": "Claire Keegan",
+    "year": 2021,
+    "lang": "english",
+    "moods": [
+      "lonely",
+      "burnt-out"
+    ],
+    "note": "A short, quiet book about a man who chooses to be kind."
+  },
+  {
+    "id": "educated",
+    "kind": "book",
+    "title": "Educated",
+    "by": "Tara Westover",
+    "year": 2018,
+    "lang": "english",
+    "moods": [
+      "homesick",
+      "letting-go"
+    ],
+    "note": "Leaving the family that raised you, in order to become yourself."
+  },
+  {
+    "id": "crying-in-h-mart",
+    "kind": "book",
+    "title": "Crying in H Mart",
+    "by": "Michelle Zauner",
+    "year": 2021,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "homesick"
+    ],
+    "note": "Grieving a mother through the food she cooked."
+  },
+  {
+    "id": "lessons-in-chemistry",
+    "kind": "book",
+    "title": "Lessons in Chemistry",
+    "by": "Bonnie Garmus",
+    "year": 2022,
+    "lang": "english",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "note": "A brilliant woman refuses to be small. Funny and fierce."
+  },
+  {
+    "id": "tomorrow-and-tomorrow-and-tomorrow",
+    "kind": "book",
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "by": "Gabrielle Zevin",
+    "year": 2022,
+    "lang": "english",
+    "moods": [
+      "nostalgia",
+      "lonely"
+    ],
+    "note": "Two friends who make video games and keep breaking each other's hearts."
+  },
+  {
+    "id": "the-seven-husbands-of-evelyn-hugo",
+    "kind": "book",
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "by": "Taylor Jenkins Reid",
+    "year": 2017,
+    "lang": "english",
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "note": "A film star finally tells the truth about who she loved."
+  },
+  {
+    "id": "ikigai",
+    "kind": "book",
+    "title": "Ikigai",
+    "by": "Héctor García & Francesc Miralles",
+    "year": 2016,
+    "lang": "english",
+    "moods": [
+      "burnt-out"
+    ],
+    "note": "Small, practical ideas about purpose and slowing down."
+  },
+  {
+    "id": "the-book-of-delights",
+    "kind": "book",
+    "title": "The Book of Delights",
+    "by": "Ross Gay",
+    "year": 2019,
+    "lang": "english",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "note": "Short essays on small daily joys. Read one a morning."
+  },
+  {
+    "id": "bluets",
+    "kind": "book",
+    "title": "Bluets",
+    "by": "Maggie Nelson",
+    "year": 2009,
+    "lang": "english",
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "note": "Short numbered thoughts about the colour blue and a lost love."
+  },
+  {
+    "id": "h-is-for-hawk",
+    "kind": "book",
+    "title": "H Is for Hawk",
+    "by": "Helen Macdonald",
+    "year": 2014,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "lonely"
+    ],
+    "note": "Training a hawk as a way of surviving grief."
+  },
+  {
+    "id": "the-hundred-foot-journey",
+    "kind": "book",
+    "title": "The Hundred-Foot Journey",
+    "by": "Richard C. Morais",
+    "year": 2008,
+    "lang": "english",
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "note": "An Indian family opens a restaurant in a French village."
+  },
+  {
+    "id": "the-inheritance-of-loss",
+    "kind": "book",
+    "title": "The Inheritance of Loss",
+    "by": "Kiran Desai",
+    "year": 2006,
+    "lang": "english",
+    "moods": [
+      "homesick",
+      "lonely"
+    ],
+    "note": "Lives caught between India and abroad, belonging nowhere."
+  },
+  {
+    "id": "a-fine-balance",
+    "kind": "book",
+    "title": "A Fine Balance",
+    "by": "Rohinton Mistry",
+    "year": 1995,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "burnt-out"
+    ],
+    "note": "Four strangers in a small flat during the Emergency. Heavy and great."
+  },
+  {
+    "id": "train-to-pakistan",
+    "kind": "book",
+    "title": "Train to Pakistan",
+    "by": "Khushwant Singh",
+    "year": 1956,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "homesick"
+    ],
+    "note": "A village on the border in 1947. Loss of home, simply told."
+  },
+  {
+    "id": "gitanjali",
+    "kind": "book",
+    "title": "Gitanjali",
+    "by": "Rabindranath Tagore",
+    "year": 1912,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "letting-go"
+    ],
+    "note": "Song offerings. Gentle poems for a heavy heart."
+  },
+  {
+    "id": "milk-and-honey",
+    "kind": "poetry",
+    "title": "Milk and Honey",
+    "by": "Rupi Kaur",
+    "year": 2014,
+    "lang": "english",
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ],
+    "note": "Short poems about hurt, love, breaking and healing."
+  },
+  {
+    "id": "selected-poems",
+    "kind": "poetry",
+    "title": "Selected Poems",
+    "by": "Mary Oliver",
+    "year": 1992,
+    "lang": "english",
+    "moods": [
+      "letting-go",
+      "lonely"
+    ],
+    "note": "You do not have to be good. Poems that let you breathe."
+  },
+  {
+    "id": "the-essential-rumi",
+    "kind": "poetry",
+    "title": "The Essential Rumi",
+    "by": "Rumi (tr. Coleman Barks)",
+    "year": 1995,
+    "lang": "english",
+    "moods": [
+      "grief",
+      "letting-go"
+    ],
+    "note": "The wound is where the light enters you."
+  },
+  {
+    "id": "saaye-mein-dhoop",
+    "kind": "poetry",
+    "title": "Saaye Mein Dhoop",
+    "by": "Dushyant Kumar",
+    "year": 1975,
+    "lang": "hindi",
+    "moods": [
+      "burnt-out",
+      "betrayal-anger"
+    ],
+    "note": "Hindi ghazals about anger, hope and the common man."
+  },
+  {
+    "id": "raag-darbari",
+    "kind": "book",
+    "title": "Raag Darbari",
+    "by": "Shrilal Shukla",
+    "year": 1968,
+    "lang": "hindi",
+    "moods": [
+      "burnt-out"
+    ],
+    "note": "A sharp, funny satire of small-town India. Laughter as medicine."
+  },
+  {
+    "id": "godaan",
+    "kind": "book",
+    "title": "Godaan",
+    "by": "Munshi Premchand",
+    "year": 1936,
+    "lang": "hindi",
+    "moods": [
+      "grief",
+      "burnt-out"
+    ],
+    "note": "A farmer's lifelong wish for a cow. A classic about dignity in hardship."
+  },
+  {
+    "id": "we-can-do-hard-things",
+    "kind": "podcast",
+    "title": "We Can Do Hard Things",
+    "by": "Glennon Doyle",
+    "year": 2021,
+    "lang": "english",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "note": "Honest conversations about the hard parts of life."
+  },
+  {
+    "id": "sleep-with-me",
+    "kind": "podcast",
+    "title": "Sleep With Me",
+    "by": "Drew Ackerman",
+    "year": 2013,
+    "lang": "english",
+    "moods": [
+      "3am-blues",
+      "burnt-out"
+    ],
+    "note": "A bedtime story that's so boring it puts you to sleep. On purpose."
+  },
+  {
+    "id": "dear-hank-john",
+    "kind": "podcast",
+    "title": "Dear Hank & John",
+    "by": "Hank and John Green",
+    "year": 2015,
+    "lang": "english",
+    "moods": [
+      "lonely",
+      "burnt-out"
+    ],
+    "note": "Two brothers answer questions with warmth and silliness."
+  },
+  {
+    "id": "song-exploder",
+    "kind": "podcast",
+    "title": "Song Exploder",
+    "by": "Hrishikesh Hirway",
+    "year": 2014,
+    "lang": "english",
+    "moods": [
+      "nostalgia"
+    ],
+    "note": "Musicians take apart a song and tell how it was made."
   }
 ]

@@ -115,7 +115,9 @@ export function dialoguesFor(d: Dialogue[], lang: Lang) {
 }
 export function moviesFor(m: Movie[], lang: Lang) {
   if (lang === "both") return m;
-  return m.filter((x) => (lang === "hi" ? INDIAN.has(x.origin) : !INDIAN.has(x.origin)));
+  // Pakistani Urdu dramas sit with the Hindi titles (same language, same audience).
+  const desi = (x: Movie) => INDIAN.has(x.origin) || x.language === "Urdu";
+  return m.filter((x) => (lang === "hi" ? desi(x) : !desi(x)));
 }
 /** Reads are written in English; in Hindi mode the India stories come first. */
 export function articlesFor(a: Article[], lang: Lang) {
