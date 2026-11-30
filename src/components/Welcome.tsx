@@ -104,6 +104,27 @@ export function WhySukoonless({ compact = false }: { compact?: boolean }) {
   );
 }
 
+/** A short, human note from the person who made this. */
+export function CreatorNote() {
+  return (
+    <div id="why-i-built-this" className="mx-auto max-w-3xl scroll-mt-28 border-l-2 border-amber/40 pl-6 sm:pl-8">
+      <p className="eyebrow">Why I built this</p>
+      <div className="mt-4 space-y-4 font-serif text-lg leading-relaxed text-paper/90">
+        <p>
+          Honestly, I made Sukoonless for myself. On the heavy nights I kept typing the same song names into search bars,
+          scrolling past ads and noise just to reach the three songs, the one film line, or the story that actually helped. I
+          wanted one ready-made corner where all of it was already waiting.
+        </p>
+        <p>
+          Then it felt a bit selfish to keep it to myself. So I opened it up — for anyone on the same wavelength. Music,
+          lines, films and reads, all under one roof. No login, no feed to keep up with. Just somewhere to sit for a while.
+        </p>
+      </div>
+      <p className="mt-5 text-sm text-muted italic">— the person who made Sukoonless</p>
+    </div>
+  );
+}
+
 /**
  * The quiet ending at the bottom of every page: as it scrolls into view the
  * strike line lifts away and "Sukoon" stands alone.

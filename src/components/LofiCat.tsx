@@ -172,7 +172,7 @@ export function LofiCatSitting({ coat = "snow", className = "", glow = true }: {
       )}
       <ellipse cx="104" cy="214" rx="78" ry="8" fill="#000" opacity="0.28" />
       {/* tail */}
-      <path className="cat-tail-flick" d={tail} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
+      <path className="cat-tail-sway" d={tail} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
       {/* body */}
       <path d={body} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
       {c.stripe && (
@@ -184,11 +184,13 @@ export function LofiCatSitting({ coat = "snow", className = "", glow = true }: {
       <path d={fur(c, 122, 140, 26, 24, 10, 3, Math.PI * 0.15, Math.PI * 1.05)} fill={c.belly} opacity="0.9" />
       {/* back leg haunch and front paws */}
       <path d="M60 196 C56 178 74 166 90 174 C100 180 100 202 90 208 C80 212 64 210 60 196 Z" fill={c.fur} stroke={c.line} strokeWidth="1.6" opacity="0.95" />
-      <path d="M110 200 C106 186 112 174 122 174 C132 174 136 190 134 204 C132 212 112 212 110 200 Z" fill={c.fur} stroke={c.line} strokeWidth="1.8" />
-      <g className="cat-reach">
-        <path d="M134 166 C150 160 168 166 176 178 C182 188 172 196 162 192 C152 188 142 182 134 180 Z" fill={c.fur} stroke={c.line} strokeWidth="1.8" strokeLinejoin="round" />
-        <path d="M168 184 v4 M173 182 v4" stroke={c.line} strokeWidth="1.1" strokeLinecap="round" />
-      </g>
+      {/* back paw peeking out under the haunch */}
+      <path d="M62 206 C60 200 68 196 80 197 C90 198 94 204 90 210 C86 214 66 214 62 206 Z" fill={c.fur} stroke={c.line} strokeWidth="1.6" />
+      <path d="M72 205 v4 M78 205 v4" stroke={c.line} strokeWidth="0.9" strokeLinecap="round" opacity="0.7" />
+      {/* two front paws, side by side, resting */}
+      <path d="M104 202 C100 186 106 172 117 172 C128 172 132 188 130 204 C128 212 106 212 104 202 Z" fill={c.fur} stroke={c.line} strokeWidth="1.8" />
+      <path d="M130 202 C127 186 133 172 144 172 C155 172 159 188 156 204 C154 212 132 212 130 202 Z" fill={c.fur} stroke={c.line} strokeWidth="1.8" />
+      <path d="M112 207 v3.5 M118 207 v3.5 M139 207 v3.5 M145 207 v3.5" stroke={c.line} strokeWidth="0.9" strokeLinecap="round" opacity="0.7" />
       {/* ears */}
       <g className="cat-ear">
         <Ear c={c} base={60} d="M74 62 C70 40 76 24 84 20 C94 26 104 40 108 48 Z" inner="M80 54 C78 40 82 30 86 28 C92 34 98 42 100 48 Z" />

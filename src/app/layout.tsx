@@ -6,6 +6,7 @@ import { MoodProvider } from "@/components/MoodProvider";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { PlayerProvider } from "@/components/Player";
+import { Analytics } from "@vercel/analytics/next";
 import { PrefsProvider } from "@/components/Prefs";
 import { GlassPaw } from "@/components/GlassPaw";
 
@@ -65,6 +66,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </PlayerProvider>
           </MoodProvider>
         </PrefsProvider>
+        {/* anonymous, cookie-free visitor counts (Vercel dashboard → Analytics) */}
+        <Analytics />
       </body>
     </html>
   );

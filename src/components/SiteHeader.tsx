@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { LofiCatFace } from "./LofiCat";
 import { usePrefs } from "./Prefs";
 import { SukoonMark } from "./Welcome";
+import { ShareButton } from "./Share";
 import type { Lang } from "@/lib/i18n";
 
 const NAV = [
@@ -62,6 +63,7 @@ export function SiteHeader() {
         </Link>
 
         <div className="ml-auto flex items-center gap-2 lg:order-last">
+          <ShareButton variant="nav" />
           <div role="group" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-xs">
             {LANGS.map((l) => (
               <button

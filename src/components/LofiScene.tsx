@@ -54,6 +54,10 @@ export function LofiScene({ className = "", spinning = false }: { className?: st
             <stop offset="0.5" stopColor="#fff1dc" stopOpacity="0.16" />
             <stop offset="0.62" stopColor="#fff" stopOpacity="0" />
           </linearGradient>
+          <linearGradient id="ls-cushion" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#b9745c" />
+            <stop offset="1" stopColor="#7a4636" />
+          </linearGradient>
           <filter id="ls-blur3"><feGaussianBlur stdDeviation="3" /></filter>
           <filter id="ls-blur6"><feGaussianBlur stdDeviation="6" /></filter>
           <filter id="ls-blur12"><feGaussianBlur stdDeviation="14" /></filter>
@@ -127,8 +131,19 @@ export function LofiScene({ className = "", spinning = false }: { className?: st
           <ellipse cx="420" cy="560" rx="5" ry="10" />
         </g>
 
+        {/* a small cosy cushion for her to sit on */}
+        <g>
+          <ellipse cx="160" cy="440" rx="104" ry="9" fill="#000" opacity="0.35" />
+          <path d="M66 424 C64 412 80 406 100 406 H222 C242 406 256 412 254 424 C252 438 238 442 220 442 H100 C80 442 68 438 66 424 Z" fill="url(#ls-cushion)" stroke="#1b1311" strokeWidth="2" />
+          <path d="M84 414 C120 409 200 409 236 414" stroke="#f2c9a6" strokeOpacity="0.35" strokeWidth="2" fill="none" strokeLinecap="round" />
+          <path d="M76 424 H244" stroke="#3a2420" strokeOpacity="0.5" strokeDasharray="3 4" />
+          <circle cx="160" cy="423" r="2.6" fill="#4a2c26" />
+          <circle cx="118" cy="423" r="2.2" fill="#4a2c26" opacity="0.8" />
+          <circle cx="202" cy="423" r="2.2" fill="#4a2c26" opacity="0.8" />
+        </g>
+
         {/* mug of chai with steam */}
-        <g transform="translate(262 392)">
+        <g transform="translate(298 392)">
           <path d="M0 6 h40 v30 a10 10 0 0 1 -10 10 h-20 a10 10 0 0 1 -10 -10 Z" fill="#e9dccb" stroke="#1b1311" strokeWidth="1.8" />
           <path d="M40 14 a9 9 0 0 1 0 18" stroke="#e9dccb" strokeWidth="5" fill="none" />
           <path d="M40 14 a9 9 0 0 1 0 18" stroke="#1b1311" strokeWidth="1.2" fill="none" />
@@ -193,7 +208,7 @@ export function LofiScene({ className = "", spinning = false }: { className?: st
       </svg>
 
       {/* the cat, sitting on the counter, reaching toward the mug */}
-      <LofiCatSitting coat="snow" className="pointer-events-none absolute top-[26.5%] left-[8%] w-[48%]" glow />
+      <LofiCatSitting coat="snow" className="pointer-events-none absolute top-[23%] left-[8%] w-[48%]" glow />
     </div>
   );
 }

@@ -11,6 +11,7 @@ import { ArticleTile, DialogueCard, MemeCard, MovieCard, SongCard } from "./Card
 import { usePlayer } from "./Player";
 import { Paw, SleepingCat, StaffDivider, Vinyl } from "./Cat";
 import { LofiScene } from "./LofiScene";
+import { ShareButton } from "./Share";
 import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
 import { SukoonMark, WELCOME_LINE } from "./Welcome";
 
@@ -113,6 +114,7 @@ function RandomTrack({ songs }: { songs: Song[] }) {
       >
         <Vinyl className="h-5 w-5" /> 3 AM sukoon
       </button>
+      <ShareButton variant="hero" />
       <Link href="/music/" className="text-sm text-muted underline decoration-line underline-offset-4 hover:text-paper">
         {t("hero.browse")} · {songsFor(songs, lang).length}
       </Link>

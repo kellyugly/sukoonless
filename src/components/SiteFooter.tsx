@@ -2,6 +2,7 @@ import Link from "next/link";
 import { SleepingCat } from "./Cat";
 import { CatToggle } from "./CatToggle";
 import { SukoonReturns } from "./Welcome";
+import { ShareButton } from "./Share";
 
 export function SiteFooter() {
   return (
@@ -17,6 +18,12 @@ export function SiteFooter() {
             <em className="text-paper">Sukoon</em> means peace — the calm after a storm. This is a place for people who
             have lost theirs, to sit a while until some of it comes back.
           </p>
+          <div className="mt-5 flex flex-wrap items-center gap-3">
+            <ShareButton variant="footer" />
+            <Link href="/#why-i-built-this" className="text-xs text-muted underline decoration-line underline-offset-4 hover:text-paper">
+              Why I built this
+            </Link>
+          </div>
           <p className="mt-6 text-xs leading-relaxed text-faint">
             Open source and community-curated. No accounts, no tracking walls. Songs and clips play
             through official YouTube embeds; nothing is hosted here.
