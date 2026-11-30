@@ -154,15 +154,21 @@ function Ear({ d, inner, c, base }: { d: string; inner: string; c: Coat; base?: 
   );
 }
 
-/** A chubby cat sitting, three-quarter view, one paw reaching forward. */
+/** A cat sitting side-on, upright and poised: front legs straight, haunch tucked, tail draped. */
 export function LofiCatSitting({ coat = "snow", className = "", glow = true }: { coat?: LofiCoat; className?: string; glow?: boolean }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
-  const body = fur(c, 98, 150, 62, 56, 18, 3.4);
-  const head = fur(c, 112, 84, 50, 44, 20, 3.2);
-  const tail = "M58 176 C26 182 14 206 30 222 C44 236 76 232 92 222 C80 222 52 224 46 210 C40 196 52 188 64 186 Z";
+  // One continuous side-on silhouette: neck, a long curved back, the round
+  // haunch resting on the seat, then the chest rising straight up in front.
+  const body =
+    "M92 96 C70 102 50 124 44 152 C38 178 44 200 64 208 C76 212 96 212 120 211 L148 211 C148 190 150 168 156 142 C160 126 158 112 150 102 Z";
+  const head = fur(c, 128, 80, 46, 40, 20, 3.2);
+  // tail drapes off the back edge of the cushion, tip curling up
+  const tail = "M54 198 C38 200 26 210 24 224 C22 236 30 246 40 244 C46 242 44 236 38 234 C34 228 38 216 52 210 C58 207 62 204 60 200 Z";
+  const foot = (x: number, w = 22) =>
+    `M${x} 210 C${x - 1} 203 ${x + 4} 199 ${x + w / 2} 199 C${x + w - 4} 199 ${x + w + 1} 203 ${x + w} 210 C${x + w - 2} 214 ${x + 2} 214 ${x} 210 Z`;
   return (
-    <svg viewBox="0 0 220 236" className={className} aria-hidden>
+    <svg viewBox="0 0 220 250" className={className} aria-hidden>
       <Defs id={id} c={c} />
       {glow && (
         <g filter={`url(#${id}-glow)`} opacity="0.55">
@@ -170,41 +176,44 @@ export function LofiCatSitting({ coat = "snow", className = "", glow = true }: {
           <path d={head} fill="none" stroke="#ffc98a" strokeWidth="6" />
         </g>
       )}
-      <ellipse cx="104" cy="214" rx="78" ry="8" fill="#000" opacity="0.28" />
+      <ellipse cx="104" cy="213" rx="72" ry="6" fill="#000" opacity="0.25" />
       {/* tail */}
       <path className="cat-tail-sway" d={tail} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
+      {/* far front leg, a step behind and in shade */}
+      <path d="M146 158 C149 176 151 192 153 204 L169 204 C168 188 166 168 160 146 Z" fill={c.shade} stroke={c.line} strokeWidth="1.6" strokeLinejoin="round" />
+      <path d={foot(150, 20)} transform="translate(0 -4)" fill={c.shade} stroke={c.line} strokeWidth="1.6" />
       {/* body */}
       <path d={body} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
       {c.stripe && (
         <g stroke={c.stripe} strokeWidth="3" strokeLinecap="round" opacity="0.55" fill="none">
-          <path d="M52 128 q8 -6 16 -2 M46 146 q9 -6 18 -2 M48 164 q9 -5 18 -1" />
+          <path d="M60 122 q8 -6 16 -2 M50 142 q9 -6 18 -2 M48 162 q9 -5 18 -1" />
         </g>
       )}
-      {/* fluffy chest */}
-      <path d={fur(c, 122, 140, 26, 24, 10, 3, Math.PI * 0.15, Math.PI * 1.05)} fill={c.belly} opacity="0.9" />
-      {/* back leg haunch and front paws */}
-      <path d="M60 196 C56 178 74 166 90 174 C100 180 100 202 90 208 C80 212 64 210 60 196 Z" fill={c.fur} stroke={c.line} strokeWidth="1.6" opacity="0.95" />
-      {/* back paw peeking out under the haunch */}
-      <path d="M62 206 C60 200 68 196 80 197 C90 198 94 204 90 210 C86 214 66 214 62 206 Z" fill={c.fur} stroke={c.line} strokeWidth="1.6" />
-      <path d="M72 205 v4 M78 205 v4" stroke={c.line} strokeWidth="0.9" strokeLinecap="round" opacity="0.7" />
-      {/* two front paws, side by side, resting */}
-      <path d="M104 202 C100 186 106 172 117 172 C128 172 132 188 130 204 C128 212 106 212 104 202 Z" fill={c.fur} stroke={c.line} strokeWidth="1.8" />
-      <path d="M130 202 C127 186 133 172 144 172 C155 172 159 188 156 204 C154 212 132 212 130 202 Z" fill={c.fur} stroke={c.line} strokeWidth="1.8" />
-      <path d="M112 207 v3.5 M118 207 v3.5 M139 207 v3.5 M145 207 v3.5" stroke={c.line} strokeWidth="0.9" strokeLinecap="round" opacity="0.7" />
+      {/* soft shading down the back, light on the chest */}
+      <path d="M56 128 C46 152 46 184 62 202" stroke={c.shade} strokeWidth="7" strokeLinecap="round" fill="none" opacity="0.6" />
+      <path d={fur(c, 142, 126, 14, 26, 10, 3, -Math.PI * 0.5, Math.PI * 0.6)} fill={c.belly} opacity="0.9" />
+      {/* the haunch: thigh curve with the back foot tucked in front of it */}
+      <path d="M62 150 C80 134 110 140 116 166 C120 184 116 198 106 206" stroke={c.line} strokeWidth="1.6" fill="none" strokeLinecap="round" />
+      <path d="M70 156 C86 148 104 154 108 170" stroke={c.shade} strokeWidth="5" fill="none" strokeLinecap="round" opacity="0.5" />
+      <path d={foot(92, 30)} fill={c.fur} stroke={c.line} strokeWidth="1.8" />
+      {/* near front leg: straight, weight on it */}
+      <path d="M126 158 C125 178 125 194 126 205" stroke={c.line} strokeWidth="1.6" strokeLinecap="round" fill="none" />
+      <path d="M130 166 C129 182 129 194 130 202" stroke={c.shade} strokeWidth="3" strokeLinecap="round" opacity="0.45" fill="none" />
+      <path d={foot(122, 26)} fill={c.fur} stroke={c.line} strokeWidth="1.8" />
+      <path d="M131 206 v3.5 M137 206 v3.5 M143 206 v3.5 M102 206 v3.5 M108 206 v3.5 M114 206 v3.5" stroke={c.line} strokeWidth="0.9" strokeLinecap="round" opacity="0.7" />
       {/* ears */}
       <g className="cat-ear">
-        <Ear c={c} base={60} d="M74 62 C70 40 76 24 84 20 C94 26 104 40 108 48 Z" inner="M80 54 C78 40 82 30 86 28 C92 34 98 42 100 48 Z" />
+        <Ear c={c} base={56} d="M90 58 C86 36 92 20 100 16 C110 22 120 36 124 44 Z" inner="M96 50 C94 36 98 26 102 24 C108 30 114 38 116 44 Z" />
       </g>
-      <Ear c={c} base={62} d="M126 46 C134 36 144 26 154 24 C160 34 160 52 156 68 Z" inner="M132 48 C138 40 146 33 151 32 C154 40 154 52 152 60 Z" />
+      <Ear c={c} base={58} d="M142 42 C150 32 160 22 170 20 C176 30 176 48 172 64 Z" inner="M148 44 C154 36 162 29 167 28 C170 36 170 48 168 56 Z" />
       {/* head */}
       <path d={head} fill={`url(#${id}-head)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
       {c.stripe && (
         <g stroke={c.stripe} strokeWidth="2.4" strokeLinecap="round" opacity="0.55" fill="none">
-          <path d="M106 46 v10 M114 44 v12 M122 46 v10" />
+          <path d="M122 42 v10 M130 40 v12 M138 42 v10" />
         </g>
       )}
-      <Face x={122} y={88} s={0.92} c={c} />
-      {/* rim light on the back */}
+      <Face x={140} y={84} s={0.9} c={c} />
     </svg>
   );
 }
