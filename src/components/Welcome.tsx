@@ -120,7 +120,7 @@ export function CreatorNote() {
           lines, films and reads, all under one roof. No login, no feed to keep up with. Just somewhere to sit for a while.
         </p>
       </div>
-      <p className="mt-5 text-sm text-muted italic">— Kelly, creator of Sukoonless</p>
+      <p className="mt-6 font-serif text-lg text-amber/90 italic">It was never about who made it. It's about who it's made for — maybe you, tonight.</p>
     </div>
   );
 }
