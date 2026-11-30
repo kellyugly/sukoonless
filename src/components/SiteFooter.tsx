@@ -6,7 +6,7 @@ import { SukoonReturns } from "./Welcome";
 export function SiteFooter() {
   return (
     <footer className="relative mt-28 border-t border-line/60">
-      <SleepingCat className="absolute -top-[38px] right-[12%] h-auto w-24" />
+      <SleepingCat className="absolute -top-[52px] right-[12%] h-auto w-32" />
       <div className="mx-auto grid max-w-page gap-10 px-5 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <p className="font-serif text-2xl">Sukoonless</p>

@@ -389,5 +389,215 @@
     "moods": [
       "burnt-out"
     ]
+  },
+  {
+    "id": "rent-alone",
+    "setup": "Living alone, week 1: freedom!",
+    "punchline": "Week 6: I narrate my cooking out loud like a show nobody watches.",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "fridge",
+    "setup": "Opened the fridge six times.",
+    "punchline": "Nothing new appeared. Neither did closure.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "laptop-tabs",
+    "setup": "My brain right now:",
+    "punchline": "47 open tabs, one is playing music, I don't know which one.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "mom-calls",
+    "setup": "Mom: Have you eaten?",
+    "punchline": "Me, who had chips for dinner: yes Mumma, dal-chawal.",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "hometown-bus",
+    "setup": "Hometown bus stop after two years:",
+    "punchline": "Same chai stall, same uncle, same tears in my eyes. Nobody knows why.",
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "grief-jokes",
+    "setup": "Grief tip: you're allowed to laugh at the funeral story.",
+    "punchline": "They'd have wanted you to. Probably told it first.",
+    "moods": [
+      "grief"
+    ]
+  },
+  {
+    "id": "calendar",
+    "setup": "Looked at my calendar.",
+    "punchline": "Every day is labelled 'later'.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "delivery",
+    "setup": "Only person who asked how my day was:",
+    "punchline": "the delivery app. Five stars, buddy.",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "sunday-scaries",
+    "setup": "Sunday 6 PM:",
+    "punchline": "the Monday dread arrives early and makes itself at home.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "hostel-mess",
+    "setup": "Hostel mess food at 9 PM:",
+    "punchline": "tastes 30% better when you're homesick and 70% worse when you're not.",
+    "moods": [
+      "homesick"
+    ]
+  },
+  {
+    "id": "seen-zone",
+    "setup": "Sent a long message.",
+    "punchline": "Seen 4:12 AM. Reply: 'haha'. I'll be in the sea.",
+    "moods": [
+      "betrayal-anger",
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "playlist-shuffle",
+    "setup": "Put my playlist on shuffle to feel better.",
+    "punchline": "Shuffle chose violence. Five Arijit songs in a row.",
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ]
+  },
+  {
+    "id": "healed",
+    "setup": "Me: I think I'm healed.",
+    "punchline": "Also me: hears their ringtone on someone else's phone. Not healed.",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "rain-window",
+    "setup": "Rain + window + chai =",
+    "punchline": "main character in a film with no plot and excellent cinematography.",
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "cat-alarm",
+    "setup": "My cat at 5 AM:",
+    "punchline": "'You're not sleeping anyway, might as well feed me.' Fair.",
+    "moods": [
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "zoom-call",
+    "setup": "On a video call with my camera off:",
+    "punchline": "lying on the floor, saying 'that makes sense' every two minutes.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "new-friends",
+    "setup": "Making new friends as an adult:",
+    "punchline": "'We should hang out sometime!' — and then never, by mutual relief.",
+    "moods": [
+      "lonely"
+    ]
+  },
+  {
+    "id": "dadi-recipe",
+    "setup": "Tried to make Dadi's halwa from memory.",
+    "punchline": "It tasted like missing her. Ate the whole thing.",
+    "moods": [
+      "grief",
+      "homesick"
+    ]
+  },
+  {
+    "id": "gym-again",
+    "setup": "Went to the gym to cope.",
+    "punchline": "Cried on the treadmill. Burned 40 calories and one memory.",
+    "moods": [
+      "letting-go"
+    ]
+  },
+  {
+    "id": "pillow",
+    "setup": "Hugging a pillow at night isn't sad.",
+    "punchline": "It's an advanced emotional support system. Sustainable, too.",
+    "moods": [
+      "lonely",
+      "3am-blues"
+    ]
+  },
+  {
+    "id": "out-of-office",
+    "setup": "Holiday status:",
+    "punchline": "physically on leave, mentally still in the 11 AM meeting.",
+    "moods": [
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "old-chats",
+    "setup": "Me scrolling old chats from 2019:",
+    "punchline": "why was everyone so funny back then. Why was I.",
+    "moods": [
+      "nostalgia"
+    ]
+  },
+  {
+    "id": "photo-dump",
+    "setup": "Instagram: perfect brunch photo.",
+    "punchline": "Reality: ate it alone, thought about my ex, tipped well.",
+    "moods": [
+      "lonely",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "plant-alive",
+    "setup": "Kept a plant alive for three months.",
+    "punchline": "Proof I can still take care of something. Maybe even me.",
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ]
+  },
+  {
+    "id": "train-window",
+    "setup": "Long train journey + window seat:",
+    "punchline": "free therapy, two hours, no co-pay.",
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ]
   }
 ]

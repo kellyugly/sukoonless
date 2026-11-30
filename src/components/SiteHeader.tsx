@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CatMascot } from "./Cat";
+import { RealCatBadge } from "./RealCat";
 import { usePrefs } from "./Prefs";
 import { SukoonMark } from "./Welcome";
 import type { Lang } from "@/lib/i18n";
@@ -35,7 +35,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-line/60 bg-night/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-page flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 sm:py-3.5">
         <Link href="/" className="group flex items-center gap-2.5" aria-label="Sukoonless home">
-          <CatMascot className="h-9 w-9 transition-transform duration-300 group-hover:-rotate-6" />
+          <RealCatBadge className="h-9 w-9 transition-transform duration-300 group-hover:-rotate-6" />
           <SukoonMark />
         </Link>
 

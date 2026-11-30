@@ -10,6 +10,7 @@ import { MoodPills } from "./MoodPills";
 import { ArticleTile, DialogueCard, MemeCard, MovieCard, SongCard } from "./Cards";
 import { usePlayer } from "./Player";
 import { Paw, SleepingCat, StaffDivider, Vinyl, WindowScene } from "./Cat";
+import { RealCatSitting } from "./RealCat";
 import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
 import { SukoonMark, WELCOME_LINE } from "./Welcome";
 
@@ -31,7 +32,11 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
       </div>
       <div className="relative mx-auto w-full max-w-md lg:max-w-none">
         <div className="absolute inset-8 rounded-full bg-amber/10 blur-3xl" aria-hidden />
-        <WindowScene className="relative mx-auto w-full max-w-md" spinning={status === "playing"} />
+        <div className="relative mx-auto w-full max-w-md">
+          <WindowScene className="relative w-full" spinning={status === "playing"} />
+          {/* a painted cat on the sill, watching the rain */}
+          <RealCatSitting className="absolute bottom-[15.4%] left-[58%] w-[29%] -scale-x-100" />
+        </div>
       </div>
     </section>
   );

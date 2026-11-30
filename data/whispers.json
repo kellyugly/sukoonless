@@ -170,5 +170,138 @@
     ],
     "date": "2026-11-29",
     "seed": true
+  },
+  {
+    "id": "w-tiffin",
+    "text": "My office tiffin still has the note she wrote in it last year. I haven't washed that lid.",
+    "moods": [
+      "grief",
+      "nostalgia"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-new-city",
+    "text": "Six months in a new city. Today the grocery uncle knew my name. I almost cried.",
+    "moods": [
+      "homesick",
+      "lonely"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-burnout",
+    "text": "I took a sick day just to sleep. I'm not sorry.",
+    "moods": [
+      "burnt-out"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-sister",
+    "text": "My sister sends me one meme a day. It's how she checks I'm alive.",
+    "moods": [
+      "lonely"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-papa",
+    "text": "Papa's chappals are still by the door. Nobody moves them.",
+    "moods": [
+      "grief"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-hostel-call",
+    "text": "I call home every night at nine and pretend the hostel food is fine.",
+    "moods": [
+      "homesick"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-deleted-app",
+    "text": "Deleted the app. Reinstalled. Deleted again. Day two.",
+    "moods": [
+      "letting-go"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-walk",
+    "text": "Walked for an hour with no music. Heard birds. Forgot to be sad for a bit.",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-party",
+    "text": "Left the party early. Not because I was sad. Because I was tired of pretending I wasn't.",
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-letter",
+    "text": "Wrote a letter I'll never send. Folded it into a boat. Felt lighter.",
+    "moods": [
+      "letting-go"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-voice",
+    "text": "I miss someone's voice more than their face. Is that strange?",
+    "moods": [
+      "grief",
+      "nostalgia"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-mumbai-rain",
+    "text": "Mumbai rain at midnight and nobody to call. Still, the rain was beautiful.",
+    "moods": [
+      "lonely",
+      "3am-blues"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-desk",
+    "text": "Cried in the office washroom, fixed my kajal, went back in. Some days are like that.",
+    "moods": [
+      "burnt-out",
+      "quiet-ache"
+    ],
+    "date": "2026-11-30",
+    "seed": true
+  },
+  {
+    "id": "w-sorry",
+    "text": "Said sorry to myself today, out loud, for all the times I wasn't kind to me.",
+    "moods": [
+      "letting-go"
+    ],
+    "date": "2026-11-30",
+    "seed": true
   }
 ]

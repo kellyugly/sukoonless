@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function ShelfPage() {
   return (
     <>
-      <PageIntro eyebrow="Bookshelf & podcasts" title="Something to hold when the night is long." cat={{ pose: "loaf" }}>
+      <PageIntro eyebrow="Bookshelf & podcasts" title="Something to hold when the night is long." cat={{ pose: "curl" }}>
         Novels, poems, essays and podcasts that have kept people company through heartbreak, grief, loneliness and
         burnout — in Hindi and English. Every note is ours; every link goes to a library or a podcast app, never a shop.
       </PageIntro>

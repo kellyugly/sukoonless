@@ -970,5 +970,198 @@
     "moods": [
       "burnt-out"
     ]
+  },
+  {
+    "id": "anand-jahanpanah",
+    "quote": "Zindagi aur maut upar wale ke haath hai, jahanpanah. Use na aap badal sakte hain, na main.",
+    "translation": "Life and death are in the hands of the one above. Neither you nor I can change that.",
+    "character": "Anand",
+    "title": "Anand",
+    "year": 1971,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "grief",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "chhichhore-koshish",
+    "quote": "Tumhara result decide nahi karta ki tum loser ho ki nahi, tumhari koshish decide karti hai.",
+    "translation": "Your result doesn't decide if you're a loser; your effort does.",
+    "character": "Anni",
+    "title": "Chhichhore",
+    "year": 2019,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "tsxemFX0a7k"
+  },
+  {
+    "id": "ddlj-jee-le",
+    "quote": "Jaa Simran jaa, jee le apni zindagi.",
+    "translation": "Go, Simran, go — live your life.",
+    "character": "Baldev Singh",
+    "title": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "oIZ4U21DRlM"
+  },
+  {
+    "id": "about-time-together",
+    "quote": "We're all travelling through time together, every day of our lives.",
+    "character": "Tim",
+    "title": "About Time",
+    "year": 2013,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia",
+      "grief"
+    ],
+    "thumbYoutubeId": "7OIFdWk83no"
+  },
+  {
+    "id": "tfios-infinities",
+    "quote": "Some infinities are bigger than other infinities.",
+    "character": "Hazel",
+    "title": "The Fault in Our Stars",
+    "year": 2014,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief",
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "9ItBvH5J6ss"
+  },
+  {
+    "id": "tokyo-story-disappointing",
+    "quote": "Isn't life disappointing?",
+    "character": "Kyoko",
+    "title": "Tokyo Story",
+    "year": 1953,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief",
+      "lonely"
+    ],
+    "thumbYoutubeId": "5zEKw4VQIeY"
+  },
+  {
+    "id": "amelie-dreamers",
+    "quote": "Times are hard for dreamers.",
+    "character": "Amélie",
+    "title": "Amélie",
+    "year": 2001,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely"
+    ],
+    "thumbYoutubeId": "HUECWi5pX7o"
+  },
+  {
+    "id": "cinema-paradiso-love-it",
+    "quote": "Whatever you end up doing, love it.",
+    "character": "Alfredo",
+    "title": "Cinema Paradiso",
+    "year": 1988,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "homesick",
+      "letting-go"
+    ]
+  },
+  {
+    "id": "little-women-lonely",
+    "quote": "I'm so lonely.",
+    "character": "Jo March",
+    "title": "Little Women",
+    "year": 2019,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely",
+      "homesick"
+    ],
+    "thumbYoutubeId": "AST2-4db4ic"
+  },
+  {
+    "id": "moonlight-decide",
+    "quote": "At some point, you gotta decide for yourself who you're going to be.",
+    "character": "Juan",
+    "title": "Moonlight",
+    "year": 2016,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "9NJj12tJzqc"
+  },
+  {
+    "id": "spirited-away-forget",
+    "quote": "Once you've met someone, you never really forget them.",
+    "character": "Zeniba",
+    "title": "Spirited Away",
+    "year": 2001,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "fDUFP7EeXLE"
+  },
+  {
+    "id": "notebook-bird",
+    "quote": "If you're a bird, I'm a bird.",
+    "character": "Allie",
+    "title": "The Notebook",
+    "year": 2004,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "BjJcYdEOI0k"
+  },
+  {
+    "id": "eat-pray-love-ruin",
+    "quote": "Ruin is a gift. Ruin is the road to transformation.",
+    "character": "Liz",
+    "title": "Eat Pray Love",
+    "year": 2010,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go"
+    ],
+    "thumbYoutubeId": "mjay5vgIwt4"
+  },
+  {
+    "id": "forrest-chocolates",
+    "quote": "My mama always said life was like a box of chocolates. You never know what you're gonna get.",
+    "character": "Forrest",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "bLvqoHBptjg"
   }
 ]

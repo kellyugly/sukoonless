@@ -5,7 +5,8 @@
  * nothing is sent anywhere.
  */
 import { useEffect, useState } from "react";
-import { CatFigure, Paw } from "./Cat";
+import { Paw } from "./Cat";
+import { RealCatCurled } from "./RealCat";
 
 const KEY = "sukoonless:no-contact";
 
@@ -95,7 +96,7 @@ export function NoContactCounter() {
             </button>
           </div>
         </form>
-        <CatFigure pose="loaf" coat="white" className="mx-auto w-full max-w-sm" />
+        <RealCatCurled coat="white" className="mx-auto w-full max-w-sm" />
       </div>
     );
   }

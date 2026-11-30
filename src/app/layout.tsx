@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { PlayerProvider } from "@/components/Player";
 import { PrefsProvider } from "@/components/Prefs";
-import { RoamingCat } from "@/components/RoamingCat";
+import { GlassPaw } from "@/components/GlassPaw";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const lora = Lora({ subsets: ["latin"], variable: "--font-lora", style: ["normal", "italic"], display: "swap" });
@@ -50,7 +50,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 {children}
               </main>
               <SiteFooter />
-              <RoamingCat />
+              <GlassPaw />
             </PlayerProvider>
           </MoodProvider>
         </PrefsProvider>
