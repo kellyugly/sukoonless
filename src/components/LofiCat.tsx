@@ -163,7 +163,7 @@ export function LofiCatSitting({ coat = "snow", className = "", glow = true }: {
   const body =
     "M92 96 C70 102 50 124 44 152 C38 178 44 200 64 208 C76 212 96 212 120 211 L148 211 C148 190 150 168 156 142 C160 126 158 112 150 102 Z";
   const head = fur(c, 128, 80, 46, 40, 20, 3.2);
-  // tail drapes off the back edge of the cushion, tip curling up
+  // tail drapes over the edge of the counter, tip curling up
   const tail = "M54 198 C38 200 26 210 24 224 C22 236 30 246 40 244 C46 242 44 236 38 234 C34 228 38 216 52 210 C58 207 62 204 60 200 Z";
   const foot = (x: number, w = 22) =>
     `M${x} 210 C${x - 1} 203 ${x + 4} 199 ${x + w / 2} 199 C${x + w - 4} 199 ${x + w + 1} 203 ${x + w} 210 C${x + w - 2} 214 ${x + 2} 214 ${x} 210 Z`;
@@ -179,9 +179,8 @@ export function LofiCatSitting({ coat = "snow", className = "", glow = true }: {
       <ellipse cx="104" cy="213" rx="72" ry="6" fill="#000" opacity="0.25" />
       {/* tail */}
       <path className="cat-tail-sway" d={tail} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
-      {/* far front leg, a step behind and in shade */}
-      <path d="M146 158 C149 176 151 192 153 204 L169 204 C168 188 166 168 160 146 Z" fill={c.shade} stroke={c.line} strokeWidth="1.6" strokeLinejoin="round" />
-      <path d={foot(150, 20)} transform="translate(0 -4)" fill={c.shade} stroke={c.line} strokeWidth="1.6" />
+      {/* far front paw: only its toes peek out beside the near one */}
+      <path d={foot(140, 22)} transform="translate(0 -2)" fill={c.shade} stroke={c.line} strokeWidth="1.5" />
       {/* body */}
       <path d={body} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
       {c.stripe && (
@@ -201,6 +200,7 @@ export function LofiCatSitting({ coat = "snow", className = "", glow = true }: {
       <path d="M130 166 C129 182 129 194 130 202" stroke={c.shade} strokeWidth="3" strokeLinecap="round" opacity="0.45" fill="none" />
       <path d={foot(122, 26)} fill={c.fur} stroke={c.line} strokeWidth="1.8" />
       <path d="M131 206 v3.5 M137 206 v3.5 M143 206 v3.5 M102 206 v3.5 M108 206 v3.5 M114 206 v3.5" stroke={c.line} strokeWidth="0.9" strokeLinecap="round" opacity="0.7" />
+      <g transform="translate(130 88) scale(0.86) translate(-128 -80)">
       {/* ears */}
       <g className="cat-ear">
         <Ear c={c} base={56} d="M90 58 C86 36 92 20 100 16 C110 22 120 36 124 44 Z" inner="M96 50 C94 36 98 26 102 24 C108 30 114 38 116 44 Z" />
@@ -214,6 +214,7 @@ export function LofiCatSitting({ coat = "snow", className = "", glow = true }: {
         </g>
       )}
       <Face x={140} y={84} s={0.9} c={c} />
+      </g>
     </svg>
   );
 }

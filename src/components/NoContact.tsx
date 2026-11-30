@@ -6,7 +6,7 @@
  */
 import { useEffect, useState } from "react";
 import { Paw } from "./Cat";
-import { LofiCatBelly } from "./LofiCat";
+import { LofiCatSitting } from "./LofiCat";
 
 const KEY = "sukoonless:no-contact";
 
@@ -96,7 +96,7 @@ export function NoContactCounter() {
             </button>
           </div>
         </form>
-        <LofiCatBelly coat="snow" className="mx-auto w-full max-w-sm" />
+        <LofiCatSitting coat="snow" glow={false} className="mx-auto w-full max-w-[13rem]" />
       </div>
     );
   }
