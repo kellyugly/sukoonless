@@ -6,7 +6,7 @@
 import { LofiCatLoaf, type LofiCoat } from "./LofiCat";
 
 /** A painted cat asleep — empty states, end of lists, footer. */
-export function SleepingCat({ className = "", coat = "cream" }: { className?: string; coat?: LofiCoat }) {
+export function SleepingCat({ className = "", coat = "snow" }: { className?: string; coat?: LofiCoat }) {
   return <LofiCatLoaf coat={coat} className={className} />;
 }
 

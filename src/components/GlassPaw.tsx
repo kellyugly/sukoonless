@@ -101,14 +101,8 @@ export function GlassPaw() {
   }, [thump]);
 
   useEffect(() => {
-    let c: RealCoat = "black";
-    try {
-      const saved = window.sessionStorage.getItem("sukoonless:coat2") as RealCoat | null;
-      c = saved && ["black", "white", "ginger"].includes(saved) ? saved : (["black", "black", "white", "ginger"] as RealCoat[])[Math.floor(Math.random() * 4)];
-      window.sessionStorage.setItem("sukoonless:coat2", c);
-    } catch {
-      /* ignore */
-    }
+    // the house cat: a white paw with pink toe beans
+    const c: RealCoat = "white";
     setCoat(c);
     setReady(true);
   }, []);

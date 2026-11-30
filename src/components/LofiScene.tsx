@@ -193,7 +193,7 @@ export function LofiScene({ className = "", spinning = false }: { className?: st
       </svg>
 
       {/* the cat, sitting on the counter, reaching toward the mug */}
-      <LofiCatSitting coat="cream" className="pointer-events-none absolute top-[26.5%] left-[8%] w-[48%]" glow />
+      <LofiCatSitting coat="snow" className="pointer-events-none absolute top-[26.5%] left-[8%] w-[48%]" glow />
     </div>
   );
 }

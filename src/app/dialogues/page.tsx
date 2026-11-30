@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMeta('The lines that said it better than w
 export default function DialoguesPage() {
   return (
     <>
-      <PageIntro eyebrow="Global dialogues vault" title="The lines that said it better than we could." cat={{ pose: "sit", coat: "grey" }}>
+      <PageIntro eyebrow="Global dialogues vault" title="The lines that said it better than we could." cat={{ pose: "sit" }}>
         From Varanasi ghats to a Montauk beach. Filter by language, where it&apos;s from, and how
         you feel. Copy one for a story, or send it to someone who&apos;ll understand.
       </PageIntro>

@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMeta('Films and series for when you need c
 export default function WatchPage() {
   return (
     <>
-      <PageIntro eyebrow="Watchlist" title="Films and series for when you need company." cat={{ pose: "curl", coat: "cream" }}>
+      <PageIntro eyebrow="Watchlist" title="Films and series for when you need company." cat={{ pose: "curl" }}>
         Bollywood, Hollywood and the best of international streaming. Honest, spoiler-free notes.
         Streaming platforms change by country — tap “Where in my country” to check.
       </PageIntro>

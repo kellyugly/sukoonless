@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMeta('Whispers', 'One anonymous line about
 export default function WhispersPage() {
   return (
     <>
-      <PageIntro eyebrow="The whispers wall" title="Say it once, quietly. Someone else knows exactly what you mean." cat={{ pose: "sit", coat: "cream" }}>
+      <PageIntro eyebrow="The whispers wall" title="Say it once, quietly. Someone else knows exactly what you mean." cat={{ pose: "sit" }}>
         Anonymous one-line confessions about heartbreak. No names, no replies, no likes counted — just a small “I feel
         this” to let someone know they&apos;re not the only one.
       </PageIntro>

@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMeta('The lighter side', 'Small, kind joke
 export default function LighterPage() {
   return (
     <>
-      <PageIntro eyebrow="The lighter side" title="Laughing a little doesn't mean it didn't matter." cat={{ pose: "belly", coat: "grey" }}>
+      <PageIntro eyebrow="The lighter side" title="Laughing a little doesn't mean it didn't matter." cat={{ pose: "belly" }}>
         Small, kind jokes about the very real nonsense of getting over someone. Nobody is the
         punchline but the situation.
       </PageIntro>

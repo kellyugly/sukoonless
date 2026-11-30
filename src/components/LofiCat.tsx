@@ -7,14 +7,38 @@
  */
 import { useId } from "react";
 
-export type LofiCoat = "cream" | "grey" | "ginger" | "black";
+export type LofiCoat = "snow" | "cream" | "grey" | "ginger" | "black";
 
-const COATS: Record<LofiCoat, { fur: string; shade: string; deep: string; belly: string; line: string; inner: string; stripe?: string }> = {
+interface Coat {
+  fur: string;
+  shade: string;
+  deep: string;
+  belly: string;
+  line: string;
+  inner: string;
+  stripe?: string;
+  /** Iris colour; dark round eyes when unset. */
+  iris?: string;
+  /** 1 = fluffy; smaller = sleeker, short-haired. */
+  fluff?: number;
+  /** Tall, upright ears. */
+  tall?: boolean;
+  nose?: string;
+}
+
+const COATS: Record<LofiCoat, Coat> = {
+  // The house cat: short white coat, pale-blue eyes, big pink-lined ears, pink nose.
+  snow: { fur: "#f8f7f4", shade: "#d8dbe3", deep: "#b4b8c4", belly: "#ffffff", line: "#3c363b", inner: "#f2aeb3", iris: "#8fbbe3", fluff: 0.35, tall: true, nose: "#f0949e" },
   cream: { fur: "#f1e4d1", shade: "#d9bf9f", deep: "#b8987a", belly: "#fbf3e7", line: "#3b2a22", inner: "#e9a8a0" },
   grey: { fur: "#d8d2ca", shade: "#b3aba1", deep: "#8e857b", belly: "#f1ece5", line: "#2e2a2a", inner: "#e6a6a2", stripe: "#9c9288" },
   ginger: { fur: "#efb987", shade: "#d38d5a", deep: "#a9663b", belly: "#fbe9d6", line: "#3b2418", inner: "#ec9f97", stripe: "#c9783f" },
   black: { fur: "#2a272c", shade: "#1b191d", deep: "#100f12", belly: "#3a363c", line: "#0b0a0c", inner: "#8a5f66" },
 };
+
+/** fluffy() with the depth scaled for the coat (short-haired cats are sleeker). */
+function fur(c: Coat, cx: number, cy: number, rx: number, ry: number, tufts = 22, depth = 3.2, a0 = 0, a1 = Math.PI * 2) {
+  return fluffy(cx, cy, rx, ry, tufts, depth * (c.fluff ?? 1), a0, a1);
+}
 
 /** A closed outline with little fur tufts: an ellipse whose edge bumps outward. */
 export function fluffy(cx: number, cy: number, rx: number, ry: number, tufts = 22, depth = 3.2, a0 = 0, a1 = Math.PI * 2) {
@@ -35,7 +59,7 @@ export function fluffy(cx: number, cy: number, rx: number, ry: number, tufts = 2
   return pts.join(" ") + "Z";
 }
 
-function Defs({ id, c }: { id: string; c: (typeof COATS)[LofiCoat] }) {
+function Defs({ id, c }: { id: string; c: Coat }) {
   return (
     <defs>
       <radialGradient id={`${id}-body`} cx="0.62" cy="0.3" r="0.85">
@@ -58,7 +82,18 @@ function Defs({ id, c }: { id: string; c: (typeof COATS)[LofiCoat] }) {
   );
 }
 
-function Eye({ x, y, rx = 7, ry = 8.5 }: { x: number; y: number; rx?: number; ry?: number }) {
+function Eye({ x, y, rx = 7, ry = 8.5, iris, line = "#1c1412" }: { x: number; y: number; rx?: number; ry?: number; iris?: string; line?: string }) {
+  if (iris) {
+    return (
+      <g className="cat-blink">
+        <ellipse cx={x} cy={y} rx={rx * 1.05} ry={ry * 0.95} fill={iris} stroke={line} strokeWidth="1.1" />
+        <ellipse cx={x} cy={y + ry * 0.25} rx={rx * 0.8} ry={ry * 0.5} fill="#dceefb" opacity="0.55" />
+        <circle cx={x} cy={y} r={rx * 0.58} fill="#121418" />
+        <circle cx={x + rx * 0.36} cy={y - ry * 0.32} r={rx * 0.3} fill="#fff" />
+        <circle cx={x - rx * 0.3} cy={y + ry * 0.32} r={rx * 0.13} fill="#fff" opacity="0.85" />
+      </g>
+    );
+  }
   return (
     <g className="cat-blink">
       <ellipse cx={x} cy={y} rx={rx} ry={ry} fill="#1c1412" />
@@ -69,7 +104,7 @@ function Eye({ x, y, rx = 7, ry = 8.5 }: { x: number; y: number; rx?: number; ry
   );
 }
 
-function Face({ x, y, s = 1, c, sleepy = false }: { x: number; y: number; s?: number; c: (typeof COATS)[LofiCoat]; sleepy?: boolean }) {
+function Face({ x, y, s = 1, c, sleepy = false }: { x: number; y: number; s?: number; c: Coat; sleepy?: boolean }) {
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       {sleepy ? (
@@ -79,13 +114,24 @@ function Face({ x, y, s = 1, c, sleepy = false }: { x: number; y: number; s?: nu
         </g>
       ) : (
         <>
-          <Eye x={-14} y={0} />
-          <Eye x={14} y={0} />
+          <Eye x={-14} y={0} iris={c.iris} line={c.line} rx={c.iris ? 8.4 : 7} ry={c.iris ? 9 : 8.5} />
+          <Eye x={14} y={0} iris={c.iris} line={c.line} rx={c.iris ? 8.4 : 7} ry={c.iris ? 9 : 8.5} />
         </>
       )}
       <ellipse cx="-24" cy="11" rx="5" ry="2.6" fill={c.inner} opacity="0.35" />
       <ellipse cx="24" cy="11" rx="5" ry="2.6" fill={c.inner} opacity="0.35" />
-      <path d="M-2.6 8 h5.2 l-2.6 3 Z" fill={c.inner} stroke={c.line} strokeWidth="0.8" strokeLinejoin="round" />
+      {c.nose ? (
+        <path d="M-4 7.4 q4 -2 8 0 q-0.8 3.2 -4 4.6 q-3.2 -1.4 -4 -4.6 Z" fill={c.nose} stroke={c.line} strokeWidth="0.8" strokeLinejoin="round" />
+      ) : (
+        <path d="M-2.6 8 h5.2 l-2.6 3 Z" fill={c.inner} stroke={c.line} strokeWidth="0.8" strokeLinejoin="round" />
+      )}
+      {c.nose && (
+        <g fill={c.deep} opacity="0.55">
+          {[[-9, 14], [-12, 16], [-7, 17], [9, 14], [12, 16], [7, 17]].map(([dx, dy], i) => (
+            <circle key={i} cx={dx} cy={dy} r="0.7" />
+          ))}
+        </g>
+      )}
       <path d="M0 11 q-2.5 3.5 -5.5 1.5 M0 11 q2.5 3.5 5.5 1.5" stroke={c.line} strokeWidth="1.2" fill="none" strokeLinecap="round" />
       <g stroke={c.line} strokeWidth="0.7" opacity="0.7" fill="none" strokeLinecap="round">
         <path d="M-12 9 C-24 6 -32 6 -40 8 M-12 12 C-24 12 -31 14 -38 18" />
@@ -96,21 +142,24 @@ function Face({ x, y, s = 1, c, sleepy = false }: { x: number; y: number; s?: nu
 }
 
 /** Ears drawn as soft rounded triangles with pink insides. */
-function Ear({ d, inner, c }: { d: string; inner: string; c: (typeof COATS)[LofiCoat] }) {
+function Ear({ d, inner, c, base }: { d: string; inner: string; c: Coat; base?: number }) {
+  // Tall-eared cats get their ears stretched upward from the base.
+  const tf = c.tall && base !== undefined ? `translate(0 ${base}) scale(1 1.16) translate(0 ${-base})` : undefined;
   return (
-    <>
+    <g transform={tf}>
       <path d={d} fill={c.fur} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
-      <path d={inner} fill={c.inner} opacity="0.75" />
-    </>
+      <path d={inner} fill={c.inner} opacity={c.tall ? 0.9 : 0.75} />
+      {c.tall && <path d={inner} fill="none" stroke="#fff" strokeOpacity="0.5" strokeWidth="1" strokeDasharray="1 3" />}
+    </g>
   );
 }
 
 /** A chubby cat sitting, three-quarter view, one paw reaching forward. */
-export function LofiCatSitting({ coat = "cream", className = "", glow = true }: { coat?: LofiCoat; className?: string; glow?: boolean }) {
+export function LofiCatSitting({ coat = "snow", className = "", glow = true }: { coat?: LofiCoat; className?: string; glow?: boolean }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
-  const body = fluffy(98, 150, 62, 56, 18, 3.4);
-  const head = fluffy(112, 84, 50, 44, 20, 3.2);
+  const body = fur(c, 98, 150, 62, 56, 18, 3.4);
+  const head = fur(c, 112, 84, 50, 44, 20, 3.2);
   const tail = "M58 176 C26 182 14 206 30 222 C44 236 76 232 92 222 C80 222 52 224 46 210 C40 196 52 188 64 186 Z";
   return (
     <svg viewBox="0 0 220 236" className={className} aria-hidden>
@@ -132,7 +181,7 @@ export function LofiCatSitting({ coat = "cream", className = "", glow = true }: 
         </g>
       )}
       {/* fluffy chest */}
-      <path d={fluffy(122, 140, 26, 24, 10, 3, Math.PI * 0.15, Math.PI * 1.05)} fill={c.belly} opacity="0.9" />
+      <path d={fur(c, 122, 140, 26, 24, 10, 3, Math.PI * 0.15, Math.PI * 1.05)} fill={c.belly} opacity="0.9" />
       {/* back leg haunch and front paws */}
       <path d="M60 196 C56 178 74 166 90 174 C100 180 100 202 90 208 C80 212 64 210 60 196 Z" fill={c.fur} stroke={c.line} strokeWidth="1.6" opacity="0.95" />
       <path d="M110 200 C106 186 112 174 122 174 C132 174 136 190 134 204 C132 212 112 212 110 200 Z" fill={c.fur} stroke={c.line} strokeWidth="1.8" />
@@ -142,9 +191,9 @@ export function LofiCatSitting({ coat = "cream", className = "", glow = true }: 
       </g>
       {/* ears */}
       <g className="cat-ear">
-        <Ear c={c} d="M74 62 C70 40 76 24 84 20 C94 26 104 40 108 48 Z" inner="M80 54 C78 40 82 30 86 28 C92 34 98 42 100 48 Z" />
+        <Ear c={c} base={60} d="M74 62 C70 40 76 24 84 20 C94 26 104 40 108 48 Z" inner="M80 54 C78 40 82 30 86 28 C92 34 98 42 100 48 Z" />
       </g>
-      <Ear c={c} d="M126 46 C134 36 144 26 154 24 C160 34 160 52 156 68 Z" inner="M132 48 C138 40 146 33 151 32 C154 40 154 52 152 60 Z" />
+      <Ear c={c} base={62} d="M126 46 C134 36 144 26 154 24 C160 34 160 52 156 68 Z" inner="M132 48 C138 40 146 33 151 32 C154 40 154 52 152 60 Z" />
       {/* head */}
       <path d={head} fill={`url(#${id}-head)`} stroke={c.line} strokeWidth="2" strokeLinejoin="round" />
       {c.stripe && (
@@ -154,13 +203,12 @@ export function LofiCatSitting({ coat = "cream", className = "", glow = true }: 
       )}
       <Face x={122} y={88} s={0.92} c={c} />
       {/* rim light on the back */}
-      {glow && <path d="M44 132 C40 112 52 96 66 92" stroke="#ffd29d" strokeWidth="2.4" fill="none" opacity="0.75" strokeLinecap="round" />}
     </svg>
   );
 }
 
 /** Lying on its back, paws up, showing toe beans — pure contentment. */
-export function LofiCatBelly({ coat = "grey", className = "" }: { coat?: LofiCoat; className?: string }) {
+export function LofiCatBelly({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
   const pawUp = (x: number, y: number, r: number) => (
@@ -184,8 +232,8 @@ export function LofiCatBelly({ coat = "grey", className = "" }: { coat?: LofiCoa
       {pawUp(188, 116, 62)}
       <g className="cat-breathe">
         <path className="cat-tail-flick" d="M182 150 C206 160 222 150 222 136 C222 126 212 124 208 132 C206 140 200 146 186 142 Z" fill={c.fur} stroke={c.line} strokeWidth="1.8" />
-        <path d={fluffy(122, 128, 72, 46, 22, 3.4)} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" />
-        <path d={fluffy(124, 120, 44, 28, 14, 2.6)} fill={c.belly} opacity="0.85" />
+        <path d={fur(c, 122, 128, 72, 46, 22, 3.4)} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" />
+        <path d={fur(c, 124, 120, 44, 28, 14, 2.6)} fill={c.belly} opacity="0.85" />
         {c.stripe && (
           <g stroke={c.stripe} strokeWidth="3" strokeLinecap="round" opacity="0.5" fill="none">
             <path d="M70 108 q6 8 2 16 M60 120 q6 8 2 16 M184 112 q-6 8 -2 16" />
@@ -194,9 +242,9 @@ export function LofiCatBelly({ coat = "grey", className = "" }: { coat?: LofiCoa
       </g>
       {/* head, tilted */}
       <g transform="rotate(-14 56 104)">
-        <Ear c={c} d="M26 82 C20 62 26 50 34 46 C42 52 50 62 54 72 Z" inner="M31 76 C28 64 31 56 35 54 C40 58 45 64 48 71 Z" />
-        <Ear c={c} d="M64 70 C70 58 80 48 90 46 C94 56 94 72 90 84 Z" inner="M70 70 C74 62 81 56 87 55 C89 62 89 72 87 79 Z" />
-        <path d={fluffy(58, 100, 38, 33, 16, 2.6)} fill={`url(#${id}-head)`} stroke={c.line} strokeWidth="2" />
+        <Ear c={c} base={80} d="M26 82 C20 62 26 50 34 46 C42 52 50 62 54 72 Z" inner="M31 76 C28 64 31 56 35 54 C40 58 45 64 48 71 Z" />
+        <Ear c={c} base={82} d="M64 70 C70 58 80 48 90 46 C94 56 94 72 90 84 Z" inner="M70 70 C74 62 81 56 87 55 C89 62 89 72 87 79 Z" />
+        <path d={fur(c, 58, 100, 38, 33, 16, 2.6)} fill={`url(#${id}-head)`} stroke={c.line} strokeWidth="2" />
         <Face x={58} y={102} s={0.8} c={c} sleepy />
       </g>
     </svg>
@@ -204,7 +252,7 @@ export function LofiCatBelly({ coat = "grey", className = "" }: { coat?: LofiCoa
 }
 
 /** Curled up asleep, a soft round loaf. */
-export function LofiCatLoaf({ coat = "cream", className = "" }: { coat?: LofiCoat; className?: string }) {
+export function LofiCatLoaf({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
   return (
@@ -212,7 +260,7 @@ export function LofiCatLoaf({ coat = "cream", className = "" }: { coat?: LofiCoa
       <Defs id={id} c={c} />
       <ellipse cx="114" cy="136" rx="92" ry="8" fill="#000" opacity="0.28" />
       <g className="cat-breathe">
-        <path d={fluffy(122, 96, 82, 38, 24, 3.4)} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" />
+        <path d={fur(c, 122, 96, 82, 38, 24, 3.4)} fill={`url(#${id}-body)`} stroke={c.line} strokeWidth="2" />
         <path d="M70 74 C96 62 140 60 176 70" stroke="#ffd29d" strokeOpacity="0.35" strokeWidth="2.4" fill="none" strokeLinecap="round" />
         <path d="M196 104 C200 124 170 138 120 138 C84 138 58 132 50 122 C66 126 92 128 120 127 C164 126 188 118 196 104 Z" fill={c.shade} stroke={c.line} strokeWidth="1.8" />
         {c.stripe && (
@@ -221,26 +269,26 @@ export function LofiCatLoaf({ coat = "cream", className = "" }: { coat?: LofiCoa
           </g>
         )}
       </g>
-      <Ear c={c} d="M38 82 C30 62 36 50 44 46 C52 52 60 62 64 72 Z" inner="M43 76 C39 64 42 56 46 54 C51 58 56 64 58 71 Z" />
-      <Ear c={c} d="M78 68 C84 56 94 48 104 46 C108 56 108 72 104 84 Z" inner="M84 68 C88 60 95 55 101 54 C103 61 103 71 101 78 Z" />
-      <path d={fluffy(72, 100, 40, 32, 16, 2.6)} fill={`url(#${id}-head)`} stroke={c.line} strokeWidth="2" />
+      <Ear c={c} base={80} d="M38 82 C30 62 36 50 44 46 C52 52 60 62 64 72 Z" inner="M43 76 C39 64 42 56 46 54 C51 58 56 64 58 71 Z" />
+      <Ear c={c} base={82} d="M78 68 C84 56 94 48 104 46 C108 56 108 72 104 84 Z" inner="M84 68 C88 60 95 55 101 54 C103 61 103 71 101 78 Z" />
+      <path d={fur(c, 72, 100, 40, 32, 16, 2.6)} fill={`url(#${id}-head)`} stroke={c.line} strokeWidth="2" />
       <Face x={72} y={100} s={0.82} c={c} sleepy />
     </svg>
   );
 }
 
 /** Just the face — for the logo. */
-export function LofiCatFace({ coat = "cream", className = "" }: { coat?: LofiCoat; className?: string }) {
+export function LofiCatFace({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
   return (
     <svg viewBox="0 0 100 96" className={className} aria-hidden>
       <Defs id={id} c={c} />
       <g className="cat-ear">
-        <Ear c={c} d="M14 46 C8 24 14 10 22 6 C32 12 42 24 46 34 Z" inner="M20 40 C17 27 20 18 24 16 C30 20 36 27 39 34 Z" />
+        <Ear c={c} base={44} d="M14 46 C8 24 14 10 22 6 C32 12 42 24 46 34 Z" inner="M20 40 C17 27 20 18 24 16 C30 20 36 27 39 34 Z" />
       </g>
-      <Ear c={c} d="M54 34 C58 24 68 12 78 6 C86 10 92 24 86 46 Z" inner="M61 34 C64 27 70 20 76 16 C80 18 83 27 80 40 Z" />
-      <path d={fluffy(50, 56, 40, 34, 18, 2.8)} fill={`url(#${id}-head)`} stroke={c.line} strokeWidth="2.6" />
+      <Ear c={c} base={44} d="M54 34 C58 24 68 12 78 6 C86 10 92 24 86 46 Z" inner="M61 34 C64 27 70 20 76 16 C80 18 83 27 80 40 Z" />
+      <path d={fur(c, 50, 56, 40, 34, 18, 2.8)} fill={`url(#${id}-head)`} stroke={c.line} strokeWidth="2.6" />
       <Face x={50} y={58} s={0.95} c={c} />
     </svg>
   );

@@ -96,7 +96,7 @@ export function NoContactCounter() {
             </button>
           </div>
         </form>
-        <LofiCatBelly coat="grey" className="mx-auto w-full max-w-sm" />
+        <LofiCatBelly coat="snow" className="mx-auto w-full max-w-sm" />
       </div>
     );
   }

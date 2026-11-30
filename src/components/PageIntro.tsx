@@ -25,11 +25,11 @@ export function PageIntro({
         <div className="relative hidden lg:block" aria-hidden>
           <div className="absolute inset-x-8 bottom-6 h-24 rounded-full bg-amber/15 blur-3xl" />
           {cat.pose === "curl" ? (
-            <LofiCatLoaf coat={cat.coat ?? "cream"} className="relative mx-auto w-full max-w-[18rem]" />
+            <LofiCatLoaf coat={cat.coat ?? "snow"} className="relative mx-auto w-full max-w-[18rem]" />
           ) : cat.pose === "belly" ? (
-            <LofiCatBelly coat={cat.coat ?? "grey"} className="relative mx-auto w-full max-w-[19rem]" />
+            <LofiCatBelly coat={cat.coat ?? "snow"} className="relative mx-auto w-full max-w-[19rem]" />
           ) : (
-            <LofiCatSitting coat={cat.coat ?? "cream"} className="relative mx-auto h-60 w-auto" />
+            <LofiCatSitting coat={cat.coat ?? "snow"} className="relative mx-auto h-60 w-auto" />
           )}
         </div>
       )}
