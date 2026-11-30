@@ -127,8 +127,8 @@ export interface Article {
   videoLabel?: string;
 }
 
-/** data/mood-picks.json — five hand-picked, verified Hindi/indie song ids per mood, shown as rows on /music. */
-export type MoodPicks = Record<MoodId, string[]>;
+/** data/mood-picks.json — hand-picked, verified song ids per mood (five Hindi/indie, five English), shown as rows on /music. */
+export type MoodPicks = Record<MoodId, { hindi: string[]; english: string[] }>;
 
 /** data/whispers.json — approved anonymous lines for the whispers wall. */
 export interface Whisper {

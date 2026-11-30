@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CATEGORY_LABELS, getArticle, getArticles } from "@/lib/data";
@@ -18,7 +19,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const a = getArticle(slug);
   if (!a) return {};
-  return { title: a.title, description: a.dek };
+  return pageMeta(a.title, a.dek, {
+    path: `/reads/${a.slug}/`,
+    type: "article",
+    image: a.videoYoutubeId ? `https://i.ytimg.com/vi/${a.videoYoutubeId}/hqdefault.jpg` : undefined,
+  });
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {

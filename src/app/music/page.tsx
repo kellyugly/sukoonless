@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { getMoodPicks, getSongs } from "@/lib/data";
 import { PageIntro } from "@/components/PageIntro";
 import { MusicFeed } from "@/components/Feeds";
 
-export const metadata: Metadata = {
-  title: "Hindi Blues & Heartbreak Music",
-  description: "Curated Hindi heartbreak, ghazal and indie tracks, each with an honest note on why it hits.",
-};
+export const metadata: Metadata = pageMeta('Music for the hour nobody else is awake', 'Hindi and English songs for heartbreak, grief, loneliness and long nights — sorted by mood, playing right on the page.', { path: '/music/' });
 
 export default function MusicPage() {
   return (

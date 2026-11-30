@@ -1,6 +1,6 @@
 "use client";
 
-import { RealCatCurled, RealCatSitting, type RealCoat } from "./RealCat";
+import { LofiCatLoaf, LofiCatSitting, LofiCatBelly, type LofiCoat } from "./LofiCat";
 
 export function PageIntro({
   eyebrow,
@@ -11,8 +11,8 @@ export function PageIntro({
   eyebrow: string;
   title: string;
   children?: React.ReactNode;
-  /** A painted cat beside the heading: sitting, or curled up asleep. */
-  cat?: { pose: "sit" | "curl"; coat?: RealCoat };
+  /** A lo-fi cat beside the heading: sitting, curled up asleep, or belly-up. */
+  cat?: { pose: "sit" | "curl" | "belly"; coat?: LofiCoat };
 }) {
   return (
     <header className={`mx-auto grid max-w-page items-end gap-10 px-5 pt-14 pb-10 sm:pt-20 sm:pb-12 ${cat ? "lg:grid-cols-[1.6fr_1fr]" : ""}`}>
@@ -23,11 +23,13 @@ export function PageIntro({
       </div>
       {cat && (
         <div className="relative hidden lg:block" aria-hidden>
-          <div className="absolute inset-x-10 bottom-4 h-16 rounded-full bg-amber/10 blur-3xl" />
+          <div className="absolute inset-x-8 bottom-6 h-24 rounded-full bg-amber/15 blur-3xl" />
           {cat.pose === "curl" ? (
-            <RealCatCurled coat={cat.coat ?? "black"} className="relative mx-auto w-full max-w-[19rem]" />
+            <LofiCatLoaf coat={cat.coat ?? "cream"} className="relative mx-auto w-full max-w-[18rem]" />
+          ) : cat.pose === "belly" ? (
+            <LofiCatBelly coat={cat.coat ?? "grey"} className="relative mx-auto w-full max-w-[19rem]" />
           ) : (
-            <RealCatSitting coat={cat.coat ?? "black"} className="relative mx-auto h-64 w-auto" />
+            <LofiCatSitting coat={cat.coat ?? "cream"} className="relative mx-auto h-60 w-auto" />
           )}
         </div>
       )}

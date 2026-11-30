@@ -5103,5 +5103,134 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz"
+  },
+  {
+    "id": "homeward-bound",
+    "title": "Homeward Bound",
+    "artist": "Simon & Garfunkel",
+    "album": "Parsley, Sage, Rosemary and Thyme",
+    "year": 1966,
+    "moods": [
+      "homesick",
+      "lonely"
+    ],
+    "whyItHits": "A tired musician in a strange town, wishing he were going home. Gentle and true.",
+    "youtubeId": "JKCVAXhVMkY",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "rock"
+  },
+  {
+    "id": "leaving-on-a-jet-plane",
+    "title": "Leaving on a Jet Plane",
+    "artist": "John Denver",
+    "album": "Rhymes & Reasons",
+    "year": 1969,
+    "moods": [
+      "homesick",
+      "letting-go"
+    ],
+    "whyItHits": "Bags packed, waiting by the door. A goodbye sung softly enough to hurt.",
+    "youtubeId": "SneCkM0bJq0",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "take-me-home-country-roads",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "album": "Poems, Prayers & Promises",
+    "year": 1971,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "The anthem of everyone who misses a place more than they can explain.",
+    "youtubeId": "1vrEljMfXYo",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "home-michael-buble",
+    "title": "Home",
+    "artist": "Michael Bublé",
+    "album": "It's Time",
+    "year": 2005,
+    "moods": [
+      "homesick",
+      "quiet-ache"
+    ],
+    "whyItHits": "Another city, another hotel room, and only one place he wants to be.",
+    "youtubeId": "lbSOLBMUvIE",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "homesick-dua-lipa",
+    "title": "Homesick",
+    "artist": "Dua Lipa",
+    "album": "Dua Lipa",
+    "year": 2017,
+    "moods": [
+      "homesick",
+      "quiet-ache"
+    ],
+    "whyItHits": "A quiet piano ballad about the ache of being far from your people.",
+    "youtubeId": "RLlZHvAcUxM",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "home-phillip-phillips",
+    "title": "Home",
+    "artist": "Phillip Phillips",
+    "album": "The World from the Side of the Moon",
+    "year": 2012,
+    "moods": [
+      "homesick",
+      "letting-go"
+    ],
+    "whyItHits": "'Settle down, it'll all be clear.' A warm promise of somewhere safe.",
+    "youtubeId": "HoRkntoHkIE",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "seven-taylor-swift",
+    "title": "seven",
+    "artist": "Taylor Swift",
+    "album": "folklore",
+    "year": 2020,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "Childhood remembered like an old photo going soft at the edges.",
+    "youtubeId": "pEY-GPsru_E",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "indie"
+  },
+  {
+    "id": "slipping-through-my-fingers",
+    "title": "Slipping Through My Fingers",
+    "artist": "ABBA",
+    "album": "The Visitors",
+    "year": 1981,
+    "moods": [
+      "nostalgia",
+      "homesick",
+      "grief"
+    ],
+    "whyItHits": "A parent watching time run out. The gentlest kind of grief.",
+    "youtubeId": "hRr7qRb-7k4",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
   }
 ]

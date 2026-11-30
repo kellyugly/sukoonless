@@ -106,7 +106,7 @@ const moodPicks = moodPicksJson as MoodPicks;
 const songById = new Map(songs.map((x) => [x.id, x]));
 (Object.keys(moodPicks) as MoodId[]).forEach((m) => {
   if (!(MOOD_IDS as readonly string[]).includes(m)) fail("mood-picks.json", m, "unknown mood");
-  moodPicks[m].forEach((id) => {
+  [...moodPicks[m].hindi, ...moodPicks[m].english].forEach((id) => {
     const s = songById.get(id);
     if (!s) fail("mood-picks.json", m, `unknown song "${id}"`);
     if (!s.moods.includes(m)) fail("mood-picks.json", m, `song "${id}" isn't tagged with this mood`);

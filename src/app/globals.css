@@ -183,6 +183,23 @@
     from { transform: translate(0, 0); }
     to { transform: translate(-12px, 360px); }
   }
+  .lofi-drop-straight {
+    animation: lofi-drop-straight 1s linear infinite;
+  }
+  @keyframes lofi-drop-straight {
+    from { transform: translateY(0); }
+    to { transform: translateY(380px); }
+  }
+  .cat-reach {
+    transform-box: fill-box;
+    transform-origin: 0% 50%;
+    animation: cat-reach 6s ease-in-out infinite;
+  }
+  @keyframes cat-reach {
+    0%, 60%, 100% { transform: translateX(0) rotate(0deg); }
+    70% { transform: translateX(3px) rotate(-4deg); }
+    80% { transform: translateX(1px) rotate(2deg); }
+  }
   .lofi-shimmer {
     animation: lofi-shimmer 9s ease-in-out infinite;
   }

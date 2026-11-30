@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { PageIntro } from "@/components/PageIntro";
 
-export const metadata: Metadata = {
-  title: "Contribute",
-  description: "Sukoonless is open source. Add a song, a dialogue, a film or a story with a pull request.",
-};
+export const metadata: Metadata = pageMeta('Contribute', 'Sukoonless is open source. Add a song, a line, a film or a story.', { path: '/contribute/' });
 
 const FILES = [
   { file: "hindi-songs.json", what: "Hindi heartbreak, ghazal and indie tracks", example: `{

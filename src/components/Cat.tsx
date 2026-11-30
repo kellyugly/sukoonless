@@ -3,11 +3,11 @@
  * The cats live in RealCat.tsx; the hero scene in LofiScene.tsx.
  */
 
-import { RealCatCurled, type RealCoat } from "./RealCat";
+import { LofiCatLoaf, type LofiCoat } from "./LofiCat";
 
 /** A painted cat asleep — empty states, end of lists, footer. */
-export function SleepingCat({ className = "", coat = "black" }: { className?: string; coat?: RealCoat }) {
-  return <RealCatCurled coat={coat} className={className} />;
+export function SleepingCat({ className = "", coat = "cream" }: { className?: string; coat?: LofiCoat }) {
+  return <LofiCatLoaf coat={coat} className={className} />;
 }
 
 export function Vinyl({ className = "", spinning = false }: { className?: string; spinning?: boolean }) {

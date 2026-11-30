@@ -28,7 +28,7 @@ function Count({ n, noun }: { n: number; noun: string }) {
 export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPicks }) {
   const { mood } = useMood();
   const { playAll } = usePlayer();
-  const { lang, t } = usePrefs();
+  const { lang, setLang, t } = usePrefs();
   const songs = useMemo(() => songsFor(all, lang), [all, lang]);
   const [view, setView] = useState<"cards" | "list">("cards");
   const [q, setQ] = useState("");
@@ -86,7 +86,27 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
 
       {!q && <MoodRows picks={picks} songs={all} only={mood} />}
 
-      <h2 className="mt-20 mb-2 font-serif text-3xl text-paper">{t("music.everything")}</h2>
+      <div className="mt-20 mb-2 flex flex-wrap items-end justify-between gap-4">
+        <h2 className="font-serif text-3xl text-paper">{t("music.everything")}</h2>
+        <div role="tablist" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-sm">
+          {([
+            ["both", "All"],
+            ["hi", "Hindi & Indie"],
+            ["en", "English"],
+          ] as const).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              aria-selected={lang === id}
+              onClick={() => setLang(id)}
+              className={`cursor-pointer rounded-full px-4 py-1.5 transition-colors ${lang === id ? "bg-paper text-night" : "text-muted hover:text-paper"}`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      </div>
       <div className="mt-6">
         {list.length === 0 ? (
           <Empty />

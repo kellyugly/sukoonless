@@ -1,65 +1,146 @@
 {
-  "3am-blues": [
-    "baarishein",
-    "agar-tum-saath-ho",
-    "main-dhoondne-ko-zamaane-mein",
-    "tum-itna-jo-muskura-rahe-ho",
-    "kyun-main-jaagoon"
-  ],
-  "quiet-ache": [
-    "channa-mereya",
-    "hoshwalon-ko-khabar-kya",
-    "naina",
-    "kasoor",
-    "jhuki-jhuki-si-nazar"
-  ],
-  "betrayal-anger": [
-    "tujhe-bhula-diya",
-    "sadda-haq",
-    "tadap-tadap-ke",
-    "bulleya",
-    "pachtaoge"
-  ],
-  "letting-go": [
-    "kabira-encore",
-    "phir-se-ud-chala",
-    "alag-aasmaan",
-    "riha",
-    "tujhse-naraz-nahi-zindagi"
-  ],
-  "nostalgia": [
-    "lag-ja-gale",
-    "phir-le-aya-dil",
-    "tumko-dekha-to-yeh-khayal-aaya",
-    "o-sanam",
-    "kho-gaye-hum-kahan"
-  ],
-  "lonely": [
-    "ek-akela-is-shaher-mein",
-    "iktara",
-    "khamoshiyan",
-    "ajeeb-dastan-hai-yeh",
-    "alvida"
-  ],
-  "grief": [
-    "chitthi-na-koi-sandes",
-    "kal-ho-naa-ho",
-    "luka-chuppi",
-    "mann-kasturi",
-    "jaane-woh-kaise-log-the"
-  ],
-  "burnt-out": [
-    "zindagi-kaisi-hai-paheli",
-    "kitni-haseen-zindagi",
-    "safar",
-    "ek-pal-ka-jeena",
-    "aazaadiyan"
-  ],
-  "homesick": [
-    "dil-dhoondta-hai",
-    "do-deewane-shahar-mein",
-    "yeh-dooriyan",
-    "tere-liye",
-    "kahani-suno-2-0"
-  ]
+  "3am-blues": {
+    "hindi": [
+      "baarishein",
+      "agar-tum-saath-ho",
+      "main-dhoondne-ko-zamaane-mein",
+      "tum-itna-jo-muskura-rahe-ho",
+      "kyun-main-jaagoon"
+    ],
+    "english": [
+      "someone-like-you",
+      "the-night-we-met",
+      "liability",
+      "apocalypse",
+      "need-you-now"
+    ]
+  },
+  "quiet-ache": {
+    "hindi": [
+      "channa-mereya",
+      "hoshwalon-ko-khabar-kya",
+      "naina",
+      "kasoor",
+      "jhuki-jhuki-si-nazar"
+    ],
+    "english": [
+      "easy-on-me",
+      "skinny-love",
+      "someone-you-loved",
+      "when-i-was-your-man",
+      "before-you-go"
+    ]
+  },
+  "betrayal-anger": {
+    "hindi": [
+      "tujhe-bhula-diya",
+      "sadda-haq",
+      "tadap-tadap-ke",
+      "bulleya",
+      "pachtaoge"
+    ],
+    "english": [
+      "rolling-in-the-deep",
+      "traitor",
+      "somebody-that-i-used-to-know",
+      "jar-of-hearts",
+      "irreplaceable"
+    ]
+  },
+  "letting-go": {
+    "hindi": [
+      "kabira-encore",
+      "phir-se-ud-chala",
+      "alag-aasmaan",
+      "riha",
+      "tujhse-naraz-nahi-zindagi"
+    ],
+    "english": [
+      "fix-you",
+      "lose-you-to-love-me",
+      "thank-u-next",
+      "flowers",
+      "let-her-go"
+    ]
+  },
+  "nostalgia": {
+    "hindi": [
+      "lag-ja-gale",
+      "phir-le-aya-dil",
+      "tumko-dekha-to-yeh-khayal-aaya",
+      "o-sanam",
+      "kho-gaye-hum-kahan"
+    ],
+    "english": [
+      "hello",
+      "the-scientist",
+      "yellow",
+      "a-case-of-you",
+      "landslide"
+    ]
+  },
+  "lonely": {
+    "hindi": [
+      "ek-akela-is-shaher-mein",
+      "iktara",
+      "khamoshiyan",
+      "ajeeb-dastan-hai-yeh",
+      "alvida"
+    ],
+    "english": [
+      "mad-world",
+      "creep",
+      "ain-t-no-sunshine",
+      "wicked-game",
+      "skinny-love"
+    ]
+  },
+  "grief": {
+    "hindi": [
+      "chitthi-na-koi-sandes",
+      "kal-ho-naa-ho",
+      "luka-chuppi",
+      "mann-kasturi",
+      "jaane-woh-kaise-log-the"
+    ],
+    "english": [
+      "tears-in-heaven",
+      "hurt",
+      "the-thrill-is-gone",
+      "crying",
+      "slipping-through-my-fingers"
+    ]
+  },
+  "burnt-out": {
+    "hindi": [
+      "zindagi-kaisi-hai-paheli",
+      "kitni-haseen-zindagi",
+      "safar",
+      "ek-pal-ka-jeena",
+      "aazaadiyan"
+    ],
+    "english": [
+      "let-it-be",
+      "feeling-good",
+      "try-a-little-tenderness",
+      "my-funny-valentine",
+      "blue-in-green"
+    ]
+  },
+  "homesick": {
+    "hindi": [
+      "dil-dhoondta-hai",
+      "do-deewane-shahar-mein",
+      "yeh-dooriyan",
+      "tere-liye",
+      "kahani-suno-2-0"
+    ],
+    "english": [
+      "homeward-bound",
+      "take-me-home-country-roads",
+      "leaving-on-a-jet-plane",
+      "homesick-dua-lipa",
+      "home-michael-buble"
+    ]
+  }
 }

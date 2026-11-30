@@ -76,7 +76,10 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
         </div>
 
         <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-5">
-          <MoodTags moods={song.moods} />
+          <div className="flex flex-wrap items-center gap-1.5">
+            <LangBadge song={song} />
+            <MoodTags moods={song.moods.slice(0, 2)} />
+          </div>
           <div className="flex gap-3 text-xs">
             {song.youtubeId && (
               <a href={ytWatch(song.youtubeId)} target="_blank" rel="noreferrer" className="text-muted underline decoration-line underline-offset-4 hover:text-paper">
@@ -367,3 +370,13 @@ export function MemeCard({ m }: { m: Meme }) {
   );
 }
 
+/** Small "Hindi" / "English" label so everyone can tell at a glance. */
+export function LangBadge({ song }: { song: Song }) {
+  if (!song.lang || song.lang === "instrumental") return null;
+  const hi = song.lang === "hindi";
+  return (
+    <span className={`rounded-full px-2.5 py-0.5 text-[0.7rem] ${hi ? "bg-amber-soft text-amber" : "bg-dusk-soft text-dusk"}`}>
+      {hi ? "Hindi" : "English"}
+    </span>
+  );
+}

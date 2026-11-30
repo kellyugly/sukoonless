@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Lora } from "next/font/google";
 import "./globals.css";
+import { SHARE_IMAGE, SITE_URL } from "@/lib/seo";
 import { MoodProvider } from "@/components/MoodProvider";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -18,10 +19,20 @@ export const metadata: Metadata = {
   },
   description:
     "No noise. Just the blues, the stories, and a place to sit with it. For heartbreak, loneliness, grief, burnout and homesick nights — Hindi and English songs, film lines, a watchlist, books and gentle reads. No login needed.",
+  metadataBase: new URL(SITE_URL),
   openGraph: {
-    title: "Sukoonless",
-    description: "No noise. Just the blues, the stories, and a place to sit with it.",
+    title: "Sukoonless — No noise. Just the blues.",
+    description: "For the ones who are sukoon-less tonight. Songs, film lines, stories and a quiet place to sit with it — Hindi and English, no login.",
+    url: "/",
+    siteName: "Sukoonless",
     type: "website",
+    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Sukoonless — a cat by a rainy window, a record playing" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sukoonless — No noise. Just the blues.",
+    description: "For the ones who are sukoon-less tonight.",
+    images: [SHARE_IMAGE],
   },
   // YouTube's embedded player needs to know which site it's on.
   referrer: "strict-origin-when-cross-origin",

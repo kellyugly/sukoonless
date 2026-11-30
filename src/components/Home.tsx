@@ -32,7 +32,7 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
       </div>
       <div className="relative mx-auto w-full max-w-md lg:max-w-none">
         <div className="absolute inset-8 rounded-full bg-amber/10 blur-3xl" aria-hidden />
-        <div className="relative mx-auto w-full max-w-xl overflow-hidden rounded-[1.75rem] border border-line shadow-[0_40px_120px_-40px_#000]">
+        <div className="relative mx-auto w-full max-w-md overflow-hidden rounded-[1.75rem] border border-line shadow-[0_40px_120px_-40px_#000]">
           <LofiScene className="block w-full" spinning={status === "playing"} />
         </div>
       </div>

@@ -5,19 +5,29 @@ import type { MoodId, MoodPicks, Song } from "@/lib/types";
 import { MOODS, moodLabel } from "@/lib/moods";
 import { usePlayer } from "./Player";
 import { Thumb } from "./Embeds";
-import { Equalizer } from "./Cards";
+import { Equalizer, LangBadge } from "./Cards";
 import { Vinyl } from "./Cat";
+import { usePrefs } from "./Prefs";
 
-/** One row per mood on /music: five hand-picked, verified Hindi/indie songs each. */
+/** One row per mood on /music: five hand-picked, verified songs, Hindi and English mixed or by language. */
 export function MoodRows({ picks, songs, only }: { picks: MoodPicks; songs: Song[]; only?: MoodId | null }) {
   const byId = useMemo(() => new Map(songs.map((s) => [s.id, s])), [songs]);
   const { playAll, play } = usePlayer();
+  const { lang } = usePrefs();
   const moods = only ? MOODS.filter((m) => m.id === only) : MOODS;
+  // All: 3 Hindi/indie + 2 English, interleaved. Hindi or English: five of that language.
+  const pick = (p: { hindi: string[]; english: string[] }) => {
+    if (lang === "hi") return p.hindi.slice(0, 5);
+    if (lang === "en") return p.english.slice(0, 5);
+    const h = p.hindi.slice(0, 3);
+    const e = p.english.slice(0, 2);
+    return [h[0], e[0], h[1], e[1], h[2]].filter(Boolean) as string[];
+  };
 
   return (
     <div className="mt-12 space-y-14">
       {moods.map((mood) => {
-        const queue = (picks[mood.id] ?? []).map((id) => byId.get(id)).filter((s): s is Song => !!s);
+        const queue = (picks[mood.id] ? pick(picks[mood.id]) : []).map((id) => byId.get(id)).filter((s): s is Song => !!s);
         if (!queue.length) return null;
         return (
           <section key={mood.id} aria-labelledby={`row-${mood.id}`}>
@@ -70,10 +80,12 @@ function RowCard({ song, mood, onPlay }: { song: Song; mood: MoodId; onPlay: () 
           {song.artist} · {song.album}
         </p>
         <p className="mt-3 text-[0.85rem] leading-relaxed text-paper/80">{song.whyItHits}</p>
-        <span className="mt-auto self-start pt-3">
+        <span className="mt-auto flex flex-wrap gap-1.5 pt-3">
+          <LangBadge song={song} />
           <span className="rounded-full border border-line px-2.5 py-0.5 text-[0.7rem] text-muted">{moodLabel(mood)}</span>
         </span>
       </div>
     </article>
   );
 }
+

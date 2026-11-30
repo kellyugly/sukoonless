@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { getMovies } from "@/lib/data";
 import { PageIntro } from "@/components/PageIntro";
 import { WatchFeed } from "@/components/Feeds";
 
-export const metadata: Metadata = {
-  title: "Watchlist",
-  description: "Heartbreak films and series from Bollywood, Hollywood and international OTT, with spoiler-free notes.",
-};
+export const metadata: Metadata = pageMeta('Films and series for when you need company', 'Hindi and English films and series for heartbreak and the blues, with honest, spoiler-free notes.', { path: '/watch/' });
 
 export default function WatchPage() {
   return (
     <>
-      <PageIntro eyebrow="Watchlist" title="Films and series for when you need company." cat={{ pose: "curl", coat: "white" }}>
+      <PageIntro eyebrow="Watchlist" title="Films and series for when you need company." cat={{ pose: "curl", coat: "cream" }}>
         Bollywood, Hollywood and the best of international streaming. Honest, spoiler-free notes.
         Streaming platforms change by country — tap “Where in my country” to check.
       </PageIntro>

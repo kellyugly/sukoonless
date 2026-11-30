@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { PageIntro } from "@/components/PageIntro";
 import { NoContactCounter } from "@/components/NoContact";
 
-export const metadata: Metadata = {
-  title: "No-contact counter",
-  description: "Days since you last texted them. Kept privately in your browser, with gentle notes at milestones.",
-};
+export const metadata: Metadata = pageMeta('No-contact counter', 'Days since you last texted them — kept privately in your browser, with gentle notes at every milestone.', { path: '/no-contact/' });
 
 export default function NoContactPage() {
   return (
