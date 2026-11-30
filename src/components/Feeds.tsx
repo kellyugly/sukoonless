@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import type { Article, ArticleCategory, Dialogue, DialogueLanguage, DialogueSource, Meme, Movie, Song } from "@/lib/types";
+import { useEffect, useMemo, useState } from "react";
+import { Bookshelf } from "./Shelf";
+import type { Article, ArticleCategory, Dialogue, DialogueLanguage, DialogueSource, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
 import { DIALOGUE_LANGUAGES, DIALOGUE_SOURCES } from "@/lib/types";
 import { byMood, useMood } from "./MoodProvider";
 import { MoodPills, Pill } from "./MoodPills";
@@ -11,7 +12,7 @@ import { LoadMore, useInfinite } from "./Infinite";
 import { usePlayer } from "./Player";
 import { Vinyl } from "./Cat";
 import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
-import { Shelves } from "./Shelves";
+import { MoodRows } from "./Lanes";
 
 function Count({ n, noun }: { n: number; noun: string }) {
   return (
@@ -24,7 +25,7 @@ function Count({ n, noun }: { n: number; noun: string }) {
 
 /* ---------------------------------------------------------------- Music */
 
-export function MusicFeed({ songs: all }: { songs: Song[] }) {
+export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPicks }) {
   const { mood } = useMood();
   const { playAll } = usePlayer();
   const { lang, t } = usePrefs();
@@ -83,7 +84,7 @@ export function MusicFeed({ songs: all }: { songs: Song[] }) {
         </div>
       </div>
 
-      {!q && <Shelves songs={byMood(songs, mood)} />}
+      {!q && <MoodRows picks={picks} songs={all} only={mood} />}
 
       <h2 className="mt-20 mb-2 font-serif text-3xl text-paper">{t("music.everything")}</h2>
       <div className="mt-6">
@@ -248,27 +249,61 @@ export function WatchFeed({ movies: all }: { movies: Movie[] }) {
 export function ReadsFeed({
   articles,
   categories,
+  shelf,
 }: {
   articles: Article[];
   categories: Record<ArticleCategory, { label: string; blurb: string }>;
+  shelf: ShelfItem[];
 }) {
   const { mood } = useMood();
   const { lang } = usePrefs();
-  const [cat, setCat] = useState<ArticleCategory | null>(null);
-  const list = useMemo(() => byMood(articlesFor(articles, lang), mood).filter((a) => !cat || a.category === cat), [articles, mood, cat, lang]);
+  const [cat, setCatState] = useState<ArticleCategory | null | "books">(null);
+  const list = useMemo(
+    () => byMood(articlesFor(articles, lang), mood).filter((a) => !cat || cat === "books" || a.category === cat),
+    [articles, mood, cat, lang],
+  );
   const inf = useInfinite(list, `${mood}|${cat}`, 8);
+
+  // ?tab=books opens the bookshelf directly (old /shelf links point here).
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("tab") === "books") setCatState("books");
+  }, []);
+  const setCat = (c: ArticleCategory | null | "books") => {
+    setCatState(c);
+    const u = new URL(window.location.href);
+    if (c === "books") u.searchParams.set("tab", "books");
+    else u.searchParams.delete("tab");
+    window.history.replaceState(null, "", u.toString());
+  };
+
+  const tabs = (
+    <div role="tablist" aria-label="Categories" className="no-scrollbar -mx-5 flex gap-6 overflow-x-auto border-b border-line px-5 sm:mx-0 sm:px-0">
+      <Tab active={cat === null} onClick={() => setCat(null)}>All</Tab>
+      {(Object.keys(categories) as ArticleCategory[]).map((c) => (
+        <Tab key={c} active={cat === c} onClick={() => setCat(c)}>
+          {categories[c].label}
+        </Tab>
+      ))}
+      <Tab active={cat === "books"} onClick={() => setCat("books")}>Books &amp; podcasts</Tab>
+    </div>
+  );
+
+  if (cat === "books") {
+    return (
+      <div>
+        {tabs}
+        <p className="mt-5 mb-8 max-w-2xl font-serif text-lg text-muted italic">
+          Novels, poems, essays and podcasts that keep people company — in Hindi and English. Every link goes to a library or a podcast app, never a shop.
+        </p>
+        <Bookshelf items={shelf} />
+      </div>
+    );
+  }
 
   return (
     <div className="grid gap-12 lg:grid-cols-[1fr_18rem]">
       <div className="min-w-0">
-        <div role="tablist" aria-label="Categories" className="no-scrollbar -mx-5 flex gap-6 overflow-x-auto border-b border-line px-5 sm:mx-0 sm:px-0">
-          <Tab active={cat === null} onClick={() => setCat(null)}>All</Tab>
-          {(Object.keys(categories) as ArticleCategory[]).map((c) => (
-            <Tab key={c} active={cat === c} onClick={() => setCat(c)}>
-              {categories[c].label}
-            </Tab>
-          ))}
-        </div>
+        {tabs}
         {cat && <p className="mt-5 max-w-2xl font-serif text-lg text-muted italic">{categories[cat].blurb}</p>}
         <div className="mt-6">
           {list.length ? (

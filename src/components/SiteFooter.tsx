@@ -26,11 +26,11 @@ export function SiteFooter() {
         <div>
           <p className="eyebrow">Wander</p>
           <ul className="mt-4 space-y-2 text-sm text-muted">
-            <li><Link className="hover:text-paper" href="/music/">Music: Hindi, English &amp; night jazz</Link></li>
+            <li><Link className="hover:text-paper" href="/music/">Music: Hindi &amp; English</Link></li>
             <li><Link className="hover:text-paper" href="/dialogues/">Dialogues Vault</Link></li>
             <li><Link className="hover:text-paper" href="/watch/">Watchlist</Link></li>
             <li><Link className="hover:text-paper" href="/reads/">Read &amp; Reflect</Link></li>
-            <li><Link className="hover:text-paper" href="/shelf/">Bookshelf &amp; podcasts</Link></li>
+            <li><Link className="hover:text-paper" href="/reads/?tab=books">Bookshelf &amp; podcasts</Link></li>
             <li><Link className="hover:text-paper" href="/lighter/">The Lighter Side</Link></li>
             <li><Link className="hover:text-paper" href="/whispers/">Whispers wall</Link></li>
             <li><Link className="hover:text-paper" href="/no-contact/">No-contact counter</Link></li>

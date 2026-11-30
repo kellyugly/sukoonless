@@ -133,12 +133,14 @@ export function RealCatCurled({ coat = "black", className = "" }: { coat?: RealC
   );
 }
 
-/** A small round portrait for the header: the sitting cat's head and shoulders. */
-export function RealCatBadge({ className = "" }: { className?: string }) {
+/** A clean, flat silhouette of the sitting cat — the logo mark. */
+export function CatIcon({ className = "" }: { className?: string }) {
   return (
-    <span className={`relative inline-block overflow-hidden rounded-full bg-[#1f2026] ring-1 ring-amber/40 ${className}`}>
-      <RealCatSitting className="absolute top-[-6%] left-[-70%] w-[230%]" />
-    </span>
+    <svg viewBox="10 8 160 250" className={className} aria-hidden>
+      <path d={SIT_TAIL} fill="currentColor" />
+      <path d={SIT_BODY} fill="currentColor" />
+      <path d="M146 50 C149 47 154 47 156 50 C154 53 149 54 146 50 Z" fill="#d49a6a" />
+    </svg>
   );
 }
 

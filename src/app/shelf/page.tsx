@@ -1,23 +1,12 @@
 import type { Metadata } from "next";
-import { getShelf } from "@/lib/data";
-import { PageIntro } from "@/components/PageIntro";
-import { Bookshelf } from "@/components/Shelf";
+import { MovedTo } from "@/components/MovedTo";
 
 export const metadata: Metadata = {
   title: "Bookshelf & podcasts",
-  description: "Books, poetry, essays and podcasts for heartbreak, grief, loneliness and burnout — sorted by mood, in Hindi and English.",
+  robots: { index: false },
 };
 
+/** Books & podcasts now live as a tab inside Reads. Old links land here and move on. */
 export default function ShelfPage() {
-  return (
-    <>
-      <PageIntro eyebrow="Bookshelf & podcasts" title="Something to hold when the night is long." cat={{ pose: "curl" }}>
-        Novels, poems, essays and podcasts that have kept people company through heartbreak, grief, loneliness and
-        burnout — in Hindi and English. Every note is ours; every link goes to a library or a podcast app, never a shop.
-      </PageIntro>
-      <section className="mx-auto max-w-page px-5">
-        <Bookshelf items={getShelf()} />
-      </section>
-    </>
-  );
+  return <MovedTo href="/reads/?tab=books" label="Books & podcasts are now a tab in Reads" />;
 }

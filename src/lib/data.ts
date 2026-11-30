@@ -12,6 +12,7 @@ import articlesJson from "@data/articles.json";
 import memesJson from "@data/memes.json";
 import whispersJson from "@data/whispers.json";
 import shelfJson from "@data/shelf.json";
+import moodPicksJson from "@data/mood-picks.json";
 
 import {
   ARTICLE_CATEGORIES,
@@ -26,6 +27,8 @@ import {
   type Song,
   type Whisper,
   type ShelfItem,
+  type MoodId,
+  type MoodPicks,
 } from "./types";
 
 function fail(file: string, id: string, msg: string): never {
@@ -99,7 +102,19 @@ shelf.forEach((b) => {
   if (b.lang !== "hindi" && b.lang !== "english") fail("shelf.json", b.id, "lang must be hindi or english");
 });
 
+const moodPicks = moodPicksJson as MoodPicks;
+const songById = new Map(songs.map((x) => [x.id, x]));
+(Object.keys(moodPicks) as MoodId[]).forEach((m) => {
+  if (!(MOOD_IDS as readonly string[]).includes(m)) fail("mood-picks.json", m, "unknown mood");
+  moodPicks[m].forEach((id) => {
+    const s = songById.get(id);
+    if (!s) fail("mood-picks.json", m, `unknown song "${id}"`);
+    if (!s.moods.includes(m)) fail("mood-picks.json", m, `song "${id}" isn't tagged with this mood`);
+  });
+});
+
 export const getSongs = (): Song[] => songs;
+export const getMoodPicks = (): MoodPicks => moodPicks;
 export const getShelf = (): ShelfItem[] => shelf;
 export const getDialogues = (): Dialogue[] => dialogues;
 export const getMovies = (): Movie[] => movies;

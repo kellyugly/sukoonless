@@ -9,8 +9,8 @@ import { byMood, useMood } from "./MoodProvider";
 import { MoodPills } from "./MoodPills";
 import { ArticleTile, DialogueCard, MemeCard, MovieCard, SongCard } from "./Cards";
 import { usePlayer } from "./Player";
-import { Paw, SleepingCat, StaffDivider, Vinyl, WindowScene } from "./Cat";
-import { RealCatSitting } from "./RealCat";
+import { Paw, SleepingCat, StaffDivider, Vinyl } from "./Cat";
+import { LofiScene } from "./LofiScene";
 import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
 import { SukoonMark, WELCOME_LINE } from "./Welcome";
 
@@ -32,10 +32,8 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
       </div>
       <div className="relative mx-auto w-full max-w-md lg:max-w-none">
         <div className="absolute inset-8 rounded-full bg-amber/10 blur-3xl" aria-hidden />
-        <div className="relative mx-auto w-full max-w-md">
-          <WindowScene className="relative w-full" spinning={status === "playing"} />
-          {/* a painted cat on the sill, watching the rain */}
-          <RealCatSitting className="absolute bottom-[15.4%] left-[58%] w-[29%] -scale-x-100" />
+        <div className="relative mx-auto w-full max-w-xl overflow-hidden rounded-[1.75rem] border border-line shadow-[0_40px_120px_-40px_#000]">
+          <LofiScene className="block w-full" spinning={status === "playing"} />
         </div>
       </div>
     </section>
@@ -110,10 +108,10 @@ function RandomTrack({ songs }: { songs: Song[] }) {
       </button>
       <button
         type="button"
-        onClick={() => playAll(songs.filter((s) => s.genre === "catjazz"), { shuffle: true })}
+        onClick={() => playAll(songs.filter((s) => s.lang === "hindi" && s.moods.includes("3am-blues")), { shuffle: true })}
         className="btn-ghost"
       >
-        <Vinyl className="h-5 w-5" /> Night jazz
+        <Vinyl className="h-5 w-5" /> 3 AM sukoon
       </button>
       <Link href="/music/" className="text-sm text-muted underline decoration-line underline-offset-4 hover:text-paper">
         {t("hero.browse")} · {songsFor(songs, lang).length}
@@ -139,7 +137,7 @@ export function MoodBar() {
 export function CuratedPreview(props: { songs: Song[]; dialogues: Dialogue[]; articles: Article[] }) {
   const { mood } = useMood();
   const { lang, t } = usePrefs();
-  const songs = useMemo(() => songsFor(props.songs, lang).filter((s) => s.genre !== "catjazz"), [props.songs, lang]);
+  const songs = useMemo(() => songsFor(props.songs, lang), [props.songs, lang]);
   const dialogues = useMemo(() => dialoguesFor(props.dialogues, lang), [props.dialogues, lang]);
   const articles = useMemo(() => articlesFor(props.articles, lang), [props.articles, lang]);
   const moodName = MOODS.find((m) => m.id === mood)?.label;

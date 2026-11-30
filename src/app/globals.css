@@ -167,6 +167,82 @@
     transform: translateY(0);
   }
 
+  /* Calm YouTube thumbnails: loud banners ("250M VIEWS", "FULL VIDEO") recede */
+  .tame-thumb {
+    filter: brightness(0.75) saturate(0.75);
+  }
+  .group:hover .tame-thumb {
+    filter: brightness(0.95) saturate(0.85);
+  }
+
+  /* ---- hero lo-fi scene ---- */
+  .lofi-drop {
+    animation: lofi-drop 1s linear infinite;
+  }
+  @keyframes lofi-drop {
+    from { transform: translate(0, 0); }
+    to { transform: translate(-12px, 360px); }
+  }
+  .lofi-shimmer {
+    animation: lofi-shimmer 9s ease-in-out infinite;
+  }
+  @keyframes lofi-shimmer {
+    0%, 15% { transform: translateX(0); opacity: 0; }
+    25% { opacity: 1; }
+    60% { transform: translateX(744px); opacity: 0.8; }
+    61%, 100% { transform: translateX(744px); opacity: 0; }
+  }
+  .lofi-twinkle {
+    animation: twinkle 5s ease-in-out infinite;
+  }
+  .lofi-flicker {
+    animation: lofi-flicker 6s ease-in-out infinite;
+  }
+  @keyframes lofi-flicker {
+    0%, 100% { opacity: 1; }
+    45% { opacity: 0.86; }
+    50% { opacity: 0.95; }
+    55% { opacity: 0.88; }
+  }
+  .lofi-glow {
+    animation: lofi-glow 3.6s ease-in-out infinite;
+  }
+  @keyframes lofi-glow {
+    0%, 100% { opacity: 0.55; }
+    50% { opacity: 1; }
+  }
+  .lofi-vinyl-spin ellipse:not(:first-child):not(:last-child) {
+    stroke-dasharray: 7 5;
+    animation: lofi-groove 1.1s linear infinite;
+  }
+  .lofi-vinyl-spin path {
+    animation: lofi-glint 1.8s ease-in-out infinite;
+  }
+  @keyframes lofi-groove {
+    to { stroke-dashoffset: -24; }
+  }
+  @keyframes lofi-glint {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+  }
+  .lofi-note {
+    animation: lofi-note 5.4s ease-in-out infinite;
+    opacity: 0;
+  }
+  @keyframes lofi-note {
+    0% { transform: translate(0, 4px); opacity: 0; }
+    20% { opacity: 0.85; }
+    100% { transform: translate(26px, -110px); opacity: 0; }
+  }
+  .lofi-steam {
+    animation: lofi-steam 3.4s ease-in-out infinite;
+  }
+  @keyframes lofi-steam {
+    0% { transform: translateY(4px); opacity: 0; }
+    35% { opacity: 1; }
+    100% { transform: translateY(-14px); opacity: 0; }
+  }
+
   /* ---- the glass pane & the paw ---- */
   .glass-thump {
     animation: glass-thump 0.32s cubic-bezier(0.3, 1.8, 0.5, 1);

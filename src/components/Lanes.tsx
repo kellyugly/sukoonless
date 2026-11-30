@@ -1,0 +1,79 @@
+"use client";
+
+import { useMemo } from "react";
+import type { MoodId, MoodPicks, Song } from "@/lib/types";
+import { MOODS, moodLabel } from "@/lib/moods";
+import { usePlayer } from "./Player";
+import { Thumb } from "./Embeds";
+import { Equalizer } from "./Cards";
+import { Vinyl } from "./Cat";
+
+/** One row per mood on /music: five hand-picked, verified Hindi/indie songs each. */
+export function MoodRows({ picks, songs, only }: { picks: MoodPicks; songs: Song[]; only?: MoodId | null }) {
+  const byId = useMemo(() => new Map(songs.map((s) => [s.id, s])), [songs]);
+  const { playAll, play } = usePlayer();
+  const moods = only ? MOODS.filter((m) => m.id === only) : MOODS;
+
+  return (
+    <div className="mt-12 space-y-14">
+      {moods.map((mood) => {
+        const queue = (picks[mood.id] ?? []).map((id) => byId.get(id)).filter((s): s is Song => !!s);
+        if (!queue.length) return null;
+        return (
+          <section key={mood.id} aria-labelledby={`row-${mood.id}`}>
+            <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <h2 id={`row-${mood.id}`} className="font-serif text-3xl text-paper">
+                  {mood.label}
+                </h2>
+                <p className="mt-1 text-sm text-muted">{mood.hint}</p>
+              </div>
+              <button type="button" onClick={() => playAll(queue)} className="btn-ghost !py-1.5 text-xs">
+                <Vinyl className="h-5 w-5" /> Play these five
+              </button>
+            </div>
+            <div className="no-scrollbar -mx-5 grid snap-x snap-mandatory auto-cols-[minmax(14.5rem,1fr)] grid-flow-col gap-4 overflow-x-auto px-5 pt-1 pb-2 sm:mx-0 sm:px-0 xl:grid-flow-row xl:grid-cols-5">
+              {queue.map((song) => (
+                <RowCard key={song.id} song={song} mood={mood.id} onPlay={() => play(song, queue)} />
+              ))}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  );
+}
+
+function RowCard({ song, mood, onPlay }: { song: Song; mood: MoodId; onPlay: () => void }) {
+  const { current, status } = usePlayer();
+  const on = current?.id === song.id;
+  const playing = on && status === "playing";
+  return (
+    <article className={`card group flex snap-start flex-col ${on ? "!border-amber/50" : ""}`}>
+      <button type="button" onClick={onPlay} aria-label={`Play ${song.title} by ${song.artist}`} className="relative block aspect-[16/10] cursor-pointer overflow-hidden rounded-t-2xl bg-night-3">
+        {song.youtubeId && <Thumb id={song.youtubeId} />}
+        <span className="absolute inset-0 bg-gradient-to-t from-night via-night/55 to-night/20" />
+        <span className="absolute bottom-2.5 left-2.5 flex items-center gap-2 rounded-full bg-night/80 py-1 pr-3 pl-1 text-[0.7rem] text-paper backdrop-blur">
+          <Vinyl className="h-6 w-6" spinning={playing} />
+          {playing ? (
+            <>
+              <Equalizer /> Playing
+            </>
+          ) : (
+            "Play"
+          )}
+        </span>
+      </button>
+      <div className="flex flex-1 flex-col p-4">
+        <h3 className={`font-serif text-lg leading-snug ${on ? "text-amber" : "text-paper"}`}>{song.title}</h3>
+        <p className="mt-0.5 truncate text-xs text-muted">
+          {song.artist} · {song.album}
+        </p>
+        <p className="mt-3 text-[0.85rem] leading-relaxed text-paper/80">{song.whyItHits}</p>
+        <span className="mt-auto self-start pt-3">
+          <span className="rounded-full border border-line px-2.5 py-0.5 text-[0.7rem] text-muted">{moodLabel(mood)}</span>
+        </span>
+      </div>
+    </article>
+  );
+}

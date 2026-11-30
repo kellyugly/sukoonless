@@ -50,7 +50,7 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
         className="group relative block aspect-video w-full cursor-pointer overflow-hidden rounded-t-2xl bg-night-3"
       >
         {song.youtubeId && <Thumb id={song.youtubeId} />}
-        <span className="absolute inset-0 bg-gradient-to-t from-night via-night/20 to-transparent" />
+        <span className="absolute inset-0 bg-gradient-to-t from-night via-night/55 to-night/20" />
         <span className="absolute bottom-3 left-3 flex items-center gap-2 rounded-full bg-night/80 py-1.5 pr-3.5 pl-1.5 text-xs text-paper backdrop-blur transition-transform duration-300 group-hover:scale-105">
           <Vinyl className="h-7 w-7" spinning={isCurrent && status === "playing"} />
           {isCurrent && status === "playing" ? (

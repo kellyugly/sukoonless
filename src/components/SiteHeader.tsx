@@ -2,21 +2,23 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { RealCatBadge } from "./RealCat";
+import { useEffect, useRef, useState } from "react";
+import { CatIcon } from "./RealCat";
 import { usePrefs } from "./Prefs";
 import { SukoonMark } from "./Welcome";
 import type { Lang } from "@/lib/i18n";
-import type { StrKey } from "@/lib/i18n";
 
-const NAV: { href: string; key: StrKey }[] = [
-  { href: "/music/", key: "nav.music" },
-  { href: "/dialogues/", key: "nav.dialogues" },
-  { href: "/watch/", key: "nav.watch" },
-  { href: "/reads/", key: "nav.reads" },
-  { href: "/shelf/", key: "nav.shelf" },
-  { href: "/lighter/", key: "nav.lighter" },
-  { href: "/whispers/", key: "nav.whispers" },
-  { href: "/no-contact/", key: "nav.nocontact" },
+const NAV = [
+  { href: "/music/", label: "Music" },
+  { href: "/dialogues/", label: "Dialogues" },
+  { href: "/watch/", label: "Watch" },
+  { href: "/reads/", label: "Reads", also: ["/shelf/"] },
+];
+
+const MORE = [
+  { href: "/lighter/", label: "Lighter", hint: "Small, kind jokes" },
+  { href: "/whispers/", label: "Whispers", hint: "One anonymous line" },
+  { href: "/no-contact/", label: "No contact", hint: "A private day counter" },
 ];
 
 const LANGS: { id: Lang; label: string; title: string }[] = [
@@ -28,19 +30,39 @@ const LANGS: { id: Lang; label: string; title: string }[] = [
 export function SiteHeader() {
   const path = usePathname() ?? "/";
   const p = path.endsWith("/") ? path : path + "/";
-  const isActive = (href: string) => p.startsWith(href);
-  const { t, lang, setLang, night, setNight } = usePrefs();
+  const isActive = (href: string, also: string[] = []) => [href, ...also].some((h) => p.startsWith(h));
+  const { lang, setLang, night, setNight } = usePrefs();
+  const [open, setOpen] = useState(false);
+  const moreRef = useRef<HTMLLIElement>(null);
+  const moreActive = MORE.some((m) => p.startsWith(m.href));
+
+  useEffect(() => setOpen(false), [path]);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: MouseEvent) => {
+      if (moreRef.current && !moreRef.current.contains(e.target as Node)) setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  const linkCls = (active: boolean) => `relative py-1 whitespace-nowrap transition-colors ${active ? "text-paper" : "text-muted hover:text-paper"}`;
 
   return (
     <header className="sticky top-0 z-40 border-b border-line/60 bg-night/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-page flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 sm:py-3.5">
-        <Link href="/" className="group flex items-center gap-2.5" aria-label="Sukoonless home">
-          <RealCatBadge className="h-9 w-9 transition-transform duration-300 group-hover:-rotate-6" />
+        <Link href="/" className="group flex items-center gap-2" aria-label="Sukoonless home">
+          <CatIcon className="h-7 w-auto text-amber/90 transition-transform duration-300 group-hover:-rotate-6" />
           <SukoonMark />
         </Link>
 
         <div className="ml-auto flex items-center gap-2 lg:order-last">
-          <div role="group" aria-label={t("lang.label")} className="flex rounded-full border border-line p-0.5 text-xs">
+          <div role="group" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-xs">
             {LANGS.map((l) => (
               <button
                 key={l.id}
@@ -48,9 +70,7 @@ export function SiteHeader() {
                 title={l.title}
                 aria-pressed={lang === l.id}
                 onClick={() => setLang(l.id)}
-                className={`cursor-pointer rounded-full px-2.5 py-1 transition-colors ${
-                  lang === l.id ? "bg-paper text-night" : "text-muted hover:text-paper"
-                }`}
+                className={`cursor-pointer rounded-full px-2.5 py-1 transition-colors ${lang === l.id ? "bg-paper text-night" : "text-muted hover:text-paper"}`}
               >
                 {l.label}
               </button>
@@ -72,20 +92,50 @@ export function SiteHeader() {
           </button>
         </div>
 
-        <nav aria-label="Main" className="no-scrollbar -mx-5 w-full overflow-x-auto px-5 sm:mx-0 sm:w-auto sm:px-0 lg:ml-auto">
-          <ul className="flex gap-5 text-sm sm:gap-7">
-            {NAV.map((n) => (
-              <li key={n.href}>
-                <Link
-                  href={n.href}
-                  aria-current={isActive(n.href) ? "page" : undefined}
-                  className={`relative py-1 whitespace-nowrap transition-colors ${isActive(n.href) ? "text-paper" : "text-muted hover:text-paper"}`}
-                >
-                  {t(n.key)}
-                  {isActive(n.href) && <span className="absolute inset-x-0 -bottom-0.5 h-px bg-amber" aria-hidden />}
-                </Link>
-              </li>
-            ))}
+        <nav aria-label="Main" className="w-full sm:w-auto lg:ml-auto">
+          <ul className="flex items-center gap-5 text-sm sm:gap-7">
+            {NAV.map((n) => {
+              const active = isActive(n.href, n.also);
+              return (
+                <li key={n.href}>
+                  <Link href={n.href} aria-current={active ? "page" : undefined} className={linkCls(active)}>
+                    {n.label}
+                    {active && <span className="absolute inset-x-0 -bottom-0.5 h-px bg-amber" aria-hidden />}
+                  </Link>
+                </li>
+              );
+            })}
+            <li ref={moreRef} className="relative">
+              <button
+                type="button"
+                aria-haspopup="menu"
+                aria-expanded={open}
+                onClick={() => setOpen((o) => !o)}
+                className={`${linkCls(moreActive || open)} flex cursor-pointer items-center gap-1`}
+              >
+                More
+                <svg viewBox="0 0 12 12" className={`h-3 w-3 transition-transform duration-200 ${open ? "rotate-180" : ""}`} fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden>
+                  <path d="M2.5 4.5 6 8l3.5-3.5" />
+                </svg>
+                {moreActive && <span className="absolute inset-x-0 -bottom-0.5 h-px bg-amber" aria-hidden />}
+              </button>
+              {open && (
+                <ul role="menu" className="absolute right-0 z-50 mt-3 w-56 animate-fade-in rounded-2xl border border-line bg-night-2/95 p-2 shadow-[0_24px_60px_-20px_#000] backdrop-blur-md sm:left-1/2 sm:right-auto sm:-translate-x-1/2">
+                  {MORE.map((m) => (
+                    <li key={m.href} role="none">
+                      <Link
+                        role="menuitem"
+                        href={m.href}
+                        className={`block rounded-xl px-3 py-2.5 transition-colors hover:bg-white/[0.04] ${p.startsWith(m.href) ? "text-amber" : "text-paper"}`}
+                      >
+                        <span className="block text-sm">{m.label}</span>
+                        <span className="block text-xs text-faint">{m.hint}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
           </ul>
         </nav>
       </div>
