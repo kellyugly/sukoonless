@@ -8,7 +8,7 @@ import { usePrefs } from "./Prefs";
 import { formatDate } from "@/lib/format";
 import { hash, spotifySearch, ytWatch } from "@/lib/media";
 import { Thumb, YouTubeEmbed } from "./Embeds";
-import { usePlayer } from "./Player";
+import { FavButton, usePlayer } from "./Player";
 import { MoodArt, Paw, Vinyl } from "./Cat";
 
 export function MoodTags({ moods, className = "" }: { moods: MoodId[]; className?: string }) {
@@ -62,6 +62,7 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
           )}
         </span>
       </button>
+      <FavButton song={song} className="absolute top-3 left-3 z-10 bg-night/70 backdrop-blur" />
 
       <div className="flex flex-1 flex-col p-5">
         <h3 className="font-serif text-xl leading-snug text-paper">{song.title}</h3>
@@ -101,11 +102,11 @@ export function SongRow({ song, queue, n }: { song: Song; queue: Song[]; n: numb
   const { play, current, status } = usePlayer();
   const isCurrent = current?.id === song.id;
   return (
-    <li>
+    <li className="flex items-center gap-1">
       <button
         type="button"
         onClick={() => play(song, queue)}
-        className={`group flex w-full cursor-pointer items-center gap-4 rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-white/[0.03] ${isCurrent ? "bg-amber-soft" : ""}`}
+        className={`group flex min-w-0 flex-1 cursor-pointer items-center gap-4 rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-white/[0.03] ${isCurrent ? "bg-amber-soft" : ""}`}
       >
         <span className="w-6 text-right text-xs text-faint tabular-nums">{isCurrent && status === "playing" ? <Equalizer /> : n}</span>
         <span className="relative h-12 w-20 shrink-0 overflow-hidden rounded-md bg-night-3">{song.youtubeId && <Thumb id={song.youtubeId} />}</span>
@@ -117,6 +118,7 @@ export function SongRow({ song, queue, n }: { song: Song; queue: Song[]; n: numb
         </span>
         <span className="hidden text-xs text-faint sm:block">{song.year}</span>
       </button>
+      <FavButton song={song} />
     </li>
   );
 }

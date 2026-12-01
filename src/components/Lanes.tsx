@@ -3,7 +3,7 @@
 import { useMemo } from "react";
 import type { MoodId, MoodPicks, Song } from "@/lib/types";
 import { MOODS, moodLabel } from "@/lib/moods";
-import { usePlayer } from "./Player";
+import { FavButton, usePlayer } from "./Player";
 import { Thumb } from "./Embeds";
 import { Equalizer, LangBadge } from "./Cards";
 import { Vinyl } from "./Cat";
@@ -54,12 +54,35 @@ export function MoodRows({ picks, songs, only }: { picks: MoodPicks; songs: Song
   );
 }
 
+/** "Continue listening": the last songs played on this device (newest first). Hidden when empty. */
+export function ContinueListening({ songs, className = "" }: { songs: Song[]; className?: string }) {
+  const { recentIds, play } = usePlayer();
+  const byId = useMemo(() => new Map(songs.map((s) => [s.id, s])), [songs]);
+  const queue = useMemo(() => recentIds.map((id) => byId.get(id)).filter((s): s is Song => !!s), [recentIds, byId]);
+  if (!queue.length) return null;
+  return (
+    <section aria-labelledby="continue-listening" className={className}>
+      <div className="mb-5">
+        <h2 id="continue-listening" className="font-serif text-3xl text-paper">
+          Continue listening
+        </h2>
+        <p className="mt-1 text-sm text-muted">What you played last, remembered on this device only.</p>
+      </div>
+      <div className="no-scrollbar -mx-5 grid snap-x snap-mandatory auto-cols-[minmax(14.5rem,15rem)] grid-flow-col gap-4 overflow-x-auto px-5 pt-1 pb-2 sm:mx-0 sm:px-0">
+        {queue.map((song) => (
+          <RowCard key={song.id} song={song} mood={song.moods[0]} onPlay={() => play(song, queue)} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function RowCard({ song, mood, onPlay }: { song: Song; mood: MoodId; onPlay: () => void }) {
   const { current, status } = usePlayer();
   const on = current?.id === song.id;
   const playing = on && status === "playing";
   return (
-    <article className={`card group flex snap-start flex-col ${on ? "!border-amber/50" : ""}`}>
+    <article className={`card group relative flex snap-start flex-col ${on ? "!border-amber/50" : ""}`}>
       <button type="button" onClick={onPlay} aria-label={`Play ${song.title} by ${song.artist}`} className="relative block aspect-[16/10] cursor-pointer overflow-hidden rounded-t-2xl bg-night-3">
         {song.youtubeId && <Thumb id={song.youtubeId} />}
         <span className="absolute inset-0 bg-gradient-to-t from-night via-night/55 to-night/20" />
@@ -74,6 +97,7 @@ function RowCard({ song, mood, onPlay }: { song: Song; mood: MoodId; onPlay: () 
           )}
         </span>
       </button>
+      <FavButton song={song} className="absolute top-2 left-2 z-10 bg-night/70 backdrop-blur" />
       <div className="flex flex-1 flex-col p-4">
         <h3 className={`font-serif text-lg leading-snug ${on ? "text-amber" : "text-paper"}`}>{song.title}</h3>
         <p className="mt-0.5 truncate text-xs text-muted">

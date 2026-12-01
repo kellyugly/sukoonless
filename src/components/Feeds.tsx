@@ -13,7 +13,7 @@ import { LoadMore, useInfinite } from "./Infinite";
 import { usePlayer } from "./Player";
 import { Vinyl } from "./Cat";
 import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
-import { MoodRows } from "./Lanes";
+import { ContinueListening, MoodRows } from "./Lanes";
 
 function Count({ n, noun }: { n: number; noun: string }) {
   return (
@@ -48,7 +48,7 @@ const jazzStyleOf = (s: Song): JazzStyle | undefined => (s.genre === "catjazz" ?
 
 export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPicks }) {
   const { mood } = useMood();
-  const { playAll } = usePlayer();
+  const { playAll, favs } = usePlayer();
   const { lang, setLang, t } = usePrefs();
   const songs = useMemo(() => songsFor(all, lang), [all, lang]);
   const [view, setView] = useState<"cards" | "list">("cards");
@@ -81,18 +81,20 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
     if (p === "catjazz") {
       setShelf("jazz");
       setJazz("catjazz");
-    } else if (p && SHELVES.some((x) => x.id === p)) setShelf(p);
+    } else if (p && (p === "saved" || SHELVES.some((x) => x.id === p))) setShelf(p);
   }, []);
 
   const shelfDef = SHELVES.find((x) => x.id === shelf);
   const list = useMemo(() => {
-    return byMood(songs, mood).filter(
+    const out = byMood(songs, mood).filter(
       (s) =>
-        (!shelfDef || shelfDef.match(s)) &&
+        (shelf === "saved" ? favs.includes(s.id) : !shelfDef || shelfDef.match(s)) &&
         (shelf !== "jazz" || !jazz || jazzStyleOf(s) === jazz) &&
         (!dq || looseMatch(haystack.get(s.id) ?? "", dq)),
     );
-  }, [songs, mood, dq, haystack, shelfDef, shelf, jazz]);
+    // Saved: most recently hearted first.
+    return shelf === "saved" ? out.sort((a, b) => favs.indexOf(a.id) - favs.indexOf(b.id)) : out;
+  }, [songs, mood, dq, haystack, shelfDef, shelf, jazz, favs]);
   const inf = useInfinite(list, `${mood}|${dq}|${view}|${lang}|${shelf}|${jazz}`, view === "list" ? 40 : 12);
   const jazzDef = JAZZ.find((j) => j.id === jazz);
   const pickShelf = (id: string | null) => {
@@ -102,6 +104,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
 
   return (
     <>
+      <ContinueListening songs={all} className="mb-12" />
       <div className="flex flex-col gap-6">
         <div role="search" className="flex flex-wrap items-center gap-x-4 gap-y-2">
           <label className="flex w-full max-w-xl items-center gap-2 rounded-full border border-line px-4 py-2.5 text-sm text-muted focus-within:border-dusk">
@@ -163,6 +166,9 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
             <p className="eyebrow w-24 shrink-0 pt-3">Shelf</p>
             <div role="group" aria-label="Music shelf" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
               <Pill tone="dusk" active={shelf === null} onClick={() => pickShelf(null)}>Everything</Pill>
+              <Pill tone="dusk" active={shelf === "saved"} onClick={() => pickShelf(shelf === "saved" ? null : "saved")}>
+                Saved{favs.length ? ` · ${favs.length}` : ""}
+              </Pill>
               {SHELVES.map((x) => (
                 <Pill key={x.id} tone="dusk" active={shelf === x.id} onClick={() => pickShelf(shelf === x.id ? null : x.id)}>
                   
@@ -193,7 +199,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
       {!dq && !shelf && <MoodRows picks={picks} songs={all} only={mood} />}
 
       <div className={`${shelf ? "mt-12" : "mt-20"} mb-2 flex flex-wrap items-end justify-between gap-4`}>
-        <h2 className="font-serif text-3xl text-paper">{shelf === "jazz" ? jazzDef?.label ?? "All jazz" : shelfDef ? shelfDef.label : t("music.everything")}</h2>
+        <h2 className="font-serif text-3xl text-paper">{shelf === "saved" ? "Saved" : shelf === "jazz" ? jazzDef?.label ?? "All jazz" : shelfDef ? shelfDef.label : t("music.everything")}</h2>
         <div role="tablist" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-sm">
           {([
             ["both", "All"],
@@ -215,7 +221,9 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
       </div>
       <div className="mt-6">
         {list.length === 0 ? (
-          <Empty text={dq ? "Nothing found. Try a singer or film name." : undefined} />
+          <Empty
+            text={dq ? "Nothing found. Try a singer or film name." : shelf === "saved" ? "Nothing saved yet. Tap the heart on any song to keep it here." : undefined}
+          />
         ) : view === "cards" ? (
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {inf.shown.map((s) => (
