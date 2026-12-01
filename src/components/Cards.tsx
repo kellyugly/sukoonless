@@ -6,7 +6,7 @@ import type { Article, Dialogue, Meme, Movie, MoodId, Song } from "@/lib/types";
 import { moodLabel } from "@/lib/moods";
 import { usePrefs } from "./Prefs";
 import { formatDate } from "@/lib/format";
-import { hash, spotifySearch, ytWatch } from "@/lib/media";
+import { hash, spotifySearch, spotifyTrack, ytWatch } from "@/lib/media";
 import { Thumb, YouTubeEmbed } from "./Embeds";
 import { FavButton, usePlayer } from "./Player";
 import { MoodArt, Paw, Vinyl } from "./Cat";
@@ -87,7 +87,7 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
                 YouTube ↗
               </a>
             )}
-            <a href={spotifySearch(q)} target="_blank" rel="noreferrer" className="text-muted underline decoration-line underline-offset-4 hover:text-paper hover:decoration-dusk">
+            <a href={song.spotifyId ? spotifyTrack(song.spotifyId) : spotifySearch(q)} target="_blank" rel="noreferrer" className="text-muted underline decoration-line underline-offset-4 hover:text-paper hover:decoration-dusk">
               Spotify ↗
             </a>
           </div>

@@ -49,7 +49,10 @@ export interface Song {
   whyItHits: string;
   /** Official upload ID (11 chars) from the label or artist channel. */
   youtubeId?: string;
-  /** Spotify track ID (22 chars). */
+  /**
+   * Optional Spotify track ID: the 22 characters after open.spotify.com/track/.
+   * When set, the Spotify button opens that track; when missing, it opens a Spotify search.
+   */
   spotifyId?: string;
   /**
    * true when this upload was checked to play inside other websites, even

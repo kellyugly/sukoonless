@@ -4,6 +4,7 @@ export const ytThumb = (id: string, size: "hq" | "mq" | "sd" = "hq") =>
 export const ytWatch = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 
 export const spotifySearch = (q: string) => `https://open.spotify.com/search/${encodeURIComponent(q)}`;
+export const spotifyTrack = (id: string) => `https://open.spotify.com/track/${id}`;
 
 /** Small deterministic PRNG so shuffles match between build and browser. */
 export function seeded(seed: number) {

@@ -57,8 +57,13 @@ const songs = songsJson as Song[];
 checkCommon("hindi-songs.json", songs);
 songs.forEach((s) => {
   checkYoutube("hindi-songs.json", s.id, s.youtubeId);
-  if (s.spotifyId !== undefined && !/^[A-Za-z0-9]{22}$/.test(s.spotifyId))
-    fail("hindi-songs.json", s.id, "bad Spotify id");
+  // Optional. Must be just the 22-character track id from open.spotify.com/track/<id>, not the whole link.
+  if (s.spotifyId !== undefined && (typeof s.spotifyId !== "string" || !/^[A-Za-z0-9]{22}$/.test(s.spotifyId)))
+    fail(
+      "hindi-songs.json",
+      s.id,
+      `bad spotifyId "${String(s.spotifyId)}". Use the 22-character track id from open.spotify.com/track/<id> (no link, no "?si=" part), or leave the field out.`,
+    );
 });
 
 const dialogues = dialoguesJson as Dialogue[];

@@ -15,7 +15,8 @@ const FILES = [
   "year": 2020,
   "moods": ["quiet-ache"],
   "whyItHits": "One honest sentence.",
-  "youtubeId": "OFFICIAL_ID"
+  "youtubeId": "OFFICIAL_ID",
+  "spotifyId": "OPTIONAL_22_CHAR_TRACK_ID"
 }` },
   { file: "dialogues.json", what: "Lines from films and series (Hindi or English)", example: `{
   "id": "film-short-id",
