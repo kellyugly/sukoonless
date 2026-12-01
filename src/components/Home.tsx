@@ -123,7 +123,7 @@ function RandomTrack({ songs }: { songs: Song[] }) {
         onClick={() => playAll(songs.filter((s) => s.lang === "hindi" && s.moods.includes("3am-blues")), { shuffle: true })}
         className="btn-ghost"
       >
-        <Vinyl className="h-5 w-5" /> Late-night mix · {songs.filter((s) => s.lang === "hindi" && s.moods.includes("3am-blues")).length} songs
+        <Vinyl className="h-5 w-5" /> The late-night mix · {songs.filter((s) => s.lang === "hindi" && s.moods.includes("3am-blues")).length} songs
       </button>
       <ShareButton variant="hero" />
       <Link href="/music/" className="text-sm text-muted underline decoration-line underline-offset-4 hover:text-paper">

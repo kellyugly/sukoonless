@@ -156,7 +156,7 @@ export function SiteHeader() {
             <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="currentColor" aria-hidden>
               <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
             </svg>
-            <span className="hidden sm:inline">Night mode</span>
+            <span className="hidden sm:inline">Lights low</span>
           </button>
         </div>
 
@@ -261,7 +261,7 @@ export function SiteHeader() {
               <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden>
                 <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
               </svg>
-              Night mode
+              Lights low
             </button>
             <ShareButton variant="hero" />
           </div>
