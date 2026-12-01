@@ -103,7 +103,8 @@ function RandomTrack({ songs }: { songs: Song[] }) {
   const { mood } = useMood();
   const { playAll } = usePlayer();
   const { lang, t } = usePrefs();
-  const base = lang === "en" ? songsFor(songs, "en") : songs.filter((s) => s.lang === "hindi");
+  // Whatever the visitor has chosen: the current language filter and mood.
+  const base = songsFor(songs, lang);
 
   const go = () => {
     const pool = byMood(base, mood);
@@ -114,7 +115,7 @@ function RandomTrack({ songs }: { songs: Song[] }) {
     <div className="mt-8 flex flex-wrap items-center gap-4 sm:mt-10">
       <button type="button" onClick={go} className="btn-jazz group">
         <Vinyl className="h-9 w-9 transition-transform duration-700 group-hover:rotate-[200deg]" />
-        {lang === "en" ? t("hero.randomAny") : t("hero.random")}
+        {t("hero.randomAny")}
       </button>
       <button
         type="button"
