@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { foldText, looseMatch } from "@/lib/search";
 import { Bookshelf } from "./Shelf";
 import type { Article, ArticleCategory, Dialogue, DialogueLanguage, DialogueSource, JazzStyle, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
 import { DIALOGUE_LANGUAGES, DIALOGUE_SOURCES } from "@/lib/types";
@@ -52,6 +53,25 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
   const songs = useMemo(() => songsFor(all, lang), [all, lang]);
   const [view, setView] = useState<"cards" | "list">("cards");
   const [q, setQ] = useState("");
+  const [dq, setDq] = useState(""); // debounced, folded query
+  const searchRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    const id = window.setTimeout(() => setDq(foldText(q)), 150);
+    return () => window.clearTimeout(id);
+  }, [q]);
+  // "/" focuses the search box (desktop keyboards), unless you're already typing somewhere.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
+      const el = e.target as HTMLElement | null;
+      if (el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.isContentEditable)) return;
+      e.preventDefault();
+      searchRef.current?.focus();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+  const haystack = useMemo(() => new Map(all.map((s) => [s.id, foldText(`${s.title} ${s.artist} ${s.album} ${s.year}`)])), [all]);
   const [shelf, setShelf] = useState<string | null>(null);
   const [jazz, setJazz] = useState<JazzStyle | null>(null);
 
@@ -66,15 +86,14 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
 
   const shelfDef = SHELVES.find((x) => x.id === shelf);
   const list = useMemo(() => {
-    const q2 = q.trim().toLowerCase();
     return byMood(songs, mood).filter(
       (s) =>
         (!shelfDef || shelfDef.match(s)) &&
         (shelf !== "jazz" || !jazz || jazzStyleOf(s) === jazz) &&
-        (!q2 || `${s.title} ${s.artist} ${s.album}`.toLowerCase().includes(q2)),
+        (!dq || looseMatch(haystack.get(s.id) ?? "", dq)),
     );
-  }, [songs, mood, q, shelfDef, shelf, jazz]);
-  const inf = useInfinite(list, `${mood}|${q}|${view}|${lang}|${shelf}|${jazz}`, view === "list" ? 40 : 12);
+  }, [songs, mood, dq, haystack, shelfDef, shelf, jazz]);
+  const inf = useInfinite(list, `${mood}|${dq}|${view}|${lang}|${shelf}|${jazz}`, view === "list" ? 40 : 12);
   const jazzDef = JAZZ.find((j) => j.id === jazz);
   const pickShelf = (id: string | null) => {
     setShelf(id);
@@ -84,6 +103,33 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
   return (
     <>
       <div className="flex flex-col gap-6">
+        <div role="search" className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <label className="flex w-full max-w-xl items-center gap-2 rounded-full border border-line px-4 py-2.5 text-sm text-muted focus-within:border-dusk">
+            <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <input
+              ref={searchRef}
+              type="search"
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              onKeyDown={(e) => e.key === "Escape" && setQ("")}
+              placeholder="Search title, singer, film or year"
+              className="w-full bg-transparent text-base text-paper placeholder:text-faint focus:outline-none sm:text-sm [&::-webkit-search-cancel-button]:hidden"
+              aria-label="Search songs by title, singer, film or year"
+            />
+            {q ? (
+              <button type="button" onClick={() => { setQ(""); searchRef.current?.focus(); }} aria-label="Clear search" className="cursor-pointer rounded-full px-1.5 text-lg leading-none text-muted hover:text-paper">
+                ×
+              </button>
+            ) : (
+              <kbd className="hidden rounded border border-line px-1.5 text-xs text-faint sm:inline" aria-hidden>/</kbd>
+            )}
+          </label>
+          {dq && (
+            <p className="text-sm text-muted" aria-live="polite">
+              {list.length} {list.length === 1 ? "result" : "results"}
+            </p>
+          )}
+        </div>
         <div className="flex flex-wrap items-center gap-3">
           <button type="button" className="btn-jazz" onClick={() => playAll(list)}>
             <Vinyl className="h-8 w-8" /> {t("music.playAll")} {list.length}
@@ -92,16 +138,6 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" /></svg>
             {t("music.shuffle")}
           </button>
-          <label className="ml-auto flex min-w-56 flex-1 items-center gap-2 rounded-full border border-line px-4 py-2 text-sm text-muted focus-within:border-dusk sm:flex-none">
-            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
-            <input
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              placeholder={t("music.search")}
-              className="w-full bg-transparent text-paper placeholder:text-faint focus:outline-none"
-              aria-label="Search songs"
-            />
-          </label>
         </div>
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <MoodPills />
@@ -154,7 +190,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
         </div>
       </div>
 
-      {!q && !shelf && <MoodRows picks={picks} songs={all} only={mood} />}
+      {!dq && !shelf && <MoodRows picks={picks} songs={all} only={mood} />}
 
       <div className={`${shelf ? "mt-12" : "mt-20"} mb-2 flex flex-wrap items-end justify-between gap-4`}>
         <h2 className="font-serif text-3xl text-paper">{shelf === "jazz" ? jazzDef?.label ?? "All jazz" : shelfDef ? shelfDef.label : t("music.everything")}</h2>
@@ -179,7 +215,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
       </div>
       <div className="mt-6">
         {list.length === 0 ? (
-          <Empty />
+          <Empty text={dq ? "Nothing found. Try a singer or film name." : undefined} />
         ) : view === "cards" ? (
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {inf.shown.map((s) => (
