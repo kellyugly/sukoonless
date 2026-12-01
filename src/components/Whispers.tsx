@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
+import { FilterBar, MoreDivider, ZeroNote, useFallback, useFilterActive } from "./FilterBar";
 import type { MoodId, Whisper } from "@/lib/types";
 import { MOODS, moodLabel } from "@/lib/moods";
 import { SITE, WHISPERS_CSV_URL, whispersOpen } from "@/lib/site";
@@ -53,7 +54,9 @@ export function WhispersWall({ whispers, visitor = [] }: { whispers: Whisper[]; 
   }, []);
   // Visitors first (newest first), then the starter whispers.
   const all = useMemo(() => [...fresh, ...whispers], [fresh, whispers]);
-  const list = useMemo(() => byMood(all, mood), [all, mood]);
+  const matched = useMemo(() => byMood(all, mood), [all, mood]);
+  const fb = useFallback(matched, all, useFilterActive(false));
+  const list = fb.items;
   const inf = useInfinite(list, `${mood}`, 24);
   const [felt, setFelt] = useState<Set<string>>(new Set());
 
@@ -80,14 +83,17 @@ export function WhispersWall({ whispers, visitor = [] }: { whispers: Whisper[]; 
   return (
     <div className="grid gap-12 lg:grid-cols-[1fr_22rem]">
       <div className="min-w-0">
+        <FilterBar shown={matched.length} total={all.length} usesLang={false} className="mb-6" />
         <MoodPills />
         <div className="mt-8">
           {list.length ? (
             <>
+              {fb.zero && <ZeroNote usesLang={false} />}
               <div className="columns-1 gap-5 sm:columns-2 [&>*]:mb-5 [&>*]:break-inside-avoid">
                 {inf.shown.map((w, i) => (
+                  <Fragment key={w.id}>
+                  {i === fb.split && <MoreDivider />}
                   <figure
-                    key={w.id}
                     className="card card-peek p-6"
                     style={{ transform: `rotate(${(((i * 37) % 5) - 2) * 0.35}deg)` }}
                   >
@@ -113,6 +119,7 @@ export function WhispersWall({ whispers, visitor = [] }: { whispers: Whisper[]; 
                       </button>
                     </figcaption>
                   </figure>
+                  </Fragment>
                 ))}
               </div>
               <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} doneText="That's every whisper so far." />

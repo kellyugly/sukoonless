@@ -1,6 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { Fragment, useMemo, useState } from "react";
+import { FilterBar, MoreDivider, ZeroNote, useFallback, useFilterActive } from "./FilterBar";
 import type { ShelfItem, ShelfKind } from "@/lib/types";
 import { hash } from "@/lib/media";
 import { byMood, useMood } from "./MoodProvider";
@@ -66,17 +67,18 @@ export function Bookshelf({ items }: { items: ShelfItem[] }) {
   const { lang } = usePrefs();
   const [kind, setKind] = useState<ShelfKind | null>(null);
 
-  const list = useMemo(
-    () =>
-      byMood(items, mood).filter(
-        (b) => (!kind || b.kind === kind) && (lang === "both" || (lang === "hi" ? b.lang === "hindi" : b.lang === "english")),
-      ),
-    [items, mood, kind, lang],
+  const pool = useMemo(() => items.filter((b) => !kind || b.kind === kind), [items, kind]);
+  const matched = useMemo(
+    () => byMood(pool, mood).filter((b) => lang === "both" || (lang === "hi" ? b.lang === "hindi" : b.lang === "english")),
+    [pool, mood, lang],
   );
+  const fb = useFallback(matched, pool, useFilterActive());
+  const list = fb.items;
   const inf = useInfinite(list, `${mood}|${kind}|${lang}`, 16);
 
   return (
     <>
+      <FilterBar shown={matched.length} total={pool.length} className="mb-6" />
       <div className="card space-y-5 p-5 sm:p-6">
         <div role="group" aria-label="Kind" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 sm:mx-0 sm:flex-wrap sm:px-0">
           {KINDS.map((k) => (
@@ -92,11 +94,14 @@ export function Bookshelf({ items }: { items: ShelfItem[] }) {
 
       {list.length ? (
         <>
+          {fb.zero && <ZeroNote />}
           <div className="mt-4 grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-3 lg:grid-cols-4">
-            {inf.shown.map((b) => {
+            {inf.shown.map((b, i) => {
               const link = findLink(b);
               return (
-                <article key={b.id} className="group flex flex-col">
+                <Fragment key={b.id}>
+                {i === fb.split && <MoreDivider />}
+                <article className="group flex flex-col">
                   <div className="relative border-b-[10px] border-[#2a221b] pb-0 shadow-[0_8px_0_-4px_#16120e]">
                     <div className="mx-auto w-[78%] transition-transform duration-300 group-hover:-translate-y-1.5">
                       <Cover b={b} />
@@ -116,6 +121,7 @@ export function Bookshelf({ items }: { items: ShelfItem[] }) {
                     </div>
                   </div>
                 </article>
+                </Fragment>
               );
             })}
           </div>

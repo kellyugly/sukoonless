@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { FilterBar, MoreDivider, ZeroNote, useFallback, useFilterActive } from "./FilterBar";
 import { foldText, looseMatch } from "@/lib/search";
 import { Bookshelf } from "./Shelf";
 import type { Article, ArticleCategory, Dialogue, DialogueLanguage, DialogueSource, JazzStyle, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
@@ -85,8 +86,9 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
   }, []);
 
   const shelfDef = SHELVES.find((x) => x.id === shelf);
-  const list = useMemo(() => {
-    const out = byMood(songs, mood).filter(
+  // pool = this page's own filters (shelf, jazz kind, search); matched = pool narrowed by mood + language.
+  const pool = useMemo(() => {
+    const out = all.filter(
       (s) =>
         (shelf === "saved" ? favs.includes(s.id) : !shelfDef || shelfDef.match(s)) &&
         (shelf !== "jazz" || !jazz || jazzStyleOf(s) === jazz) &&
@@ -94,7 +96,13 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
     );
     // Saved: most recently hearted first.
     return shelf === "saved" ? out.sort((a, b) => favs.indexOf(a.id) - favs.indexOf(b.id)) : out;
-  }, [songs, mood, dq, haystack, shelfDef, shelf, jazz, favs]);
+  }, [all, dq, haystack, shelfDef, shelf, jazz, favs]);
+  const matched = useMemo(() => {
+    const ok = new Set(byMood(songs, mood));
+    return pool.filter((s) => ok.has(s));
+  }, [pool, songs, mood]);
+  const fb = useFallback(matched, pool, useFilterActive());
+  const list = fb.items;
   const inf = useInfinite(list, `${mood}|${dq}|${view}|${lang}|${shelf}|${jazz}`, view === "list" ? 40 : 12);
   const jazzDef = JAZZ.find((j) => j.id === jazz);
   const pickShelf = (id: string | null) => {
@@ -104,6 +112,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
 
   return (
     <>
+      <FilterBar shown={matched.length} total={pool.length} className="mb-8" />
       <ContinueListening songs={all} className="mb-12" />
       <div className="flex flex-col gap-6">
         <div role="search" className="flex flex-wrap items-center gap-x-4 gap-y-2">
@@ -225,17 +234,33 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
             text={dq ? "Nothing found. Try a singer or film name." : shelf === "saved" ? "Nothing saved yet. Tap the heart on any song to keep it here." : undefined}
           />
         ) : view === "cards" ? (
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {inf.shown.map((s) => (
-              <SongCard key={s.id} song={s} queue={list} />
-            ))}
-          </div>
+          <>
+            {fb.zero && <ZeroNote />}
+            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {inf.shown.map((s, i) => (
+                <Fragment key={s.id}>
+                  {i === fb.split && <MoreDivider />}
+                  <SongCard song={s} queue={list} />
+                </Fragment>
+              ))}
+            </div>
+          </>
         ) : (
-          <ol className="card divide-y divide-line/50 p-2">
-            {inf.shown.map((s, i) => (
-              <SongRow key={s.id} song={s} queue={list} n={i + 1} />
-            ))}
-          </ol>
+          <>
+            {fb.zero && <ZeroNote />}
+            <ol className="card divide-y divide-line/50 p-2">
+              {inf.shown.map((s, i) => (
+                <Fragment key={s.id}>
+                  {i === fb.split && (
+                    <li>
+                      <MoreDivider className="px-3" />
+                    </li>
+                  )}
+                  <SongRow song={s} queue={list} n={i + 1} />
+                </Fragment>
+              ))}
+            </ol>
+          </>
         )}
         {list.length > 0 && <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />}
       </div>
@@ -252,14 +277,18 @@ export function DialoguesVault({ dialogues: all }: { dialogues: Dialogue[] }) {
   const [lang, setLang] = useState<DialogueLanguage | null>(null);
   const [source, setSource] = useState<DialogueSource | null>(null);
 
-  const list = useMemo(
+  const pool = useMemo(() => all.filter((d) => (!lang || d.language === lang) && (!source || d.source === source)), [all, lang, source]);
+  const matched = useMemo(
     () => byMood(dialogues, mood).filter((d) => (!lang || d.language === lang) && (!source || d.source === source)),
     [dialogues, mood, lang, source],
   );
+  const fb = useFallback(matched, pool, useFilterActive());
+  const list = fb.items;
   const inf = useInfinite(list, `${mood}|${lang}|${source}|${siteLang}`, 10);
 
   return (
     <>
+      <FilterBar shown={matched.length} total={pool.length} className="mb-6" />
       <div className="card space-y-5 p-5 sm:p-6">
         <FilterRow label="Language">
           <Pill tone="dusk" active={lang === null} onClick={() => setLang(null)}>Any</Pill>
@@ -289,9 +318,13 @@ export function DialoguesVault({ dialogues: all }: { dialogues: Dialogue[] }) {
       <div className="mt-4">
         {list.length ? (
           <>
+            {fb.zero && <ZeroNote />}
             <div className="grid gap-6 md:grid-cols-2">
-              {inf.shown.map((d) => (
-                <DialogueCard key={d.id} d={d} />
+              {inf.shown.map((d, i) => (
+                <Fragment key={d.id}>
+                  {i === fb.split && <MoreDivider />}
+                  <DialogueCard d={d} />
+                </Fragment>
               ))}
             </div>
             <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />
@@ -326,21 +359,24 @@ export function WatchFeed({ movies: all }: { movies: Movie[] }) {
   const [region, setRegion] = useState<Region>("all");
   const [format, setFormat] = useState<"all" | Movie["format"]>("all");
 
-  const list = useMemo(
-    () =>
-      byMood(movies, mood).filter((m) => {
-        const indian = m.origin === "Bollywood" || m.origin === "Indian OTT" || m.origin === "Indian Cinema";
-        if (region === "india" && !indian) return false;
-        if (region === "global" && indian) return false;
-        if (format !== "all" && m.format !== format) return false;
-        return true;
-      }),
-    [movies, mood, region, format],
-  );
+  const local = (m: Movie) => {
+    const indian = m.origin === "Bollywood" || m.origin === "Indian OTT" || m.origin === "Indian Cinema";
+    if (region === "india" && !indian) return false;
+    if (region === "global" && indian) return false;
+    if (format !== "all" && m.format !== format) return false;
+    return true;
+  };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const pool = useMemo(() => all.filter(local), [all, region, format]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const matched = useMemo(() => byMood(movies, mood).filter(local), [movies, mood, region, format]);
+  const fb = useFallback(matched, pool, useFilterActive());
+  const list = fb.items;
   const inf = useInfinite(list, `${mood}|${region}|${format}|${lang}`, 12);
 
   return (
     <>
+      <FilterBar shown={matched.length} total={pool.length} className="mb-6" />
       <div className="card space-y-5 p-5 sm:p-6">
         <FilterRow label="From">
           <Pill tone="dusk" active={region === "all"} onClick={() => setRegion("all")}>Everywhere</Pill>
@@ -363,9 +399,13 @@ export function WatchFeed({ movies: all }: { movies: Movie[] }) {
       <div className="mt-4">
         {list.length ? (
           <>
+            {fb.zero && <ZeroNote />}
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {inf.shown.map((m) => (
-                <MovieCard key={m.id} m={m} />
+              {inf.shown.map((m, i) => (
+                <Fragment key={m.id}>
+                  {i === fb.split && <MoreDivider />}
+                  <MovieCard m={m} />
+                </Fragment>
               ))}
             </div>
             <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />
@@ -392,10 +432,10 @@ export function ReadsFeed({
   const { mood } = useMood();
   const { lang } = usePrefs();
   const [cat, setCatState] = useState<ArticleCategory | null | "books">(null);
-  const list = useMemo(
-    () => byMood(articlesFor(articles, lang), mood).filter((a) => !cat || cat === "books" || a.category === cat),
-    [articles, mood, cat, lang],
-  );
+  const pool = useMemo(() => articlesFor(articles, lang).filter((a) => !cat || cat === "books" || a.category === cat), [articles, cat, lang]);
+  const matched = useMemo(() => byMood(pool, mood), [pool, mood]);
+  const fb = useFallback(matched, pool, useFilterActive(false));
+  const list = fb.items;
   const inf = useInfinite(list, `${mood}|${cat}`, 8);
 
   // ?tab=books opens the bookshelf directly (old /shelf links point here).
@@ -437,13 +477,18 @@ export function ReadsFeed({
   return (
     <div className="grid gap-12 lg:grid-cols-[1fr_18rem]">
       <div className="min-w-0">
+        <FilterBar shown={matched.length} total={pool.length} usesLang={false} className="mb-6" />
         {tabs}
         {cat && <p className="mt-5 max-w-2xl font-serif text-lg text-muted italic">{categories[cat].blurb}</p>}
         <div className="mt-6">
           {list.length ? (
             <>
-              {inf.shown.map((a) => (
-                <ArticleRow key={a.slug} a={a} />
+              {fb.zero && <ZeroNote usesLang={false} />}
+              {inf.shown.map((a, i) => (
+                <Fragment key={a.slug}>
+                  {i === fb.split && <MoreDivider />}
+                  <ArticleRow a={a} />
+                </Fragment>
               ))}
               <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />
             </>
@@ -489,17 +534,24 @@ function Tab({ active, onClick, children }: { active: boolean; onClick: () => vo
 
 export function LighterFeed({ memes }: { memes: Meme[] }) {
   const { mood } = useMood();
-  const list = useMemo(() => byMood(memes, mood), [memes, mood]);
+  const matched = useMemo(() => byMood(memes, mood), [memes, mood]);
+  const fb = useFallback(matched, memes, useFilterActive(false));
+  const list = fb.items;
   const inf = useInfinite(list, `${mood}`, 15);
   return (
     <>
+      <FilterBar shown={matched.length} total={memes.length} usesLang={false} className="mb-6" />
       <MoodPills />
       <div className="mt-10">
         {list.length ? (
           <>
+            {fb.zero && <ZeroNote usesLang={false} />}
             <div className="columns-1 gap-6 sm:columns-2 lg:columns-3 [&>*]:mb-6 [&>*]:break-inside-avoid">
-              {inf.shown.map((m) => (
-                <MemeCard key={m.id} m={m} />
+              {inf.shown.map((m, i) => (
+                <Fragment key={m.id}>
+                  {i === fb.split && <MoreDivider />}
+                  <MemeCard m={m} />
+                </Fragment>
               ))}
             </div>
             <LoadMore more={inf.more} remaining={inf.remaining} onMore={inf.loadMore} sentinel={inf.ref} />

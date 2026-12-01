@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import type { MoodId } from "@/lib/types";
 import { MOOD_IDS } from "@/lib/types";
+import { moodLabel } from "@/lib/moods";
 
 /**
  * Global mood filter. Chosen once, it follows you across every page
@@ -16,6 +17,7 @@ interface MoodCtx {
 
 const Ctx = createContext<MoodCtx>({ mood: null, setMood: () => {}, toggleMood: () => {} });
 const KEY = "sukoonless:mood";
+const HINT_KEY = "sukoonless:moodHintShown";
 
 export function MoodProvider({ children }: { children: React.ReactNode }) {
   const [mood, setMoodState] = useState<MoodId | null>(null);
@@ -30,11 +32,23 @@ export function MoodProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
+  // One-time hint, the first time a visitor picks a mood themselves.
+  const [hint, setHint] = useState<MoodId | null>(null);
+  useEffect(() => {
+    if (!hint) return;
+    const id = window.setTimeout(() => setHint(null), 4000);
+    return () => window.clearTimeout(id);
+  }, [hint]);
+
   const setMood = useCallback((m: MoodId | null) => {
     setMoodState(m);
     try {
       if (m) window.localStorage.setItem(KEY, m);
       else window.localStorage.removeItem(KEY);
+      if (m && !window.localStorage.getItem(HINT_KEY)) {
+        window.localStorage.setItem(HINT_KEY, "1");
+        setHint(m);
+      }
     } catch {
       /* ignore */
     }
@@ -45,7 +59,21 @@ export function MoodProvider({ children }: { children: React.ReactNode }) {
     [mood, setMood],
   );
 
-  return <Ctx.Provider value={{ mood, setMood, toggleMood }}>{children}</Ctx.Provider>;
+  return (
+    <Ctx.Provider value={{ mood, setMood, toggleMood }}>
+      {children}
+      {hint && (
+        <div
+          role="status"
+          className="fixed inset-x-0 bottom-36 z-[60] flex animate-fade-in justify-center px-5 sm:bottom-40"
+        >
+          <p className="max-w-md rounded-2xl border border-amber/40 bg-night-2/95 px-5 py-3 text-center text-sm leading-relaxed text-paper shadow-[0_24px_60px_-20px_#000] backdrop-blur-md">
+            {moodLabel(hint)} is now applied on every page. Tap × anytime to see everything.
+          </p>
+        </div>
+      )}
+    </Ctx.Provider>
+  );
 }
 
 export const useMood = () => useContext(Ctx);

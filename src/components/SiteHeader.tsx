@@ -5,6 +5,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { LofiCatFace } from "./LofiCat";
 import { usePrefs } from "./Prefs";
+import { useMood } from "./MoodProvider";
+import { moodLabel } from "@/lib/moods";
 import { SukoonMark } from "./Welcome";
 import { ShareButton } from "./Share";
 import type { Lang } from "@/lib/i18n";
@@ -33,6 +35,22 @@ export function SiteHeader() {
   const p = path.endsWith("/") ? path : path + "/";
   const isActive = (href: string, also: string[] = []) => [href, ...also].some((h) => p.startsWith(h));
   const { lang, setLang, night, setNight } = usePrefs();
+  const { mood, setMood } = useMood();
+  // The active mood, visible from every page, with its own ×.
+  const moodChip = mood ? (
+    <span className="inline-flex shrink-0 items-center gap-1 rounded-full border border-amber/50 bg-amber-soft py-0.5 pr-1 pl-2.5 text-xs whitespace-nowrap text-paper">
+      {moodLabel(mood)}
+      <button
+        type="button"
+        onClick={() => setMood(null)}
+        aria-label={`Clear ${moodLabel(mood)} filter`}
+        title="Show every mood again"
+        className="flex h-5 w-5 cursor-pointer items-center justify-center rounded-full text-sm leading-none text-muted hover:bg-white/10 hover:text-paper"
+      >
+        ×
+      </button>
+    </span>
+  ) : null;
   const [open, setOpen] = useState(false);
   const moreRef = useRef<HTMLLIElement>(null);
   const moreActive = MORE.some((m) => p.startsWith(m.href));
@@ -92,21 +110,25 @@ export function SiteHeader() {
           <SukoonMark />
         </Link>
 
+        <div className="ml-auto flex items-center gap-2 sm:hidden">
+        {moodChip}
         <button
           type="button"
           onClick={() => setSheet((o) => !o)}
           aria-expanded={sheet}
           aria-controls="mobile-menu"
           aria-label={sheet ? "Close menu" : "Open menu"}
-          className="ml-auto flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-line text-paper sm:hidden"
+          className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-line text-paper"
         >
           <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
             {sheet ? <path d="M6 6l12 12M18 6 6 18" /> : <path d="M4 7h16M4 12h16M4 17h10" />}
           </svg>
         </button>
+        </div>
 
         <div className="ml-auto hidden items-center gap-2 sm:flex lg:order-last">
           <ShareButton variant="nav" />
+          {moodChip}
           <div role="group" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-xs">
             {LANGS.map((l) => (
               <button

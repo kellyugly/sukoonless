@@ -1,5 +1,5 @@
 import { getArticles, getDialogues, getMemes, getMovies, getSongs } from "@/lib/data";
-import { CuratedPreview, Hero, LateNightFeed, MoodBar } from "@/components/Home";
+import { CuratedPreview, Hero, HomeFilterBar, LateNightFeed, MoodBar } from "@/components/Home";
 import { CreatorNote, WhySukoonless } from "@/components/Welcome";
 import { ContinueListening } from "@/components/Lanes";
 
@@ -11,6 +11,7 @@ export default function HomePage() {
   return (
     <>
       <Hero dialogues={dialogues} songs={songs} />
+      <HomeFilterBar songs={songs} dialogues={dialogues} movies={getMovies()} articles={articles} memes={getMemes()} />
       <ContinueListening songs={songs} className="mx-auto max-w-page px-5 pb-14" />
       <MoodBar />
       <CuratedPreview songs={songs} dialogues={dialogues} articles={articles} />

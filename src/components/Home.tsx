@@ -14,6 +14,7 @@ import { LofiScene } from "./LofiScene";
 import { ShareButton } from "./Share";
 import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
 import { SukoonMark, WELCOME_LINE } from "./Welcome";
+import { FilterBar } from "./FilterBar";
 
 /* ------------------------------------------------------------------ Hero */
 
@@ -133,6 +134,24 @@ function RandomTrack({ songs }: { songs: Song[] }) {
 }
 
 /* ------------------------------------------------------- Curated preview */
+
+/** Home: "Showing N of M" across songs, lines, films, reads and lighter bits. */
+export function HomeFilterBar(props: { songs: Song[]; dialogues: Dialogue[]; movies: Movie[]; articles: Article[]; memes: Meme[] }) {
+  const { mood } = useMood();
+  const { lang } = usePrefs();
+  const shown =
+    byMood(songsFor(props.songs, lang), mood).length +
+    byMood(dialoguesFor(props.dialogues, lang), mood).length +
+    byMood(moviesFor(props.movies, lang), mood).length +
+    byMood(props.articles, mood).length +
+    byMood(props.memes, mood).length;
+  const total = props.songs.length + props.dialogues.length + props.movies.length + props.articles.length + props.memes.length;
+  return (
+    <div className="mx-auto max-w-page px-5">
+      <FilterBar shown={shown} total={total} className="mb-10" />
+    </div>
+  );
+}
 
 export function MoodBar() {
   const { t } = usePrefs();
