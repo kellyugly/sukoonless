@@ -67,6 +67,12 @@ export function Tonight({ songs, dialogues, movies, articles }: { songs: Song[];
     setKept(k);
     setJustKept(true);
   };
+  // Let a kept night go: forget it on this device (saveLocal removes the key and never throws).
+  const letGo = () => {
+    saveLocal(TONIGHT_KEY, null);
+    setKept(null);
+    setJustKept(false);
+  };
 
   const option =
     "w-full cursor-pointer rounded-2xl border px-5 py-4 text-left transition-colors duration-300 hover:border-amber/50 hover:bg-amber-soft";
@@ -96,6 +102,24 @@ export function Tonight({ songs, dialogues, movies, articles }: { songs: Song[];
         </div>
       </div>
 
+      {step === 0 && keptSongs.length > 0 && (
+        <div className="card mb-10 flex animate-fade-in flex-wrap items-center justify-between gap-4 p-5 sm:p-6">
+          <div className="min-w-0">
+            <p className="eyebrow">Your kept night</p>
+            <p className="mt-2 truncate font-serif text-lg text-paper">{keptSongs.map((s) => s.title).slice(0, 3).join(" · ")}…</p>
+            <p className="mt-1 text-sm text-muted">{keptSongs.length} songs, saved on this device</p>
+          </div>
+          <div className="flex items-center gap-3">
+            <button type="button" onClick={() => playAll(keptSongs)} className="btn-jazz !py-2 !pl-2">
+              <Vinyl className="h-8 w-8" /> Play
+            </button>
+            <button type="button" onClick={letGo} className="btn-ghost !py-2">
+              Let it go
+            </button>
+          </div>
+        </div>
+      )}
+
       {step < 3 && (
         <h2 key={step} className="animate-fade-in font-serif text-3xl text-paper sm:text-4xl" aria-live="polite">
           {QUESTIONS[step]}
@@ -120,14 +144,6 @@ export function Tonight({ songs, dialogues, movies, articles }: { songs: Song[];
               </button>
             ))}
           </div>
-          {keptSongs.length > 0 && (
-            <p className="mt-8 text-sm text-muted">
-              You kept a mix last time.{" "}
-              <button type="button" onClick={() => playAll(keptSongs)} className="cursor-pointer text-paper underline decoration-line underline-offset-4 hover:decoration-amber">
-                Play the one you kept
-              </button>
-            </p>
-          )}
         </>
       )}
 
@@ -210,11 +226,18 @@ export function Tonight({ songs, dialogues, movies, articles }: { songs: Song[];
             >
               Pick again
             </button>
-            <button type="button" onClick={keep} className="btn-ghost" aria-pressed={justKept}>
+            <button type="button" onClick={justKept ? letGo : keep} className="btn-ghost" aria-pressed={justKept}>
               {justKept ? "Kept for you" : "Keep this one"}
             </button>
             <p className="text-sm text-faint" aria-live="polite">
-              {justKept ? "It will be waiting here next time, on this device." : ""}
+              {justKept && (
+                <>
+                  It will be waiting here next time, on this device.{" "}
+                  <button type="button" onClick={letGo} className="cursor-pointer text-muted underline decoration-line underline-offset-4 hover:text-paper">
+                    Let it go
+                  </button>
+                </>
+              )}
             </p>
           </div>
         </div>
