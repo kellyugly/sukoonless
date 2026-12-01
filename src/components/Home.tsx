@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Article, Dialogue, Meme, Movie, Song } from "@/lib/types";
 import { MOODS } from "@/lib/moods";
 import { seeded, shuffle } from "@/lib/media";
@@ -268,18 +268,10 @@ export function LateNightFeed(props: { songs: Song[]; dialogues: Dialogue[]; mov
     [props, mood, lang],
   );
   const total = lists.song.length + lists.dialogue.length + lists.movie.length + lists.read.length + lists.meme.length;
-  const [n, setN] = useState(12);
-  useEffect(() => setN(12), [mood, lang]);
+  // 8 to start, 8 more per tap of "Keep going". No auto-loading on scroll.
+  const [n, setN] = useState(8);
+  useEffect(() => setN(8), [mood, lang]);
   const items = useMemo(() => buildFeed(n, lists), [n, lists]);
-  const sentinel = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const el = sentinel.current;
-    if (!el) return;
-    const io = new IntersectionObserver((e) => e[0]?.isIntersecting && setN((x) => x + 9), { rootMargin: "900px 0px" });
-    io.observe(el);
-    return () => io.disconnect();
-  }, []);
 
   const LABEL: Record<FeedItem["kind"], string> = { song: "A song", dialogue: "A line", movie: "Something to watch", read: "A read", meme: "Something lighter" };
 
@@ -309,10 +301,9 @@ export function LateNightFeed(props: { songs: Song[]; dialogues: Dialogue[]; mov
           </li>
         ))}
       </ol>
-      <div ref={sentinel} className="h-2" aria-hidden />
       <div className="mt-8 flex justify-center">
-        <button type="button" onClick={() => setN((x) => x + 9)} className="btn-ghost group">
-          <Paw className="h-4 w-4 text-amber transition-transform group-hover:-rotate-12" /> {t("more.paw")}
+        <button type="button" onClick={() => setN((x) => x + 8)} className="btn-ghost group">
+          <Paw className="h-4 w-4 text-amber transition-transform group-hover:-rotate-12" /> Keep going
         </button>
       </div>
     </section>

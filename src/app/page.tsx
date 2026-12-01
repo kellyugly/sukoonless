@@ -12,13 +12,13 @@ export default function HomePage() {
       <Hero dialogues={dialogues} songs={songs} />
       <MoodBar />
       <CuratedPreview songs={songs} dialogues={dialogues} articles={articles} />
-      <LateNightFeed songs={songs} dialogues={dialogues} movies={getMovies()} articles={articles} memes={getMemes()} />
       <section className="mx-auto max-w-page px-5 pt-20">
         <WhySukoonless />
       </section>
       <section className="mx-auto max-w-page px-5 pt-16">
         <CreatorNote />
       </section>
+      <LateNightFeed songs={songs} dialogues={dialogues} movies={getMovies()} articles={articles} memes={getMemes()} />
     </>
   );
 }
