@@ -36,8 +36,34 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const moreRef = useRef<HTMLLIElement>(null);
   const moreActive = MORE.some((m) => p.startsWith(m.href));
+  // Phones only: one compact row with a menu sheet, and the bar slides away while scrolling down.
+  const [sheet, setSheet] = useState(false);
+  const [tucked, setTucked] = useState(false);
 
   useEffect(() => setOpen(false), [path]);
+  useEffect(() => setSheet(false), [path]);
+  useEffect(() => {
+    let last = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (Math.abs(y - last) < 6) return;
+      setTucked(y > last && y > 56);
+      last = y;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  useEffect(() => {
+    if (!sheet) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setSheet(false);
+    document.addEventListener("keydown", onKey);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prev;
+    };
+  }, [sheet]);
   useEffect(() => {
     if (!open) return;
     const onDown = (e: MouseEvent) => {
@@ -55,14 +81,31 @@ export function SiteHeader() {
   const linkCls = (active: boolean) => `relative py-1 whitespace-nowrap transition-colors ${active ? "text-paper" : "text-muted hover:text-paper"}`;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line/60 bg-night/80 backdrop-blur-md">
-      <div className="mx-auto flex max-w-page flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 sm:py-3.5">
+    <header
+      className={`sticky top-0 z-40 border-b border-line/60 bg-night/80 backdrop-blur-md max-sm:transition-transform max-sm:duration-300 ${
+        tucked && !sheet ? "max-sm:-translate-y-full" : ""
+      }`}
+    >
+      <div className="mx-auto flex max-w-page flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 max-sm:h-14 max-sm:flex-nowrap max-sm:py-0 sm:py-3.5">
         <Link href="/" className="group flex items-center gap-2" aria-label="Sukoonless home">
           <LofiCatFace className="h-9 w-9 transition-transform duration-300 group-hover:-rotate-6" />
           <SukoonMark />
         </Link>
 
-        <div className="ml-auto flex items-center gap-2 lg:order-last">
+        <button
+          type="button"
+          onClick={() => setSheet((o) => !o)}
+          aria-expanded={sheet}
+          aria-controls="mobile-menu"
+          aria-label={sheet ? "Close menu" : "Open menu"}
+          className="ml-auto flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-line text-paper sm:hidden"
+        >
+          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
+            {sheet ? <path d="M6 6l12 12M18 6 6 18" /> : <path d="M4 7h16M4 12h16M4 17h10" />}
+          </svg>
+        </button>
+
+        <div className="ml-auto hidden items-center gap-2 sm:flex lg:order-last">
           <ShareButton variant="nav" />
           <div role="group" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-xs">
             {LANGS.map((l) => (
@@ -95,7 +138,7 @@ export function SiteHeader() {
           </button>
         </div>
 
-        <nav aria-label="Main" className="w-full sm:w-auto lg:ml-auto">
+        <nav aria-label="Main" className="hidden w-full sm:block sm:w-auto lg:ml-auto">
           <ul className="flex items-center gap-5 text-sm sm:gap-7">
             {NAV.map((n) => {
               const active = isActive(n.href, n.also);
@@ -142,6 +185,66 @@ export function SiteHeader() {
           </ul>
         </nav>
       </div>
+
+      {sheet && (
+        <div
+          id="mobile-menu"
+          className="absolute inset-x-0 top-full h-[calc(100dvh-3.5rem)] animate-fade-in overflow-y-auto border-t border-line/60 bg-night/95 px-5 pt-6 pb-10 backdrop-blur-md sm:hidden"
+        >
+          <nav aria-label="Mobile">
+            <ul className="space-y-1">
+              {[...NAV, ...MORE].map((n) => {
+                const active = isActive(n.href, "also" in n ? n.also : []);
+                return (
+                  <li key={n.href}>
+                    <Link
+                      href={n.href}
+                      aria-current={active ? "page" : undefined}
+                      className={`block border-b border-line/40 py-3 font-serif text-2xl ${active ? "text-amber" : "text-paper"}`}
+                    >
+                      {n.label}
+                      {"hint" in n && <span className="ml-3 font-sans text-xs text-faint">{n.hint}</span>}
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
+          <p className="eyebrow mt-8 mb-3">Language</p>
+          <div role="group" aria-label="Language" className="flex w-max rounded-full border border-line p-0.5 text-sm">
+            {LANGS.map((l) => (
+              <button
+                key={l.id}
+                type="button"
+                title={l.title}
+                aria-pressed={lang === l.id}
+                onClick={() => setLang(l.id)}
+                className={`cursor-pointer rounded-full px-4 py-1.5 transition-colors ${lang === l.id ? "bg-paper text-night" : "text-muted hover:text-paper"}`}
+              >
+                {l.label}
+              </button>
+            ))}
+          </div>
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              aria-pressed={night}
+              onClick={() => setNight(!night)}
+              aria-label="3 AM mode: switch to a darker, warmer theme"
+              title="3 AM mode: switch to a darker, warmer, stiller theme"
+              className={`flex cursor-pointer items-center gap-2 rounded-full border px-4 py-2 text-sm transition-colors ${
+                night ? "border-amber/60 bg-amber-soft text-paper" : "border-line text-muted hover:text-paper"
+              }`}
+            >
+              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden>
+                <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+              </svg>
+              3 AM mode
+            </button>
+            <ShareButton variant="hero" />
+          </div>
+        </div>
+      )}
     </header>
   );
 }

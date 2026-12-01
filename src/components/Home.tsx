@@ -21,15 +21,24 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
   const { status } = usePlayer();
   const { t, lang } = usePrefs();
   return (
-    <section className="relative mx-auto grid max-w-page items-center gap-10 px-5 pt-12 pb-14 sm:pt-20 lg:grid-cols-[1.25fr_1fr] lg:pb-20">
-      <div className="min-w-0">
+    <section className="relative mx-auto grid max-w-page items-center gap-10 px-5 pt-8 pb-14 sm:pt-20 lg:grid-cols-[1.25fr_1fr] lg:pb-20">
+      {/* On phones the play buttons and mood chips come first; the tagline and quote follow. */}
+      <div className="min-w-0 max-sm:flex max-sm:flex-col">
         <p className="eyebrow animate-fade-in">{t("hero.eyebrow")}</p>
-        <h1 className="mt-10 animate-fade-in" aria-label="Sukoonless">
+        <h1 className="mt-7 animate-fade-in sm:mt-10" aria-label="Sukoonless">
           <SukoonMark size="xl" animate />
         </h1>
-        <p className="mt-5 max-w-xl animate-fade-in text-lg leading-relaxed text-muted sm:text-xl">{t("tagline")}</p>
-        <RotatingDialogue dialogues={dialoguesFor(dialogues, lang)} />
-        <RandomTrack songs={songs} />
+        <p className="mt-5 max-w-xl animate-fade-in text-lg leading-relaxed text-muted max-sm:order-3 max-sm:mt-10 sm:text-xl">{t("tagline")}</p>
+        <div className="max-sm:order-4">
+          <RotatingDialogue dialogues={dialoguesFor(dialogues, lang)} />
+        </div>
+        <div className="max-sm:order-1">
+          <RandomTrack songs={songs} />
+        </div>
+        <div className="order-2 mt-7 sm:hidden">
+          <p className="eyebrow mb-3">{t("mood.ask")}</p>
+          <MoodPills />
+        </div>
       </div>
       <div className="relative mx-auto w-full max-w-md lg:max-w-none">
         <div className="absolute inset-8 rounded-full bg-amber/10 blur-3xl" aria-hidden />
@@ -102,7 +111,7 @@ function RandomTrack({ songs }: { songs: Song[] }) {
   };
 
   return (
-    <div className="mt-10 flex flex-wrap items-center gap-4">
+    <div className="mt-8 flex flex-wrap items-center gap-4 sm:mt-10">
       <button type="button" onClick={go} className="btn-jazz group">
         <Vinyl className="h-9 w-9 transition-transform duration-700 group-hover:rotate-[200deg]" />
         {lang === "en" ? t("hero.randomAny") : t("hero.random")}
@@ -127,7 +136,7 @@ function RandomTrack({ songs }: { songs: Song[] }) {
 export function MoodBar() {
   const { t } = usePrefs();
   return (
-    <section className="border-y border-line/60 bg-night-2/40">
+    <section className="hidden border-y border-line/60 bg-night-2/40 sm:block">
       <div className="mx-auto max-w-page px-5 py-8">
         <p className="eyebrow mb-3">{t("mood.ask")}</p>
         <MoodPills showHint />
