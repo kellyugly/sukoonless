@@ -23,6 +23,7 @@ const MORE = [
   { href: "/lighter/", label: "Lighter", hint: "Small, kind jokes" },
   { href: "/whispers/", label: "Whispers", hint: "One anonymous line" },
   { href: "/no-contact/", label: "No contact", hint: "A private day counter" },
+  { href: "/no-contact/#dont-send", label: "Don't send it", hint: "Write it here instead" },
 ];
 
 const LANGS: { id: Lang; label: string; title: string }[] = [

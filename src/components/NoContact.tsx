@@ -7,6 +7,7 @@
 import { useEffect, useState } from "react";
 import { Paw } from "./Cat";
 import { LofiCatSitting } from "./LofiCat";
+import { UnsentTally } from "./DontSend";
 
 const KEY = "sukoonless:no-contact";
 
@@ -113,6 +114,7 @@ export function NoContactCounter() {
         <p className="eyebrow">Days of no contact</p>
         <p className="mt-4 font-serif text-[clamp(5rem,16vw,9rem)] leading-none text-paper tabular-nums">{n}</p>
         <p className="mt-2 text-muted">{n === 1 ? "day" : "days"} since {new Date(saved.start + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</p>
+        <UnsentTally />
 
         <p className="mx-auto mt-8 max-w-md font-serif text-xl leading-relaxed text-paper italic">
           {n === 0 ? "Today counts too. Tomorrow will be day one." : reached?.note}
