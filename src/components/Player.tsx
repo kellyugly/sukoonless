@@ -10,6 +10,7 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState } f
 import type { Song } from "@/lib/types";
 import { shuffle, ytThumb, ytWatch } from "@/lib/media";
 import { Vinyl } from "./Cat";
+import { LofiScene } from "./LofiScene";
 import { usePrefs } from "./Prefs";
 import { KEYS, loadLocal, saveLocal } from "@/lib/store";
 
@@ -145,6 +146,45 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     });
   }, [current]);
 
+  /* ---- bedside mode: screen kept awake (Screen Wake Lock API) ---- */
+  const [bedside, setBedside] = useState(false);
+  const [wakeOk, setWakeOk] = useState(true);
+  const wakeRef = useRef<{ release: () => Promise<void> } | null>(null);
+  const sleptRef = useRef(false); // the sleep timer ran out: let the screen rest
+  const releaseWake = useCallback(() => {
+    wakeRef.current?.release().catch(() => {});
+    wakeRef.current = null;
+  }, []);
+  const requestWake = useCallback(async () => {
+    const wl = (navigator as Navigator & { wakeLock?: { request: (t: "screen") => Promise<{ release: () => Promise<void> }> } }).wakeLock;
+    if (!wl) return setWakeOk(false);
+    if (sleptRef.current) return;
+    try {
+      wakeRef.current = await wl.request("screen");
+      setWakeOk(true);
+    } catch {
+      setWakeOk(false);
+    }
+  }, []);
+  useEffect(() => {
+    if (!bedside) return;
+    sleptRef.current = false;
+    requestWake();
+    // The browser drops the lock when the tab is hidden; ask again when it's back.
+    const onVis = () => document.visibilityState === "visible" && requestWake();
+    document.addEventListener("visibilitychange", onVis);
+    return () => {
+      document.removeEventListener("visibilitychange", onVis);
+      releaseWake();
+    };
+  }, [bedside, requestWake, releaseWake]);
+  const sleptNow = useCallback(() => {
+    sleptRef.current = true;
+    releaseWake();
+  }, [releaseWake]);
+  const sleptNowRef = useRef(sleptNow);
+  sleptNowRef.current = sleptNow;
+
   /* ---- sleep timer ---- */
   const [sleep, setSleep] = useState<Sleep>(null);
   const sleepRef = useRef<Sleep>(null);
@@ -152,10 +192,13 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [, setTick] = useState(0);
   const endSleep = useCallback((pause: boolean) => {
     const p = playerRef.current;
-    if (pause) p?.pauseVideo();
+    if (pause) {
+      p?.pauseVideo();
+      sleptNow();
+    }
     window.setTimeout(() => p?.setVolume(100), pause ? 600 : 0);
     setSleep(null);
-  }, []);
+  }, [sleptNow]);
   useEffect(() => {
     if (!sleep) return;
     const id = window.setInterval(() => {
@@ -238,6 +281,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               if (sleepRef.current?.kind === "song") {
                 setStatus("paused");
                 setSleep(null);
+                sleptNowRef.current();
                 window.setTimeout(() => playerRef.current?.setVolume(100), 600);
               } else advance(1);
             }
@@ -343,6 +387,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   };
   const shown = current ?? waiting?.song ?? null;
   const visible = !!shown;
+  const bedsideBtn = !waiting && current ? <BedsideButton onClick={() => setBedside(true)} /> : null;
   const sleepLabel =
     sleep?.kind === "time" ? `${Math.max(1, Math.ceil((sleep.endAt - Date.now()) / 60000))}m` : sleep?.kind === "song" ? "end of song" : "";
 
@@ -407,6 +452,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               <div className="-ml-2 flex items-center sm:hidden">
                 {shown && <FavButton song={shown} />}
                 {!waiting && <SleepMenu sleep={sleep} label={sleepLabel} onPick={setSleep} onOff={() => endSleep(false)} align="left" />}
+                {bedsideBtn}
               </div>
             </div>
 
@@ -414,6 +460,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               <span className="hidden sm:contents">
                 {shown && <FavButton song={shown} />}
                 {!waiting && <SleepMenu sleep={sleep} label={sleepLabel} onPick={setSleep} onOff={() => endSleep(false)} />}
+                {bedsideBtn}
               </span>
               <span className={waiting ? "hidden sm:contents" : "contents"}>
                 <IconBtn label="Previous" onClick={() => advance(-1)}>
@@ -459,7 +506,171 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
           </div>
         </div>
       </div>
+
+      {bedside && current && (
+        <Bedside
+          song={current}
+          playing={status === "playing"}
+          wakeOk={wakeOk}
+          onPrev={() => advance(-1)}
+          onToggle={toggle}
+          onNext={() => advance(1)}
+          onExit={() => setBedside(false)}
+          sleepMenu={<SleepMenu sleep={sleep} label={sleepLabel} onPick={setSleep} onOff={() => endSleep(false)} />}
+        />
+      )}
     </Ctx.Provider>
+  );
+}
+
+const BEDSIDE_NOTE_KEY = "sukoonless.bedsideNoteSeen";
+
+function BedsideButton({ onClick }: { onClick: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-label="Bedside mode"
+      title="Bedside mode"
+      className="flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full text-muted transition-colors hover:bg-white/5 hover:text-paper"
+    >
+      <svg viewBox="0 0 24 24" className="h-[17px] w-[17px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden>
+        <path d="M18 15.5A7.5 7.5 0 0 1 8.5 6a7.5 7.5 0 1 0 9.5 9.5Z" />
+        <path d="M18 3.5v3M16.5 5h3" strokeLinecap="round" />
+      </svg>
+    </button>
+  );
+}
+
+/** Full-screen, dimmed bedside view: the cat by the window, the song, a big clock and the sleep timer. */
+function Bedside({
+  song,
+  playing,
+  wakeOk,
+  onPrev,
+  onToggle,
+  onNext,
+  onExit,
+  sleepMenu,
+}: {
+  song: Song;
+  playing: boolean;
+  wakeOk: boolean;
+  onPrev: () => void;
+  onToggle: () => void;
+  onNext: () => void;
+  onExit: () => void;
+  sleepMenu: React.ReactNode;
+}) {
+  const [now, setNow] = useState(() => new Date());
+  const [controls, setControls] = useState(true);
+  const [note, setNote] = useState(false);
+  const hideRef = useRef<number | null>(null);
+  const exitRef = useRef(onExit);
+  exitRef.current = onExit;
+
+  const reveal = useCallback(() => {
+    setControls(true);
+    if (hideRef.current) window.clearTimeout(hideRef.current);
+    hideRef.current = window.setTimeout(() => setControls(false), 5000);
+  }, []);
+
+  useEffect(() => {
+    reveal();
+    const tick = window.setInterval(() => setNow(new Date()), 10000);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && exitRef.current();
+    document.addEventListener("keydown", onKey);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    if (!loadLocal<boolean>(BEDSIDE_NOTE_KEY, false)) {
+      setNote(true);
+      saveLocal(BEDSIDE_NOTE_KEY, true);
+    }
+    return () => {
+      window.clearInterval(tick);
+      if (hideRef.current) window.clearTimeout(hideRef.current);
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prev;
+    };
+  }, [reveal]);
+
+  const parts = new Intl.DateTimeFormat([], { hour: "numeric", minute: "2-digit" }).formatToParts(now);
+  const clock = parts.filter((p) => p.type !== "dayPeriod").map((p) => p.value).join("").trim();
+  const period = parts.find((p) => p.type === "dayPeriod")?.value ?? "";
+  const time = `${clock} ${period}`.trim();
+  const stop = (e: React.MouseEvent) => e.stopPropagation();
+
+  return (
+    <div role="dialog" aria-modal="true" aria-label="Bedside mode" className="fixed inset-0 z-[70] animate-fade-in bg-[#07080a] text-paper" onClick={reveal}>
+      <div className="mx-auto flex h-full max-w-md flex-col items-center justify-center gap-5 px-6 pt-10 pb-36 text-center">
+        <p className="font-serif text-7xl leading-none tracking-tight whitespace-nowrap tabular-nums sm:text-8xl" aria-label={`The time is ${time}`}>
+          {clock}
+          {period && <span className="ml-2 align-top text-xl tracking-normal text-muted">{period}</span>}
+        </p>
+        <div className="w-full max-w-[13rem] overflow-hidden rounded-[1.5rem] border border-line sm:max-w-[15rem]">
+          <LofiScene className="block w-full" spinning={playing} />
+        </div>
+        <div className="min-w-0">
+          <p className="font-serif text-2xl leading-snug">{song.title}</p>
+          <p className="mt-1 text-sm text-muted">{song.artist}</p>
+        </div>
+      </div>
+
+      {/* the room, dimmed */}
+      <div className="pointer-events-none absolute inset-0 bg-black/70" aria-hidden />
+
+      {(note || !wakeOk) && (
+        <div className="absolute inset-x-0 top-6 z-10 flex justify-center px-6" onClick={stop}>
+          <p className="max-w-sm rounded-2xl border border-line/70 bg-night-2/90 px-5 py-3 text-sm leading-relaxed text-paper/90">
+            {note && "Phones go quiet when the screen locks, so we'll keep it on and dim for you."}
+            {note && !wakeOk && " "}
+            {!wakeOk && "Leave your screen on and the music will keep going."}
+          </p>
+        </div>
+      )}
+
+      <button
+        type="button"
+        onClick={(e) => {
+          stop(e);
+          onExit();
+        }}
+        aria-label="Leave bedside mode"
+        className="absolute top-4 right-4 z-10 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full text-xl text-faint transition-colors hover:text-paper"
+      >
+        ×
+      </button>
+
+      <div
+        className={`absolute inset-x-0 bottom-0 z-10 flex justify-center pb-10 transition-opacity duration-500 ${controls ? "opacity-100" : "pointer-events-none opacity-0"}`}
+        onClick={stop}
+        aria-hidden={!controls}
+      >
+        <div className="flex items-center gap-3 rounded-full border border-line/70 bg-night-2/90 px-4 py-3 backdrop-blur-md">
+          <IconBtn label="Previous" onClick={onPrev}>
+            <path d="M6 4v16M20 5 9 12l11 7z" />
+          </IconBtn>
+          <button
+            type="button"
+            onClick={onToggle}
+            aria-label={playing ? "Pause" : "Play"}
+            className="relative flex h-14 w-14 cursor-pointer items-center justify-center rounded-full bg-amber text-night shadow-[0_0_30px_-6px_#d49a6a]"
+          >
+            <CatEars />
+            {playing ? (
+              <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor" aria-hidden><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
+            ) : (
+              <svg viewBox="0 0 24 24" className="ml-0.5 h-6 w-6" fill="currentColor" aria-hidden><path d="M7 4.5v15c0 .8.9 1.3 1.6.8l11-7.5c.6-.4.6-1.2 0-1.6l-11-7.5C7.9 3.2 7 3.7 7 4.5Z" /></svg>
+            )}
+          </button>
+          <IconBtn label="Next" onClick={onNext}>
+            <path d="M18 4v16M4 5l11 7-11 7z" />
+          </IconBtn>
+          <span className="mx-1 h-6 w-px bg-line" aria-hidden />
+          {sleepMenu}
+        </div>
+      </div>
+    </div>
   );
 }
 
