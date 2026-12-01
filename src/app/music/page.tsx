@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import { getMoodPicks, getSongs } from "@/lib/data";
 import { PageIntro } from "@/components/PageIntro";
+import { SupportCard } from "@/components/SupportCard";
 import { MusicFeed } from "@/components/Feeds";
 import { MoreText } from "@/components/MoreText";
 
@@ -16,6 +17,7 @@ export default function MusicPage() {
           rest="Press play and the rest keep going on their own."
         />
       </PageIntro>
+      <SupportCard className="mb-8" />
       <section className="mx-auto max-w-page px-5">
         <MusicFeed songs={getSongs()} picks={getMoodPicks()} />
       </section>

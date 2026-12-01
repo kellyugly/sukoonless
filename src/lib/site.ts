@@ -34,6 +34,14 @@ function parseFormLink(link: string) {
 
 const parsed = parseFormLink(WHISPER_PREFILLED_LINK);
 
+/**
+ * WHISPERS WALL — approved visitor whispers come from a Google Sheet.
+ *   In the sheet: File → Share → Publish to web → choose the sheet → "Comma-separated values (.csv)" → Publish.
+ *   Paste that link below. Columns: whisper, mood. Only rows you add there appear on the wall.
+ *   Until a real link is pasted, the wall shows the starter whispers only.
+ */
+export const WHISPERS_CSV_URL = "PASTE_CSV_URL";
+
 /** Link to the project on GitHub. Placeholder: put the real repository URL here. */
 export const GITHUB_URL = "https://github.com/YOUR-USERNAME/sukoonless";
 

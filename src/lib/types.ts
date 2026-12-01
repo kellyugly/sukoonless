@@ -149,6 +149,8 @@ export interface Whisper {
   date: string;
   /** true = written by the Sukoonless team to start the wall. */
   seed?: boolean;
+  /** true = sent by a visitor and approved in the whispers Google Sheet (never set in whispers.json). */
+  visitor?: boolean;
 }
 
 export const SHELF_KINDS = ["book", "poetry", "essay", "podcast"] as const;

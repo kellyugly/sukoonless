@@ -1,0 +1,54 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { useMood } from "./MoodProvider";
+import { loadLocal, saveLocal } from "@/lib/store";
+
+const DISMISS_KEY = "sukoonless.supportCardDismissed";
+
+/** A small, calm note with helplines, shown only while the mood is Grief or Lonely. Dismissible, remembered. */
+export function SupportCard({ className = "" }: { className?: string }) {
+  const { mood } = useMood();
+  const [ready, setReady] = useState(false);
+  const [dismissed, setDismissed] = useState(false);
+
+  useEffect(() => {
+    setDismissed(loadLocal<boolean>(DISMISS_KEY, false));
+    setReady(true);
+  }, []);
+
+  if (!ready || dismissed || (mood !== "grief" && mood !== "lonely")) return null;
+
+  const link = "text-paper underline decoration-line underline-offset-4 hover:decoration-amber";
+  return (
+    <div className={`mx-auto max-w-page px-5 ${className}`}>
+      <div role="note" className="flex animate-fade-in items-start gap-3 rounded-2xl border border-dusk/40 bg-dusk-soft px-5 py-3.5 text-sm leading-relaxed text-muted">
+        <p className="flex-1">
+          If tonight feels heavier than the blues: India Tele-MANAS{" "}
+          <a href="tel:14416" className={link}>
+            14416
+          </a>{" "}
+          · US{" "}
+          <a href="tel:988" className={link}>
+            988
+          </a>{" "}
+          ·{" "}
+          <a href="https://findahelpline.com" target="_blank" rel="noreferrer" className={link}>
+            findahelpline.com
+          </a>
+        </p>
+        <button
+          type="button"
+          onClick={() => {
+            setDismissed(true);
+            saveLocal(DISMISS_KEY, true);
+          }}
+          aria-label="Dismiss this note"
+          className="-mr-1 shrink-0 cursor-pointer rounded-full px-1.5 text-base leading-none text-faint hover:text-paper"
+        >
+          ×
+        </button>
+      </div>
+    </div>
+  );
+}
