@@ -35,6 +35,12 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
         </div>
         <div className="max-sm:order-1">
           <RandomTrack songs={songs} />
+          <div className="card mt-6 flex max-w-xl flex-wrap items-center justify-between gap-4 px-5 py-4">
+            <p className="font-serif text-lg text-paper">Don&apos;t know what you need tonight?</p>
+            <Link href="/tonight/" className="btn-ghost !py-2 text-sm">
+              Help me pick
+            </Link>
+          </div>
         </div>
         <div className="order-2 mt-7 sm:hidden">
           <p className="eyebrow mb-3">{t("mood.ask")}</p>

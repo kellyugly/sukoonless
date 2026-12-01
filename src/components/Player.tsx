@@ -37,6 +37,8 @@ interface PlayerCtx {
   toggleFav: (id: string) => void;
   /** Last 20 songs played, newest first. */
   recentIds: string[];
+  /** Start the sleep timer from elsewhere (e.g. the Tonight mix). */
+  startSleep: (mins: number) => void;
 }
 
 const Ctx = createContext<PlayerCtx | null>(null);
@@ -325,6 +327,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     isFav: (id: string) => favs.includes(id),
     toggleFav,
     recentIds,
+    startSleep: (mins: number) => setSleep({ kind: "time", endAt: Date.now() + mins * 60000, mins }),
   };
 
   // A returning visitor sees their last song waiting in the bar; nothing plays until they press play.

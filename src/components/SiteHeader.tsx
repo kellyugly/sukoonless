@@ -19,6 +19,7 @@ const NAV = [
 ];
 
 const MORE = [
+  { href: "/tonight/", label: "Tonight", hint: "Three questions, one small mix" },
   { href: "/lighter/", label: "Lighter", hint: "Small, kind jokes" },
   { href: "/whispers/", label: "Whispers", hint: "One anonymous line" },
   { href: "/no-contact/", label: "No contact", hint: "A private day counter" },
