@@ -75,12 +75,12 @@ export function YouTubeEmbed({
 }
 
 /** Lazy YouTube thumbnail that covers its box. */
-export function Thumb({ id, className = "", alt = "" }: { id: string; className?: string; alt?: string }) {
+export function Thumb({ id, className = "" }: { id: string; className?: string; alt?: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={ytThumb(id)}
-      alt={alt}
+      alt=""
       loading="lazy"
       decoding="async"
       className={`tame-thumb absolute inset-0 h-full w-full object-cover transition-[transform,filter] duration-700 group-hover:scale-[1.04] ${className}`}

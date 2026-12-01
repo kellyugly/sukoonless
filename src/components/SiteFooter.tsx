@@ -3,6 +3,7 @@ import { SleepingCat } from "./Cat";
 import { CatToggle } from "./CatToggle";
 import { SukoonReturns } from "./Welcome";
 import { ShareButton } from "./Share";
+import { GITHUB_URL } from "@/lib/site";
 
 export function SiteFooter() {
   return (
@@ -42,6 +43,7 @@ export function SiteFooter() {
             <li><Link className="hover:text-paper" href="/whispers/">Whispers wall</Link></li>
             <li><Link className="hover:text-paper" href="/no-contact/">No-contact counter</Link></li>
             <li><Link className="hover:text-paper" href="/contribute/">Contribute</Link></li>
+            <li><a className="hover:text-paper" href={GITHUB_URL} target="_blank" rel="noreferrer">View on GitHub ↗</a></li>
           </ul>
         </div>
 

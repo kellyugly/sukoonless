@@ -34,6 +34,9 @@ function parseFormLink(link: string) {
 
 const parsed = parseFormLink(WHISPER_PREFILLED_LINK);
 
+/** Link to the project on GitHub. Placeholder: put the real repository URL here. */
+export const GITHUB_URL = "https://github.com/YOUR-USERNAME/sukoonless";
+
 export const SITE = {
   whisperForm: parsed ?? { action: "", field: "", moodField: "" },
 };

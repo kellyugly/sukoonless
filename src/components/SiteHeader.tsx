@@ -82,7 +82,8 @@ export function SiteHeader() {
             type="button"
             aria-pressed={night}
             onClick={() => setNight(!night)}
-            title="3 AM mode: darker, warmer, stiller"
+            aria-label="3 AM mode: switch to a darker, warmer theme"
+            title="3 AM mode: switch to a darker, warmer, stiller theme"
             className={`flex cursor-pointer items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-xs transition-colors ${
               night ? "border-amber/60 bg-amber-soft text-paper" : "border-line text-muted hover:text-paper"
             }`}
