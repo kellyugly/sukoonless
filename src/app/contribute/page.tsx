@@ -65,7 +65,7 @@ export default function ContributePage() {
             <li>The build checks every entry; if something&apos;s off, it tells you exactly which line.</li>
           </ul>
         </div>
-        <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="text-sm text-paper underline decoration-line underline-offset-4 hover:decoration-amber">View on GitHub ↗</a>
+        {GITHUB_URL.startsWith("https://") && <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="text-sm text-paper underline decoration-line underline-offset-4 hover:decoration-amber">View on GitHub ↗</a>}
       </section>
     </>
   );

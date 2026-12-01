@@ -43,7 +43,7 @@ const parsed = parseFormLink(WHISPER_PREFILLED_LINK);
 export const WHISPERS_CSV_URL = "PASTE_CSV_URL";
 
 /** Link to the project on GitHub. Placeholder: put the real repository URL here. */
-export const GITHUB_URL = "https://github.com/YOUR-USERNAME/sukoonless";
+export const GITHUB_URL = "PASTE_REPO_URL"; // GitHub links stay hidden until this is a real https:// address
 
 export const SITE = {
   whisperForm: parsed ?? { action: "", field: "", moodField: "" },

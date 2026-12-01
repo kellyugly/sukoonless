@@ -43,7 +43,7 @@ export function SiteFooter() {
             <li><Link className="hover:text-paper" href="/whispers/">Whispers wall</Link></li>
             <li><Link className="hover:text-paper" href="/no-contact/">No-contact counter</Link></li>
             <li><Link className="hover:text-paper" href="/contribute/">Contribute</Link></li>
-            <li><a className="hover:text-paper" href={GITHUB_URL} target="_blank" rel="noreferrer">View on GitHub ↗</a></li>
+            {GITHUB_URL.startsWith("https://") && <li><a className="hover:text-paper" href={GITHUB_URL} target="_blank" rel="noreferrer">View on GitHub ↗</a></li>}
           </ul>
         </div>
 

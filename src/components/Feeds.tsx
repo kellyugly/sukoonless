@@ -306,10 +306,6 @@ export function DialoguesVault({ dialogues: all }: { dialogues: Dialogue[] }) {
             </Pill>
           ))}
         </FilterRow>
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
-          <p className="eyebrow w-24 shrink-0 pt-3">Mood</p>
-          <MoodPills className="min-w-0" />
-        </div>
       </div>
 
       <div className="mt-6 flex justify-end">
@@ -388,10 +384,6 @@ export function WatchFeed({ movies: all }: { movies: Movie[] }) {
           <Pill tone="dusk" active={format === "Film"} onClick={() => setFormat("Film")}>Films</Pill>
           <Pill tone="dusk" active={format === "Series"} onClick={() => setFormat("Series")}>Series</Pill>
         </FilterRow>
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
-          <p className="eyebrow w-24 shrink-0 pt-3">Mood</p>
-          <MoodPills className="min-w-0" />
-        </div>
       </div>
       <div className="mt-6 flex justify-end">
         <Count n={list.length} noun="title" />
