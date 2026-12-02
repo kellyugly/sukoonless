@@ -576,3 +576,21 @@
     display: none;
   }
 }
+
+/* ---- the calico's little routines ---- */
+.cat-step-a { animation: cat-step 0.56s ease-in-out infinite; }
+.cat-step-b { animation: cat-step 0.56s ease-in-out infinite reverse; }
+@keyframes cat-step { 0%, 100% { transform: rotate(14deg); } 50% { transform: rotate(-14deg); } }
+.cat-tail-wiggle { animation: cat-wiggle 0.7s ease-in-out infinite; }
+@keyframes cat-wiggle { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(8deg); } }
+.cat-ball { animation: cat-ball 1.6s ease-in-out infinite; }
+@keyframes cat-ball { 0%, 100% { transform: translateX(0) rotate(0deg); } 50% { transform: translateX(14px) rotate(80deg); } }
+.cat-bat { animation: cat-bat 1.6s ease-in-out infinite; }
+@keyframes cat-bat { 0%, 100% { transform: rotate(0deg); } 40% { transform: rotate(-16deg); } 55% { transform: rotate(6deg); } }
+.cat-ripple { animation: cat-ripple 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes cat-ripple { 0%, 100% { transform: scaleX(1); opacity: 0.7; } 50% { transform: scaleX(1.6); opacity: 0.25; } }
+.cat-stroll-bob { animation: cat-bob 0.56s ease-in-out infinite; }
+@keyframes cat-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+@media (prefers-reduced-motion: reduce) {
+  .cat-step-a, .cat-step-b, .cat-tail-wiggle, .cat-ball, .cat-bat, .cat-ripple, .cat-stroll-bob { animation: none; }
+}

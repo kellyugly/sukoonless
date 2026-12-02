@@ -9,6 +9,7 @@ import { PlayerProvider } from "@/components/Player";
 import { Analytics } from "@vercel/analytics/next";
 import { PrefsProvider } from "@/components/Prefs";
 import { GlassPaw } from "@/components/GlassPaw";
+import { CalicoStroll } from "@/components/CalicoStroll";
 import { InstallCard } from "@/components/InstallCard";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </main>
               <SiteFooter />
               <GlassPaw />
+              <CalicoStroll />
               <InstallCard />
             </PlayerProvider>
           </MoodProvider>

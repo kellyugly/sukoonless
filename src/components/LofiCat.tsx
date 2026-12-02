@@ -6,6 +6,7 @@
  * a warm rim light. All drawn in code; nothing copied.
  */
 import { useId } from "react";
+import { ChibiCat, ChibiFace } from "./ChibiCat";
 
 export type LofiCoat = "snow" | "cream" | "grey" | "ginger" | "black";
 
@@ -155,7 +156,8 @@ function Ear({ d, inner, c, base }: { d: string; inner: string; c: Coat; base?: 
 }
 
 /** A cat sitting side-on, upright and poised: front legs straight, haunch tucked, tail draped. */
-export function LofiCatSitting({ coat = "snow", className = "", glow = true }: { coat?: LofiCoat; className?: string; glow?: boolean }) {
+/** The earlier flat drawing, kept for reference. */
+export function LegacyLofiCatSitting({ coat = "snow", className = "", glow = true }: { coat?: LofiCoat; className?: string; glow?: boolean }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
   // One continuous side-on silhouette: neck, a long curved back, the round
@@ -220,7 +222,8 @@ export function LofiCatSitting({ coat = "snow", className = "", glow = true }: {
 }
 
 /** Lying on its back, paws up, showing toe beans — pure contentment. */
-export function LofiCatBelly({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
+/** The earlier flat drawing, kept for reference. */
+export function LegacyLofiCatBelly({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
   const pawUp = (x: number, y: number, r: number) => (
@@ -264,7 +267,8 @@ export function LofiCatBelly({ coat = "snow", className = "" }: { coat?: LofiCoa
 }
 
 /** Curled up asleep, a soft round loaf. */
-export function LofiCatLoaf({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
+/** The earlier flat drawing, kept for reference. */
+export function LegacyLofiCatLoaf({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
   return (
@@ -290,7 +294,8 @@ export function LofiCatLoaf({ coat = "snow", className = "" }: { coat?: LofiCoat
 }
 
 /** Just the face — for the logo. */
-export function LofiCatFace({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
+/** The earlier flat drawing, kept for reference. */
+export function LegacyLofiCatFace({ coat = "snow", className = "" }: { coat?: LofiCoat; className?: string }) {
   const id = useId().replace(/:/g, "");
   const c = COATS[coat];
   return (
@@ -304,4 +309,26 @@ export function LofiCatFace({ coat = "snow", className = "" }: { coat?: LofiCoat
       <Face x={50} y={58} s={0.95} c={c} />
     </svg>
   );
+}
+
+/* ---------------------------------------------------------------------------
+ * The cats the site uses now: the sticker-style house cat (see ChibiCat.tsx).
+ * Same names as before, so every page picks them up.
+ * ------------------------------------------------------------------------- */
+
+export function LofiCatSitting({ className = "", glow = true }: { coat?: LofiCoat; className?: string; glow?: boolean }) {
+  return <ChibiCat coat="snow" pose="sit" glow={glow} className={className} />;
+}
+
+export function LofiCatLoaf({ className = "" }: { coat?: LofiCoat; className?: string }) {
+  return <ChibiCat coat="snow" pose="loaf" className={className} />;
+}
+
+/** Belly-up was retired; she naps instead. */
+export function LofiCatBelly({ className = "" }: { coat?: LofiCoat; className?: string }) {
+  return <ChibiCat coat="snow" pose="loaf" className={className} />;
+}
+
+export function LofiCatFace({ className = "" }: { coat?: LofiCoat; className?: string }) {
+  return <ChibiFace coat="snow" className={className} />;
 }
