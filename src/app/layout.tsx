@@ -8,7 +8,6 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { PlayerProvider } from "@/components/Player";
 import { Analytics } from "@vercel/analytics/next";
 import { PrefsProvider } from "@/components/Prefs";
-import { GlassPaw } from "@/components/GlassPaw";
 import { CalicoStroll } from "@/components/CalicoStroll";
 import { InstallCard } from "@/components/InstallCard";
 
@@ -67,7 +66,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 {children}
               </main>
               <SiteFooter />
-              <GlassPaw />
               <CalicoStroll />
               <InstallCard />
             </PlayerProvider>

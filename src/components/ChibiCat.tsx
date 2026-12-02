@@ -235,6 +235,10 @@ function BodyPatches({ id, clip, dy = 0 }: { id: string; clip: string; dy?: numb
 
 /* ------------------------------------------------------------------ cat */
 
+/** Sitting body: broad shoulders under the head, a round haunch on the near side, flat on the ground. */
+const SIT_BODY =
+  "M100 112 C80 118 64 134 58 154 C48 166 46 186 56 196 C60 200 68 201 78 201 L166 201 C176 201 182 196 182 184 C182 156 174 128 158 114 C140 104 116 104 100 112 Z";
+
 export function ChibiCat({
   coat = "snow",
   pose = "sit",
@@ -256,24 +260,35 @@ export function ChibiCat({
   let art: React.ReactNode;
 
   if (pose === "sit") {
-    // Sitting tall, three-quarter view, tail wrapped round the front paws.
-    const body = "M74 199 C48 199 44 170 54 144 C64 120 88 108 116 108 C146 108 168 126 172 154 C176 182 164 199 146 199 Z";
+    // Sitting like a real cat, three-quarter view: a round haunch on the near side, a broad chest,
+    // two sturdy front legs straight down to the paws, tail wrapped round in front.
     art = (
       <>
         {shadow}
-        <Tail d="M64 184 C36 186 32 200 68 199 C102 198 132 199 158 195" pal={pal} coat={coat} id={id} className="cat-tail-sway" origin="66px 186px" />
-        <path d={body} fill={`url(#${id}-body)`} stroke={pal.line} strokeWidth="2.8" strokeLinejoin="round" />
+        <path d={SIT_BODY} fill={`url(#${id}-body)`} stroke={pal.line} strokeWidth="2.8" strokeLinejoin="round" />
         {coat === "calico" && (
           <g clipPath={`url(#${id}-sitclip)`}>
-            <path d="M54 140 C62 118 86 110 98 122 C108 134 96 156 78 160 C64 162 52 154 54 140 Z" fill={ORANGE} />
-            <path d="M144 132 C156 130 168 144 166 162 C154 166 142 158 140 146 Z" fill={BLACK} />
+            <path d="M48 150 C56 126 84 118 98 132 C110 146 100 170 80 178 C62 184 44 172 48 150 Z" fill={ORANGE} />
+            <path d="M152 120 C166 124 180 146 178 170 C166 172 154 162 150 146 Z" fill={BLACK} />
+            <path d="M66 186 C76 180 90 184 92 196 L64 198 Z" fill={GREY} />
           </g>
         )}
-        <path d="M74 150 C86 140 104 146 108 166 C110 180 104 192 96 196" stroke={pal.line} strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.7" />
-        <path d="M116 120 C132 132 140 160 136 192" stroke={pal.shade} strokeWidth="10" fill="none" strokeLinecap="round" opacity="0.6" />
-        <FrontPaw x={118} y={194} pal={pal} />
-        <FrontPaw x={144} y={194} pal={pal} />
-        {head("translate(124 74)")}
+        {/* shade on the far side and under the chest */}
+        <path d="M62 176 C58 160 64 144 74 134" stroke={pal.shade} strokeWidth="9" fill="none" strokeLinecap="round" opacity="0.7" />
+        <path d="M168 132 C176 150 178 176 172 194" stroke={pal.shade} strokeWidth="8" fill="none" strokeLinecap="round" opacity="0.7" />
+        {/* the round haunch */}
+        <path d="M58 172 C60 150 80 142 96 150 C108 158 110 178 104 196" stroke={pal.line} strokeWidth="2.2" fill="none" strokeLinecap="round" opacity="0.8" />
+        {/* soft chest fluff */}
+        <ellipse cx="136" cy="140" rx="24" ry="20" fill="#ffffff" opacity="0.85" />
+        {/* two front legs */}
+        <path d="M112 162 C111 176 111 186 112 194" stroke={pal.line} strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.75" />
+        <path d="M136 168 C136 180 136 188 136 194" stroke={pal.line} strokeWidth="1.8" fill="none" strokeLinecap="round" opacity="0.55" />
+        <path d="M160 162 C161 176 161 186 160 194" stroke={pal.line} strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.75" />
+        <path d="M117 160 C116 174 116 186 117 194" stroke={pal.shade} strokeWidth="4" fill="none" strokeLinecap="round" opacity="0.6" />
+        <Tail d="M60 182 C42 190 52 200 88 199 C116 198 142 198 170 196" pal={pal} coat={coat} id={id} className="cat-tail-sway" origin="60px 186px" />
+        <FrontPaw x={124} y={197} pal={pal} />
+        <FrontPaw x={149} y={197} pal={pal} />
+        {head("translate(132 76)")}
       </>
     );
   } else if (pose === "loaf") {
@@ -386,7 +401,7 @@ export function ChibiCat({
   const clips = (
     <defs>
       <clipPath id={`${id}-sitclip`}>
-        <path d="M74 199 C48 199 44 170 54 144 C64 120 88 108 116 108 C146 108 168 126 172 154 C176 182 164 199 146 199 Z" />
+        <path d={SIT_BODY} />
       </clipPath>
       <clipPath id={`${id}-loafclip`}>
         <path d="M34 170 C30 132 74 112 124 114 C174 116 206 138 204 168 C202 194 168 200 120 200 C72 200 38 196 34 170 Z" />
