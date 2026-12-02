@@ -10,6 +10,7 @@ import { hash, spotifySearch, spotifyTrack, ytWatch } from "@/lib/media";
 import { Thumb, YouTubeEmbed } from "./Embeds";
 import { FavButton, usePlayer } from "./Player";
 import { StoryButton } from "./StoryShare";
+import { SendButton } from "./SendToSomeone";
 import { MoodArt, Paw, Vinyl } from "./Cat";
 
 export function MoodTags({ moods, className = "" }: { moods: MoodId[]; className?: string }) {
@@ -93,7 +94,8 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
             </a>
           </div>
         </div>
-        <div className="mt-3">
+        <div className="mt-3 flex flex-wrap gap-2">
+          <SendButton id={song.id} title={song.title} />
           <StoryButton song={song} />
         </div>
       </div>
@@ -227,6 +229,7 @@ export function DialogueCard({ d, large = false }: { d: Dialogue; large?: boolea
           )}
           <ActionButton onClick={onCopy}>{t("card.copy")}</ActionButton>
           <ActionButton onClick={onShare}>{t("card.share")}</ActionButton>
+          <SendButton id={d.id} title={`${d.title} · ${d.character}`} />
           <StoryButton dialogue={d} />
           <span className="ml-1 text-xs text-amber" role="status" aria-live="polite">
             {status}
