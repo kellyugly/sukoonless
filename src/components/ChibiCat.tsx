@@ -429,3 +429,161 @@ export function ChibiFace({ coat = "snow", className = "" }: { coat?: ChibiCoat;
     </svg>
   );
 }
+
+/* -------------------------------------------------------- the walk cycle */
+
+const WALK_BODY = "M38 124 C38 100 70 92 110 94 C150 96 172 106 174 128 C176 154 150 164 110 164 C70 164 38 152 38 124 Z";
+const GROUND = 195; // where the ankle sits when a paw is planted
+const L1 = 21; // upper leg
+const L2 = 20; // lower leg
+export const WALK = { stride: 40, duty: 0.62 };
+
+/** Where one paw is, relative to its hip, at gait phase p (0..1). Stance: planted, sliding back. Swing: lifted, reaching forward. */
+function footAt(p: number, k: number, lift: number) {
+  const half = (WALK.stride * k) / 2;
+  const q = ((p % 1) + 1) % 1;
+  if (q < WALK.duty) return { x: half - 2 * half * (q / WALK.duty), y: 0 };
+  const t = (q - WALK.duty) / (1 - WALK.duty);
+  const e = t * t * (3 - 2 * t);
+  return { x: -half + 2 * half * e, y: -lift * k * Math.sin(Math.PI * t) };
+}
+
+/** Two-bone leg: the joint always bends backwards (elbow and hock), as a cat's legs do. */
+function leg(hx: number, hy: number, fx: number, fy: number) {
+  const dx = fx - hx;
+  const dy = fy - hy;
+  const d = Math.min(Math.hypot(dx, dy), L1 + L2 - 0.5);
+  const base = Math.atan2(dy, dx);
+  const a = Math.acos(Math.max(-1, Math.min(1, (L1 * L1 + d * d - L2 * L2) / (2 * L1 * d))));
+  const jx = hx + L1 * Math.cos(base + a);
+  const jy = hy + L1 * Math.sin(base + a);
+  return { jx, jy };
+}
+
+interface LegPose {
+  hx: number;
+  hy: number;
+  jx: number;
+  jy: number;
+  fx: number;
+  fy: number;
+  up: boolean;
+}
+
+function legPose(hx: number, hy: number, p: number, k: number, lift: number): LegPose {
+  const f = footAt(p, k, lift);
+  const fx = hx + f.x;
+  const fy = GROUND + f.y;
+  const { jx, jy } = leg(hx, hy, fx, fy);
+  return { hx, hy, jx, jy, fx, fy, up: f.y < -1.5 };
+}
+
+function Paw({ l, pal, far }: { l: LegPose; pal: Palette; far?: boolean }) {
+  // a lifted paw tips its toes down a little and shows its bean
+  const tilt = l.up ? 22 : 0;
+  return (
+    <g transform={`rotate(${tilt} ${l.fx} ${l.fy})`}>
+      <ellipse cx={l.fx + 3} cy={l.fy + 1} rx={9.5} ry={5.2} fill={far ? pal.shade : pal.fur} stroke={pal.line} strokeWidth="2.2" />
+      {!far && <path d={`M${l.fx + 1} ${l.fy - 2.5} v2.6 M${l.fx + 5.5} ${l.fy - 2.5} v2.6`} stroke={pal.line} strokeWidth="1" strokeLinecap="round" opacity="0.55" />}
+      {l.up && !far && <ellipse cx={l.fx + 3} cy={l.fy + 4.4} rx={4.6} ry={1.8} fill={pal.bean} />}
+    </g>
+  );
+}
+
+/**
+ * One frame of a natural walk. `phase` runs 0→1 per stride cycle; `amount` (0..1) is how far she
+ * is into walking (0 = standing still). Legs move in a cat's lateral sequence
+ * (back-left, front-left, back-right, front-right), the body rises and dips twice per cycle,
+ * the head stays steady and the tail sways a beat behind.
+ */
+export function ChibiWalk({ coat = "calico", phase, amount = 1, className = "" }: { coat?: ChibiCoat; phase: number; amount?: number; className?: string }) {
+  const id = useId().replace(/:/g, "");
+  const pal = PAL[coat];
+  const k = Math.max(0, Math.min(1, amount));
+  const tau = Math.PI * 2;
+  const bob = 1.6 * k * Math.cos(2 * tau * phase);
+  const pitch = 1.1 * k * Math.sin(tau * phase);
+  const lift = 18 + bob;
+  // hips and shoulders ride with the body
+  const nearHind = legPose(70, 160 + bob, phase, k, 8);
+  const nearFore = legPose(142, 158 + bob, phase + 0.25, k, 10);
+  const farHind = legPose(82, 158 + bob, phase + 0.5, k, 8);
+  const farFore = legPose(154, 156 + bob, phase + 0.75, k, 10);
+  const sway = 6 * k * Math.sin(tau * phase - 1.3) + 2 * Math.sin(tau * phase * 0.5);
+  const tip = 4 * Math.sin(tau * phase - 2.4);
+  const tail = `M44 136 C22 128 ${17 + tip} 102 ${30 + tip} ${82 - Math.abs(tip) * 0.5}`;
+  const outline = (l: LegPose, w1: number, w2: number) => (
+    <>
+      <path d={`M${l.hx} ${l.hy} L${l.jx} ${l.jy}`} stroke={pal.line} strokeWidth={w1 + 4.6} strokeLinecap="round" fill="none" />
+      <path d={`M${l.jx} ${l.jy} L${l.fx} ${l.fy}`} stroke={pal.line} strokeWidth={w2 + 4.6} strokeLinecap="round" fill="none" />
+    </>
+  );
+  const fill = (l: LegPose, w1: number, w2: number, colour: string) => (
+    <>
+      <path d={`M${l.hx} ${l.hy} L${l.jx} ${l.jy}`} stroke={colour} strokeWidth={w1} strokeLinecap="round" fill="none" />
+      <path d={`M${l.jx} ${l.jy} L${l.fx} ${l.fy}`} stroke={colour} strokeWidth={w2} strokeLinecap="round" fill="none" />
+    </>
+  );
+
+  return (
+    <svg viewBox="0 0 250 210" className={className} aria-hidden>
+      <Defs id={id} pal={pal} coat={coat} />
+      <defs>
+        <clipPath id={`${id}-wclip`}>
+          <path d={WALK_BODY} />
+        </clipPath>
+      </defs>
+      <ellipse cx="114" cy="201" rx={70 + 4 * k * Math.cos(2 * tau * phase)} ry="6" fill="#000" opacity="0.26" />
+      <g transform={`rotate(${pitch.toFixed(2)} 110 160)`}>
+        {/* far legs, in shade, behind everything */}
+        {outline(farHind, 19, 14)}
+        {fill(farHind, 19, 14, pal.shade)}
+        <Paw l={farHind} pal={pal} far />
+        {outline(farFore, 16, 14)}
+        {fill(farFore, 16, 14, pal.shade)}
+        <Paw l={farFore} pal={pal} far />
+        {/* near legs: outline first, so the body hides the join */}
+        {outline(nearHind, 21, 15)}
+        {outline(nearFore, 17, 15)}
+        <g transform={`rotate(${sway.toFixed(2)} 44 136)`}>
+          <Tail d={tail} pal={pal} coat={coat} id={id} />
+        </g>
+        <g transform={`translate(0 ${lift.toFixed(2)})`}>
+          <path d={WALK_BODY} fill={`url(#${id}-body)`} stroke={pal.line} strokeWidth="2.8" strokeLinejoin="round" />
+          {coat === "calico" && (
+            <g clipPath={`url(#${id}-wclip)`}>
+              <BodyPatchesRaw />
+            </g>
+          )}
+          <path d="M58 150 C90 164 140 164 166 146" stroke={pal.shade} strokeWidth="9" fill="none" strokeLinecap="round" opacity="0.6" />
+        </g>
+        {fill(nearHind, 21, 15, pal.fur)}
+        {fill(nearFore, 17, 15, pal.fur)}
+        {/* the thigh's curve, turning with the back leg */}
+        <path
+          d={`M54 ${148 + bob} C62 ${138 + bob} ${82 + (nearHind.jx - 70) * 0.25} ${140 + bob} ${86 + (nearHind.jx - 70) * 0.3} ${158 + bob}`}
+          stroke={pal.line}
+          strokeWidth="1.8"
+          fill="none"
+          strokeLinecap="round"
+          opacity="0.55"
+        />
+        <Paw l={nearHind} pal={pal} />
+        <Paw l={nearFore} pal={pal} />
+        <Head id={id} pal={pal} coat={coat} transform={`translate(176 ${(100 + bob * 0.45).toFixed(2)}) rotate(${(1.4 * k * Math.sin(2 * tau * phase + 0.6)).toFixed(2)}) scale(0.94)`} />
+      </g>
+    </svg>
+  );
+}
+
+/** The calico patches for the standing body (unshifted). */
+function BodyPatchesRaw() {
+  return (
+    <>
+      <path d="M70 90 C96 84 128 88 142 100 C150 108 140 122 120 124 C98 126 76 118 66 108 Z" fill={ORANGE} />
+      <path d="M100 104 C116 108 132 110 142 104" stroke={ORANGE_D} strokeWidth="4" fill="none" opacity="0.4" strokeLinecap="round" />
+      <path d="M30 112 C40 98 58 96 66 108 C72 120 64 136 48 138 C36 140 26 128 30 112 Z" fill={BLACK} />
+      <path d="M118 140 C128 134 144 138 146 150 C148 160 134 166 124 160 C116 156 112 146 118 140 Z" fill={GREY} />
+    </>
+  );
+}
