@@ -114,6 +114,19 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
   const current = queue[index] ?? null;
 
+  /* ---- online / offline ---- */
+  const [offline, setOffline] = useState(false);
+  useEffect(() => {
+    const sync = () => setOffline(!navigator.onLine);
+    sync();
+    window.addEventListener("online", sync);
+    window.addEventListener("offline", sync);
+    return () => {
+      window.removeEventListener("online", sync);
+      window.removeEventListener("offline", sync);
+    };
+  }, []);
+
   /* ---- remembered on this device only (localStorage) ---- */
   const [favs, setFavs] = useState<string[]>([]);
   const [recentIds, setRecentIds] = useState<string[]>([]);
@@ -387,6 +400,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   };
   const shown = current ?? waiting?.song ?? null;
   const visible = !!shown;
+  const OFFLINE = "No internet right now. The songs will wait; the lines and reads are still here.";
   const bedsideBtn = !waiting && current ? <BedsideButton onClick={() => setBedside(true)} /> : null;
   const sleepLabel =
     sleep?.kind === "time" ? `${Math.max(1, Math.ceil((sleep.endAt - Date.now()) / 60000))}m` : sleep?.kind === "song" ? "end of song" : "";
@@ -395,6 +409,12 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     <Ctx.Provider value={value}>
       {children}
       {visible && <div className="h-28 sm:h-32" aria-hidden />}
+      {/* offline with nothing in the player: a slim, quiet strip in its place */}
+      {offline && !visible && (
+        <div role="status" className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-night-2/95 px-5 py-3 text-center text-sm text-amber backdrop-blur-lg">
+          {OFFLINE}
+        </div>
+      )}
 
       <div
         role="region"
@@ -428,7 +448,11 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
             </div>
 
             <div className="min-w-0 flex-1">
-              {waiting ? (
+              {offline ? (
+                <p className="text-xs leading-snug text-amber" role="status">
+                  {OFFLINE}
+                </p>
+              ) : waiting ? (
                 <p className="eyebrow flex items-center gap-2 !text-[0.62rem]">
                   <Vinyl className="h-3.5 w-3.5" /> Pick up where you left off
                 </p>

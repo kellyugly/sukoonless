@@ -9,6 +9,7 @@ import { PlayerProvider } from "@/components/Player";
 import { Analytics } from "@vercel/analytics/next";
 import { PrefsProvider } from "@/components/Prefs";
 import { GlassPaw } from "@/components/GlassPaw";
+import { InstallCard } from "@/components/InstallCard";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const lora = Lora({ subsets: ["latin"], variable: "--font-lora", style: ["normal", "italic"], display: "swap" });
@@ -35,6 +36,9 @@ export const metadata: Metadata = {
     description: "For the ones who are sukoon-less tonight.",
     images: [SHARE_IMAGE],
   },
+  manifest: "/manifest.webmanifest",
+  icons: { icon: [{ url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" }], apple: "/apple-touch-icon.png" },
+  appleWebApp: { capable: true, title: "Sukoonless", statusBarStyle: "black-translucent" },
   // YouTube's embedded player needs to know which site it's on.
   referrer: "strict-origin-when-cross-origin",
 };
@@ -63,6 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </main>
               <SiteFooter />
               <GlassPaw />
+              <InstallCard />
             </PlayerProvider>
           </MoodProvider>
         </PrefsProvider>
