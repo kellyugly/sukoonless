@@ -137,7 +137,9 @@ export function DontSend() {
                 {confirmAll ? (
                   <div className="card flex flex-wrap items-center gap-3 p-4 text-sm text-muted">
                     <span>
-                      Let all {drafts.length} go? They&apos;ll be gone from this browser.
+                      {drafts.length === 1
+                        ? "Let it go? It'll be gone from this browser."
+                        : `Let all ${drafts.length} go? They'll be gone from this browser.`}
                     </span>
                     <button
                       type="button"
@@ -147,7 +149,7 @@ export function DontSend() {
                       }}
                       className="btn-ghost !py-1.5 text-sm"
                     >
-                      Yes, let them go
+                      {drafts.length === 1 ? "Yes, let it go" : "Yes, let them go"}
                     </button>
                     <button type="button" onClick={() => setConfirmAll(false)} className="cursor-pointer text-sm text-muted underline decoration-line underline-offset-4 hover:text-paper">
                       Not yet

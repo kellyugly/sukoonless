@@ -643,12 +643,11 @@ function Bedside({
       {/* the room, dimmed */}
       <div className="pointer-events-none absolute inset-0 bg-black/70" aria-hidden />
 
+      {/* one note at a time, low down above the controls so it never covers the clock */}
       {(note || !wakeOk) && (
-        <div className="absolute inset-x-0 top-6 z-10 flex justify-center px-6" onClick={stop}>
-          <p className="max-w-sm rounded-2xl border border-line/70 bg-night-2/90 px-5 py-3 text-sm leading-relaxed text-paper/90">
-            {note && "Phones go quiet when the screen locks, so we'll keep it on and dim for you."}
-            {note && !wakeOk && " "}
-            {!wakeOk && "Leave your screen on and the music will keep going."}
+        <div className="absolute inset-x-0 bottom-32 z-10 flex justify-center px-6" onClick={stop}>
+          <p className="max-w-sm rounded-2xl border border-line/70 bg-night-2/90 px-5 py-3 text-center text-sm leading-relaxed text-paper/90">
+            {wakeOk ? "Phones go quiet when the screen locks, so we'll keep it on and dim for you." : "Leave your screen on and the music will keep going."}
           </p>
         </div>
       )}
