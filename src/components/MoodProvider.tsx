@@ -42,6 +42,15 @@ export function MoodProvider({ children }: { children: React.ReactNode }) {
 
   const setMood = useCallback((m: MoodId | null) => {
     setMoodState(m);
+    // Keep the mood in the address bar (no reload), so a copied link carries it.
+    try {
+      const u = new URL(window.location.href);
+      if (m) u.searchParams.set("mood", m);
+      else u.searchParams.delete("mood");
+      window.history.replaceState(null, "", u.toString());
+    } catch {
+      /* ignore */
+    }
     try {
       if (m) window.localStorage.setItem(KEY, m);
       else window.localStorage.removeItem(KEY);

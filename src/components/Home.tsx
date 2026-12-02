@@ -15,6 +15,7 @@ import { ShareButton } from "./Share";
 import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
 import { SukoonMark, WELCOME_LINE } from "./Welcome";
 import { FilterBar } from "./FilterBar";
+import { OpenMoodPage } from "./MoodPage";
 
 /* ------------------------------------------------------------------ Hero */
 
@@ -45,6 +46,7 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
         <div className="order-2 mt-7 sm:hidden">
           <p className="eyebrow mb-3">{t("mood.ask")}</p>
           <MoodPills />
+          <OpenMoodPage className="mt-3" />
         </div>
       </div>
       <div className="relative mx-auto w-full max-w-md lg:max-w-none">
@@ -166,6 +168,7 @@ export function MoodBar() {
       <div className="mx-auto max-w-page px-5 py-8">
         <p className="eyebrow mb-3">{t("mood.ask")}</p>
         <MoodPills showHint />
+        <OpenMoodPage className="mt-2" />
       </div>
     </section>
   );

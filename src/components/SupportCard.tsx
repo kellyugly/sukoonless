@@ -3,13 +3,16 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useMood } from "./MoodProvider";
+import type { MoodId } from "@/lib/types";
 import { loadLocal, saveLocal } from "@/lib/store";
 
 const DISMISS_KEY = "sukoonless.supportCardDismissed";
 
 /** A small, calm note with helplines, shown only while the mood is Grief or Lonely. Dismissible, remembered. */
-export function SupportCard({ className = "" }: { className?: string }) {
-  const { mood } = useMood();
+export function SupportCard({ className = "", mood: forMood }: { className?: string; mood?: MoodId }) {
+  const { mood: chosen } = useMood();
+  // A mood page passes its own mood; everywhere else the visitor's chosen mood decides.
+  const mood = forMood ?? chosen;
   const [ready, setReady] = useState(false);
   const [dismissed, setDismissed] = useState(false);
 
@@ -18,8 +21,8 @@ export function SupportCard({ className = "" }: { className?: string }) {
     setReady(true);
   }, []);
 
-  if (ready && (mood === "betrayal-anger" || mood === "letting-go")) return <DontSendNudge className={className} />;
-  if (!ready || dismissed || (mood !== "grief" && mood !== "lonely")) return null;
+  if (!forMood && ready && (mood === "betrayal-anger" || mood === "letting-go")) return <DontSendNudge className={className} />;
+  if (!ready || (dismissed && !forMood) || (mood !== "grief" && mood !== "lonely")) return null;
 
   const link = "text-paper underline decoration-line underline-offset-4 hover:decoration-amber";
   return (
