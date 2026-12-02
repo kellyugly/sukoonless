@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { MOOD_IDS } from "@/lib/types";
-import { moodOf } from "@/lib/moodPages";
+import { moodOf, moodPhrase } from "@/lib/moodPages";
+import type { MoodId } from "@/lib/types";
 import { LofiCatSitting } from "@/components/LofiCat";
 import { SukoonMark } from "@/components/Welcome";
 
@@ -28,7 +29,7 @@ export default async function OgMood({ params }: { params: Promise<{ id: string 
       </div>
       <div className="flex-1 pr-20 pl-8">
         <p className="eyebrow !text-[0.95rem]">Songs, lines and films for</p>
-        <p className="mt-5 font-serif text-[6.2rem] leading-[1.02] tracking-tight text-paper">{m.label}</p>
+        <p className="mt-5 font-serif text-[4.6rem] leading-[1.05] tracking-tight text-paper">{moodPhrase(m.id as MoodId)}</p>
         <p className="mt-6 max-w-[34rem] font-serif text-[1.9rem] leading-snug text-muted italic">{m.hint}</p>
         <div className="mt-10 flex items-center gap-3">
           <SukoonMark />

@@ -102,7 +102,8 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
 }
 
 /** Compact row for tracklists. */
-export function SongRow({ song, queue, n }: { song: Song; queue: Song[]; n: number }) {
+/** wrapOnPhone: under 640px, a 64px thumbnail and titles that wrap to two lines instead of being cut. */
+export function SongRow({ song, queue, n, wrapOnPhone = false }: { song: Song; queue: Song[]; n: number; wrapOnPhone?: boolean }) {
   const { play, current, status } = usePlayer();
   const isCurrent = current?.id === song.id;
   return (
@@ -113,9 +114,9 @@ export function SongRow({ song, queue, n }: { song: Song; queue: Song[]; n: numb
         className={`group flex min-w-0 flex-1 cursor-pointer items-center gap-4 rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-white/[0.03] ${isCurrent ? "bg-amber-soft" : ""}`}
       >
         <span className="w-6 text-right text-xs text-faint tabular-nums">{isCurrent && status === "playing" ? <Equalizer /> : n}</span>
-        <span className="relative h-12 w-20 shrink-0 overflow-hidden rounded-md bg-night-3">{song.youtubeId && <Thumb id={song.youtubeId} />}</span>
+        <span className={`relative h-12 w-20 shrink-0 overflow-hidden rounded-md bg-night-3 ${wrapOnPhone ? "max-sm:h-9 max-sm:w-16" : ""}`}>{song.youtubeId && <Thumb id={song.youtubeId} />}</span>
         <span className="min-w-0 flex-1">
-          <span className={`block truncate font-serif text-base ${isCurrent ? "text-amber" : "text-paper"}`}>{song.title}</span>
+          <span className={`block font-serif text-base ${wrapOnPhone ? "max-sm:line-clamp-2 sm:truncate" : "truncate"} ${isCurrent ? "text-amber" : "text-paper"}`}>{song.title}</span>
           <span className="block truncate text-xs text-muted">
             {song.artist} · {song.album}
           </span>

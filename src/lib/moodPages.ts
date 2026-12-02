@@ -6,8 +6,20 @@ import { MOODS } from "./moods";
 
 export const moodOf = (id: string) => MOODS.find((m) => m.id === id);
 
-/** "grief", "betrayal & anger", "3 AM blues": the mood's name as it reads mid-sentence. */
-export const moodPhrase = (label: string) => label.toLowerCase().replace(/^3 am/, "3 AM");
+/** How each mood reads after "Songs, lines and films for". */
+export const MOOD_PHRASES: Record<MoodId, string> = {
+  sukoon: "finding a little sukoon",
+  "3am-blues": "the 3 AM blues",
+  "quiet-ache": "a quiet ache",
+  "betrayal-anger": "betrayal and anger",
+  "letting-go": "letting go",
+  nostalgia: "nostalgia",
+  lonely: "lonely nights",
+  grief: "grief",
+  "burnt-out": "when you're burnt out",
+  homesick: "homesick nights",
+};
+export const moodPhrase = (id: MoodId) => MOOD_PHRASES[id];
 
 export function picksFor(
   mood: MoodId,

@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const m = moodOf(id);
   if (!m) return {};
-  return pageMeta(`Songs, lines and films for ${moodPhrase(m.label)}`, m.hint, { path: `/mood/${m.id}/`, image: `/og/mood-${m.id}.png` });
+  return pageMeta(`Songs, lines and films for ${moodPhrase(m.id as MoodId)}`, m.hint, { path: `/mood/${m.id}/`, image: `/og/mood-${m.id}.png` });
 }
 
 function Section({ title, href, children }: { title: string; href: string; children: React.ReactNode }) {
@@ -60,7 +60,7 @@ export default async function MoodPage({ params }: { params: Promise<{ id: strin
           <PlayThese songs={songs} />
           <ol className="card mt-5 divide-y divide-line/50 p-2">
             {songs.map((s, i) => (
-              <SongRow key={s.id} song={s} queue={songs} n={i + 1} />
+              <SongRow key={s.id} song={s} queue={songs} n={i + 1} wrapOnPhone />
             ))}
           </ol>
         </Section>
