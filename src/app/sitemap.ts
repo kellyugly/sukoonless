@@ -5,7 +5,7 @@ import { getArticles } from "@/lib/data";
 
 export const dynamic = "force-static";
 
-const PAGES = ["/", "/music/", "/dialogues/", "/watch/", "/reads/", "/lighter/", "/whispers/", "/no-contact/", "/tonight/", "/contribute/"];
+const PAGES = ["/", "/music/", "/coke-studio/", "/dialogues/", "/watch/", "/reads/", "/lighter/", "/whispers/", "/no-contact/", "/tonight/", "/contribute/"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

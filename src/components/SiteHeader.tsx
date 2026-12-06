@@ -9,10 +9,12 @@ import { useMood } from "./MoodProvider";
 import { moodLabel } from "@/lib/moods";
 import { SukoonMark } from "./Welcome";
 import { ShareButton } from "./Share";
+import { openPalette } from "./CommandPalette";
 import type { Lang } from "@/lib/i18n";
 
 const NAV = [
   { href: "/music/", label: "Music" },
+  { href: "/coke-studio/", label: "Coke Studio" },
   { href: "/dialogues/", label: "Dialogues" },
   { href: "/watch/", label: "Watch" },
   { href: "/reads/", label: "Reads", also: ["/shelf/"] },
@@ -129,6 +131,20 @@ export function SiteHeader() {
         </div>
 
         <div className="ml-auto hidden items-center gap-2 sm:flex lg:order-last">
+          <button
+            type="button"
+            onClick={openPalette}
+            aria-label="Search and jump (Command K)"
+            title="Search and jump (⌘K / Ctrl K)"
+            className="flex cursor-pointer items-center gap-2 rounded-full border border-line px-3 py-1.5 text-xs text-muted transition-colors hover:text-paper"
+          >
+            <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+            <span className="hidden xl:inline">Search</span>
+            <kbd className="hidden rounded border border-line px-1 text-[10px] text-faint xl:block">⌘K</kbd>
+          </button>
           <ShareButton variant="nav" />
           {moodChip}
           <div role="group" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-xs">
@@ -234,6 +250,9 @@ export function SiteHeader() {
               })}
             </ul>
           </nav>
+          <button type="button" onClick={() => { setSheet(false); openPalette(); }} className="btn-ghost mt-8">
+            Search and jump
+          </button>
           <p className="eyebrow mt-8 mb-3">Language</p>
           <div role="group" aria-label="Language" className="flex w-max rounded-full border border-line p-0.5 text-sm">
             {LANGS.map((l) => (

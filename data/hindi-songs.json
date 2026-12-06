@@ -9746,5 +9746,1166 @@
     "lang": "hindi",
     "genre": "coke",
     "cokeStyle": "bollywood"
+  },
+  {
+    "id": "ranjish-hi-sahi-ali-sethi",
+    "title": "Ranjish Hi Sahi",
+    "artist": "Ali Sethi",
+    "album": "Coke Studio Season 10",
+    "year": 2017,
+    "moods": [
+      "betrayal-anger",
+      "quiet-ache"
+    ],
+    "whyItHits": "A ghazal about coming back even when you are angry. Ali Sethi keeps it gentle.",
+    "youtubeId": "pba_YmWDAIU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "ghoom-charakhra",
+    "title": "Ghoom Charakhra",
+    "artist": "Abida Parveen, Ali Azmat",
+    "album": "Coke Studio Season 11",
+    "year": 2018,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "A spinning wheel, a steady beat, and Abida in full flow. Hard to stay tense.",
+    "youtubeId": "_FvMSp4BoL4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "muntazir",
+    "title": "Muntazir",
+    "artist": "Danyal Zafar, Momina Mustehsan",
+    "album": "Coke Studio Season 10",
+    "year": 2017,
+    "moods": [
+      "lonely",
+      "3am-blues"
+    ],
+    "whyItHits": "Waiting for someone, sung softly. For the hours when the phone stays quiet.",
+    "youtubeId": "cs9ORHI8o38",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "sajan-das-na",
+    "title": "Sajan Das Na",
+    "artist": "Atif Aslam, Momina Mustehsan",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Two voices asking the same thing: tell me, beloved. Slow and sweet.",
+    "youtubeId": "HrFlFMK1mKI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "gulon-main-rang",
+    "title": "Gulon Main Rang",
+    "artist": "Ali Sethi",
+    "album": "Coke Studio Season 12",
+    "year": 2019,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Faiz, sung like a late-night letter. One of the softest ones here.",
+    "youtubeId": "hR8FEdC6aAs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "beparwah",
+    "title": "Beparwah",
+    "artist": "Momina Mustehsan",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "moods": [
+      "letting-go",
+      "betrayal-anger"
+    ],
+    "whyItHits": "Carefree on the surface, aching underneath. For acting fine when you are not.",
+    "youtubeId": "JTJ6q-cGs-o",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "dam-mastam",
+    "title": "Dam Mastam",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "Coke Studio Season 12",
+    "year": 2019,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "A Sufi chant that lifts the weight a little. Put it on loud.",
+    "youtubeId": "e6o8GhoofzE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "man-kunto-maula",
+    "title": "Man Kunto Maula",
+    "artist": "Javed Bashir, Ali Azmat",
+    "album": "Coke Studio Season 9",
+    "year": 2016,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "Khusrau's qawwali, taken slow. For when you need to believe.",
+    "youtubeId": "6XcMiqJGkQE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "rangrez",
+    "title": "Rangrez",
+    "artist": "Rahat Fateh Ali Khan",
+    "album": "Coke Studio Season 10",
+    "year": 2017,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Colour me in your colour. A longing that does not shout.",
+    "youtubeId": "wtmN3kzq7NU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "aaye-kuch-abr",
+    "title": "Aaye Kuch Abr",
+    "artist": "Atif Aslam",
+    "album": "Coke Studio Season 12",
+    "year": 2019,
+    "moods": [
+      "3am-blues",
+      "nostalgia"
+    ],
+    "whyItHits": "Faiz again, this time with clouds and wine. A rainy-night song.",
+    "youtubeId": "NDkCEFmYfE4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "phir-milenge",
+    "title": "Phir Milenge",
+    "artist": "Faisal Kapadia, Young Stunners",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "A goodbye that promises we will meet again. Warm and a little wistful.",
+    "youtubeId": "S5FyS7tQuUw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "hairaan-hua",
+    "title": "Hairaan Hua",
+    "artist": "Sanam Marvi",
+    "album": "Coke Studio Season 12",
+    "year": 2019,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "Amazed, then quiet. Sanam Marvi leaves a lot of space.",
+    "youtubeId": "QqI5pMJuFbE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "dost-abida-parveen",
+    "title": "Dost",
+    "artist": "Abida Parveen",
+    "album": "Coke Studio Season 7",
+    "year": 2014,
+    "moods": [
+      "sukoon",
+      "lonely"
+    ],
+    "whyItHits": "A song to a friend, and a reminder you are not alone. Abida makes it a place to rest.",
+    "youtubeId": "hzb6uI7xRA8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "tauba-papon",
+    "title": "Tauba",
+    "artist": "Papon, Benny Dayal",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "whyItHits": "A heart that cannot stop, sung with a warm, easy swing.",
+    "youtubeId": "0Yz1YwiqEsI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "yatra",
+    "title": "Yatra",
+    "artist": "Amit Trivedi, Shriram Iyer, Mili Nair",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "A journey song, calm and wide. For starting over slowly.",
+    "youtubeId": "2DnvzHwLSVU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "husna",
+    "title": "Husna",
+    "artist": "Hitesh Sonik, Piyush Mishra",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "nostalgia",
+      "lonely"
+    ],
+    "whyItHits": "Piyush Mishra talking to beauty itself. Theatrical and tender.",
+    "youtubeId": "4zTFzMPWGLs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "maajhi",
+    "title": "Maajhi",
+    "artist": "Hitesh Sonik, Sukhwinder Singh",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "letting-go",
+      "sukoon"
+    ],
+    "whyItHits": "A boatman, a river, and Sukhwinder's wide voice. Let it carry you.",
+    "youtubeId": "7Q5hc25kmac",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "rabba-coke-studio",
+    "title": "Rabba",
+    "artist": "Amit Trivedi, Tochi Raina, Jaggi",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "grief"
+    ],
+    "whyItHits": "A plain prayer: Rabba, why. For nights with no answers.",
+    "youtubeId": "xjQMFqiMjxk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "khari-khari",
+    "title": "Khari Khari",
+    "artist": "Amit Trivedi, Kavita Seth, Kutle Khan",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "Folk-rooted and warm. Sounds like an old courtyard.",
+    "youtubeId": "y58eJwjQDtU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "cheene-re-mora-chain",
+    "title": "Cheene Re Mora Chain",
+    "artist": "Salim-Sulaiman, Ustad Rashid Khan",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "grief"
+    ],
+    "whyItHits": "Ustad Rashid Khan in classical form. You took my peace. Let it sink in.",
+    "youtubeId": "dJ2qKHY2ud0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "sheher",
+    "title": "Sheher",
+    "artist": "Amit Trivedi, Tanvi Shah",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "lonely",
+      "burnt-out"
+    ],
+    "whyItHits": "A city that never stops, and one voice in the middle of it.",
+    "youtubeId": "f8jPwVz4PmI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "lagi-lagi",
+    "title": "Lagi Lagi",
+    "artist": "Shantanu Moitra, Kaushiki Chakraborty, Swanand Kirkire",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "A classical voice and a poet. A slow, tender hurt.",
+    "youtubeId": "q27MysROi7Q",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "subhan-allah-coke-studio",
+    "title": "Subhan Allah",
+    "artist": "Ehsaan Noorani, Loy Mendonsa, Jasbir Jassi",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "A song of thanks. Clear, bright, and easy to breathe to.",
+    "youtubeId": "i_ISKPYdVh8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "banjara",
+    "title": "Banjara",
+    "artist": "Clinton Cerejo, Vijay Prakash, Nandini Srikar",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "homesick",
+      "letting-go"
+    ],
+    "whyItHits": "A wanderer with no address. For when you have not found home yet.",
+    "youtubeId": "t0fo6pjsiIQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "dilruba-kailash-kher",
+    "title": "Dilruba",
+    "artist": "Kailash Kher",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "Kailash Kher, close and unhurried. A love that turns into prayer.",
+    "youtubeId": "EBetfXr62rA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "holi-aayi-re",
+    "title": "Holi Aayi Re",
+    "artist": "Vishal Mishra, Malini Awasthi, Prateeksha Srivastava",
+    "album": "Coke Studio Bharat",
+    "year": 2025,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "Festival colour, folk voice, and the ache of being far from home.",
+    "youtubeId": "h89PrRNHV-E",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "taqdeer",
+    "title": "Taqdeer",
+    "artist": "Donn Bhat, Rashmeet Kaur, Prabh Deep, Sakur Khan",
+    "album": "Coke Studio Bharat",
+    "year": 2023,
+    "moods": [
+      "burnt-out",
+      "betrayal-anger"
+    ],
+    "whyItHits": "Fate, argued with. Rap and folk in the same room.",
+    "youtubeId": "_Zo38OLmbRQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "peer-manaawan-challiyaan",
+    "title": "Peer Manaawan Challiyaan",
+    "artist": "Salim-Sulaiman, Sukhwinder Singh",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "A Sufi plea in Sukhwinder's big voice. For when you want to lay it down.",
+    "youtubeId": "9DsNO90JhAk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "teriyaan-tu-jaane",
+    "title": "Teriyaan Tu Jaane",
+    "artist": "Amit Trivedi",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Only you know your own secrets. A gentle, thoughtful one.",
+    "youtubeId": "-feB2ud10go",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "benaam-khwaayishein",
+    "title": "Benaam Khwaayishein",
+    "artist": "Papon, Anweshaa",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "Wishes with no name. Papon, soft and a little sad.",
+    "youtubeId": "tbyA8DiAGx8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "tere-naam-coke-studio",
+    "title": "Tere Naam",
+    "artist": "Kailash Kher, Papon, Leslie Lewis",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "In your name. A group of voices that sounds like a long evening.",
+    "youtubeId": "Lp4m48x8Uwg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "sunder-balma",
+    "title": "Sunder Balma",
+    "artist": "Leslie Lewis, Hariharan, Yachna",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Hariharan's old-world grace, with a modern groove under it.",
+    "youtubeId": "idmv_0q2PDM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "chhad-de",
+    "title": "Chhad De",
+    "artist": "Clinton Cerejo, Master Saleem",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "whyItHits": "Chhad de, let it go. Master Saleem brings the weight and the lift.",
+    "youtubeId": "itdTtu9heSU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "dum-dum",
+    "title": "Dum Dum",
+    "artist": "Shilpa Rao, Ashvin Mani Sharma, Ash Roy",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Shilpa Rao, raw and powerful. For when you want to shake it all off.",
+    "youtubeId": "F27gz34AL2c",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "mauje-naina",
+    "title": "Mauje Naina",
+    "artist": "Clinton Cerejo, Bianca Gomes, Shadab, Altamash",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Eyes full of joy. A slow lift, and a Sufi sway.",
+    "youtubeId": "vX__XVV7Z_Y",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "sati",
+    "title": "Sati",
+    "artist": "Salim-Sulaiman, Vijay Prakash, Taufiq Qureshi",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "grief",
+      "sukoon"
+    ],
+    "whyItHits": "A heavy story told with big rhythm. Powerful and a little haunting.",
+    "youtubeId": "c-uFWNiWuGQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "meetha-khaara",
+    "title": "Meetha Khaara",
+    "artist": "Siddharth B, Aditya G, Madhubanti B, Thanu K",
+    "album": "Coke Studio Bharat",
+    "year": 2025,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "Sweet and salty, like home. Easy to replay.",
+    "youtubeId": "Tfq1HDteETY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "sonchadi",
+    "title": "Sonchadi",
+    "artist": "Neha Kakkar, digV, Kamala Devi",
+    "album": "Coke Studio Bharat",
+    "year": 2024,
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "whyItHits": "Folk melody, pop voice. Bright, and a bit bittersweet.",
+    "youtubeId": "L9CfCjedhPE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "dil-cheez",
+    "title": "Dil Cheez",
+    "artist": "Karsh Kale, Monali Thakur",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "The heart is a strange thing. Monali Thakur, soft over a modern beat.",
+    "youtubeId": "JoVkReLGpBk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "baina",
+    "title": "Baina",
+    "artist": "Clinton Cerejo, Vijay Prakash",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "lonely",
+      "3am-blues"
+    ],
+    "whyItHits": "Two voices in the dark. A late-night slow burn.",
+    "youtubeId": "O92FgzquyS8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "chhod-aaye-hum",
+    "title": "Chhod Aaye Hum",
+    "artist": "Hariharan, Suresh Wadkar, Vinod Sehgal",
+    "album": "Maachis",
+    "year": 1996,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "The streets we left behind. For everyone who moved away and still dreams of home.",
+    "youtubeId": "RraeHart9uY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "roobaroo",
+    "title": "Roobaroo",
+    "artist": "A.R. Rahman",
+    "album": "Rang De Basanti",
+    "year": 2006,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Face to face with yourself. A song for the morning after a hard night.",
+    "youtubeId": "8kMv5ssr6Dw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "ae-mere-watan-ke-logon",
+    "title": "Ae Mere Watan Ke Logon",
+    "artist": "Lata Mangeshkar",
+    "album": "Single (Patriotic)",
+    "year": 1963,
+    "moods": [
+      "grief",
+      "homesick"
+    ],
+    "whyItHits": "Lata's tribute to the fallen. Quiet, and it still stops the room.",
+    "youtubeId": "Wvr8sX5-T_8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
+  },
+  {
+    "id": "dil-hoom-hoom-kare",
+    "title": "Dil Hoom Hoom Kare",
+    "artist": "Lata Mangeshkar",
+    "album": "Rudaali",
+    "year": 1993,
+    "moods": [
+      "grief",
+      "quiet-ache"
+    ],
+    "whyItHits": "The heart trembles and cannot say why. A rainy-afternoon ache.",
+    "youtubeId": "eqnBCxCCaNw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
+  },
+  {
+    "id": "aaj-phir-jeene-ki-tamanna",
+    "title": "Aaj Phir Jeene Ki Tamanna Hai",
+    "artist": "Lata Mangeshkar",
+    "album": "Guide",
+    "year": 1965,
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "whyItHits": "Today I want to live again. Joy after a long dark stretch.",
+    "youtubeId": "RHYdkkBbEVQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
+  },
+  {
+    "id": "chhod-diya",
+    "title": "Chhod Diya",
+    "artist": "Arijit Singh, Kanika Kapoor",
+    "album": "Baazaar",
+    "year": 2018,
+    "moods": [
+      "letting-go",
+      "3am-blues"
+    ],
+    "whyItHits": "I let go of the path that was taking me nowhere. Soft, and a little relieved.",
+    "youtubeId": "7DzWXIE4Pj0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "duniyaa",
+    "title": "Duniyaa",
+    "artist": "Akhil, Dhvani Bhanushali",
+    "album": "Luka Chuppi",
+    "year": 2019,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "The world fades when someone is gone. A gentle, piano-led hurt.",
+    "youtubeId": "hVCYwwFwGEE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "tum-hi-aana",
+    "title": "Tum Hi Aana",
+    "artist": "Jubin Nautiyal",
+    "album": "Marjaavaan",
+    "year": 2019,
+    "moods": [
+      "grief",
+      "quiet-ache"
+    ],
+    "whyItHits": "Come back, only you. A plain, aching plea.",
+    "youtubeId": "RemShT6JAHw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "ik-vaari-aa",
+    "title": "Ik Vaari Aa",
+    "artist": "Arijit Singh",
+    "album": "Raabta",
+    "year": 2017,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Come to me just once. Arijit at his most tender.",
+    "youtubeId": "zXLgYBSdv74",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "samjhawan",
+    "title": "Samjhawan",
+    "artist": "Arijit Singh, Shreya Ghoshal",
+    "album": "Humpty Sharma Ki Dulhania",
+    "year": 2014,
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "whyItHits": "Let me explain myself. A soft, honest apology between two voices.",
+    "youtubeId": "wO5j3lv_9Fs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "bewafa-tera-masoom-chehra",
+    "title": "Bewafa Tera Masoom Chehra",
+    "artist": "Jubin Nautiyal, Rochak Kohli",
+    "album": "Single (Indie)",
+    "year": 2020,
+    "moods": [
+      "betrayal-anger",
+      "grief"
+    ],
+    "whyItHits": "Your innocent face, your broken promise. For when betrayal still stings.",
+    "youtubeId": "sMoM0fYO-Qg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "indie"
+  },
+  {
+    "id": "tum-mile-title",
+    "title": "Tum Mile",
+    "artist": "Neeraj Shridhar",
+    "album": "Tum Mile",
+    "year": 2009,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Rain, relief and finding each other. A song to sit with.",
+    "youtubeId": "UcqI3uBKgTg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "ghar-se-nikalte-hi",
+    "title": "Ghar Se Nikalte Hi",
+    "artist": "Udit Narayan",
+    "album": "Papa Kehte Hain",
+    "year": 1996,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "The moment you step out of the house, everything begins. A song for leaving home.",
+    "youtubeId": "_IcVb6hFhPs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "zindagi-ek-safar-hai-suhana",
+    "title": "Zindagi Ek Safar Hai Suhana",
+    "artist": "Kishore Kumar",
+    "album": "Andaz",
+    "year": 1971,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Life is a lovely journey. Light enough to carry on a hard day.",
+    "youtubeId": "mzxHflxI-es",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
+  },
+  {
+    "id": "bol-na-halke-halke",
+    "title": "Bol Na Halke Halke",
+    "artist": "Rahat Fateh Ali Khan, Mahalakshmi Iyer",
+    "album": "Jhoom Barabar Jhoom",
+    "year": 2007,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Say it softly, softly. A long, slow, almost whispered love song.",
+    "youtubeId": "jXwg9l9D51A",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "raat-kali-ek-khwab-mein",
+    "title": "Raat Kali Ek Khwab Mein Aayi",
+    "artist": "Kishore Kumar",
+    "album": "Buddha Mil Gaya",
+    "year": 1971,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A flower of the night came in a dream. Old gold, easy to drift off to.",
+    "youtubeId": "0PmFXAabFzA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "classic"
+  },
+  {
+    "id": "jeene-laga-hoon",
+    "title": "Jeene Laga Hoon",
+    "artist": "Atif Aslam, Shreya Ghoshal",
+    "album": "Ramaiya Vastavaiya",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "I have started living again. Light and warm.",
+    "youtubeId": "VhRwuWp4MQ8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "ek-din-teri-raahon-mein",
+    "title": "Ek Din Teri Raahon Mein",
+    "artist": "Javed Ali",
+    "album": "Naqaab",
+    "year": 2007,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "One day I will find you on this road. Slow and a little lost.",
+    "youtubeId": "4FC_WJjIsmk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "humko-humise-chura-lo",
+    "title": "Humko Humise Chura Lo",
+    "artist": "Udit Narayan, Lata Mangeshkar",
+    "album": "Mohabbatein",
+    "year": 2000,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Steal me from myself. Lata and Udit, in full old-school bloom.",
+    "youtubeId": "zWPsjhBaRb0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "dil-chahta-hai",
+    "title": "Dil Chahta Hai",
+    "artist": "Shankar Mahadevan, Udit Narayan, Sonu Nigam",
+    "album": "Dil Chahta Hai",
+    "year": 2001,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Three friends, a road, and a life that felt wide open. Pure nostalgia.",
+    "youtubeId": "9coA7bcpJII",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "nazm-nazm",
+    "title": "Nazm Nazm",
+    "artist": "Arko",
+    "album": "Bareilly Ki Barfi",
+    "year": 2017,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "A love poem that does not rush. Soft guitar and a patient voice.",
+    "youtubeId": "RFx4g4GunYw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "banarasiya",
+    "title": "Banarasiya",
+    "artist": "A.R. Rahman, Shreya Ghoshal",
+    "album": "Raanjhanaa",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "The ghats of Banaras and a voice from there. A raw, warm ache.",
+    "youtubeId": "hqaOn_Vugeo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "gerua",
+    "title": "Gerua",
+    "artist": "Arijit Singh, Antara Mitra",
+    "album": "Dilwale",
+    "year": 2015,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Saffron skies and a slow, wide-open love song.",
+    "youtubeId": "AEIVhBS6baE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "ghar-more-pardesiya",
+    "title": "Ghar More Pardesiya",
+    "artist": "Shreya Ghoshal, Vaishali Mhade",
+    "album": "Kalank",
+    "year": 2019,
+    "moods": [
+      "homesick",
+      "lonely"
+    ],
+    "whyItHits": "Come home, traveller. A classical-flavoured call across distance.",
+    "youtubeId": "Deb9SA9Sfe4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "kalank-title",
+    "title": "Kalank",
+    "artist": "Arijit Singh",
+    "album": "Kalank",
+    "year": 2019,
+    "moods": [
+      "grief",
+      "quiet-ache"
+    ],
+    "whyItHits": "A stain that stays on the heart. Arijit, soaring and sad.",
+    "youtubeId": "b4hrUSBP4nc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "humsafar",
+    "title": "Humsafar",
+    "artist": "Akhil Sachdeva",
+    "album": "Badrinath Ki Dulhania",
+    "year": 2017,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Tender and plain. A song for the one who walked with you.",
+    "youtubeId": "8v-TWxPWIWc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "kya-mujhe-pyar-hai",
+    "title": "Kya Mujhe Pyar Hai",
+    "artist": "KK",
+    "album": "Woh Lamhe",
+    "year": 2006,
+    "moods": [
+      "nostalgia",
+      "lonely"
+    ],
+    "whyItHits": "Is this love? KK asks it with a sigh that stays.",
+    "youtubeId": "Gg6NMU4ivXM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film"
+  },
+  {
+    "id": "summertime-sadness",
+    "title": "Summertime Sadness",
+    "artist": "Lana Del Rey",
+    "album": "Born to Die",
+    "year": 2012,
+    "moods": [
+      "3am-blues",
+      "nostalgia"
+    ],
+    "whyItHits": "Sad in a golden, slow-motion way. For warm nights that still feel lonely.",
+    "youtubeId": "TdrL3QxjyVw",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "pop"
+  },
+  {
+    "id": "the-stable-song",
+    "title": "The Stable Song",
+    "artist": "Gregory Alan Isakov",
+    "album": "This Empty Northern Hemisphere",
+    "year": 2009,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "Soft banjo and a quiet voice talking to a restless heart.",
+    "youtubeId": "AqyAmmEkVvI",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "indie"
+  },
+  {
+    "id": "dont-know-why",
+    "title": "Don't Know Why",
+    "artist": "Norah Jones",
+    "album": "Come Away with Me",
+    "year": 2002,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "I waited all night and still do not know why. A slow and warm piano song.",
+    "youtubeId": "tO4dxvguQDk",
+    "embedOk": true,
+    "lang": "english",
+    "genre": "jazz",
+    "jazzStyle": "vocal"
   }
 ]

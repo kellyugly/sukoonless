@@ -1860,5 +1860,193 @@
       "burnt-out"
     ],
     "thumbYoutubeId": "gBmkI4jlaIo"
+  },
+  {
+    "id": "ddlj-chhoti-baatein",
+    "quote": "Bade bade deshon mein aisi chhoti chhoti baatein hoti rehti hai, Senorita.",
+    "translation": "In big countries, little things like this keep happening, Senorita.",
+    "character": "Raj",
+    "title": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "thumbYoutubeId": "cmax1C1p660"
+  },
+  {
+    "id": "karan-arjun-aayenge",
+    "quote": "Mere Karan Arjun aayenge.",
+    "translation": "My Karan and Arjun will come.",
+    "character": "Durga",
+    "title": "Karan Arjun",
+    "year": 1995,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "0dPcNI7_gLo"
+  },
+  {
+    "id": "pink-no-means-no",
+    "quote": "No means no.",
+    "character": "Deepak Sehgal",
+    "title": "Pink",
+    "year": 2016,
+    "language": "English",
+    "source": "Bollywood",
+    "moods": [
+      "betrayal-anger"
+    ],
+    "thumbYoutubeId": "AL2TShb6fFs"
+  },
+  {
+    "id": "dangal-chhoriyan",
+    "quote": "Mhaari chhoriyan chhoron se kam hai ke?",
+    "translation": "Are our girls any less than boys?",
+    "character": "Mahavir Singh Phogat",
+    "title": "Dangal",
+    "year": 2016,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "x_7YlGv9u1g"
+  },
+  {
+    "id": "masaan-rail",
+    "quote": "Tu kisi rail si guzarti hai, main kisi pul sa thartharata hoon.",
+    "translation": "You pass by like a train; I tremble like a bridge.",
+    "character": "Deepak",
+    "title": "Masaan",
+    "year": 2015,
+    "language": "Hindi",
+    "source": "Bollywood",
+    "moods": [
+      "lonely",
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "thumbYoutubeId": "SKJfBo3xMW0"
+  },
+  {
+    "id": "scam-1992-risk",
+    "quote": "Risk hai toh ishq hai.",
+    "translation": "If there is risk, there is love.",
+    "character": "Harshad Mehta",
+    "title": "Scam 1992",
+    "year": 2020,
+    "language": "Hindi",
+    "source": "OTT Series",
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "thumbYoutubeId": "ISORfez27og"
+  },
+  {
+    "id": "princess-bride-as-you-wish",
+    "quote": "As you wish.",
+    "character": "Westley",
+    "title": "The Princess Bride",
+    "year": 1987,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "P9FRDyTerZA"
+  },
+  {
+    "id": "cast-away-keep-breathing",
+    "quote": "I've got to keep breathing. Because tomorrow the sun will rise.",
+    "character": "Chuck Noland",
+    "title": "Cast Away",
+    "year": 2000,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely",
+      "grief",
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "xrpNv3XzTvY"
+  },
+  {
+    "id": "wonderful-life-friends",
+    "quote": "Remember, no man is a failure who has friends.",
+    "character": "Clarence",
+    "title": "It's a Wonderful Life",
+    "year": 1946,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "lonely",
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "iLR3gZrU2Xo"
+  },
+  {
+    "id": "dps-captain",
+    "quote": "O Captain! My Captain!",
+    "character": "Todd Anderson",
+    "title": "Dead Poets Society",
+    "year": 1989,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief",
+      "nostalgia"
+    ],
+    "thumbYoutubeId": "ye4KFyWu2do"
+  },
+  {
+    "id": "lion-king-hakuna",
+    "quote": "Hakuna Matata. It means no worries.",
+    "character": "Timon and Pumbaa",
+    "title": "The Lion King",
+    "year": 1994,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "lFzVJEksoDY"
+  },
+  {
+    "id": "gladiator-echoes",
+    "quote": "What we do in life echoes in eternity.",
+    "character": "Maximus",
+    "title": "Gladiator",
+    "year": 2000,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "grief",
+      "burnt-out"
+    ],
+    "thumbYoutubeId": "P5ieIbInFpg"
+  },
+  {
+    "id": "ratatouille-anyone-can-cook",
+    "quote": "Not everyone can become a great artist, but a great artist can come from anywhere.",
+    "character": "Anton Ego",
+    "title": "Ratatouille",
+    "year": 2007,
+    "language": "English",
+    "source": "Hollywood",
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "thumbYoutubeId": "NgsQ8mVkN8w"
   }
 ]
