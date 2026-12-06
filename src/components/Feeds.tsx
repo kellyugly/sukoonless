@@ -4,7 +4,7 @@ import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { FilterBar, MoreDivider, ZeroNote, useFallback, useFilterActive } from "./FilterBar";
 import { foldText, looseMatch } from "@/lib/search";
 import { Bookshelf } from "./Shelf";
-import type { Article, ArticleCategory, Dialogue, DialogueLanguage, DialogueSource, JazzStyle, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
+import type { Article, ArticleCategory, CokeStyle, Dialogue, DialogueLanguage, DialogueSource, JazzStyle, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
 import { DIALOGUE_LANGUAGES, DIALOGUE_SOURCES } from "@/lib/types";
 import { byMood, useMood } from "./MoodProvider";
 import { MoodPills, Pill } from "./MoodPills";
@@ -45,6 +45,19 @@ const JAZZ: { id: JazzStyle; label: string; hint: string }[] = [
   { id: "cool", label: "Cool & modal", hint: "Miles, Coltrane, Monk, Bill Evans: wordless, slow and deep." },
   { id: "bossa", label: "Bossa nova", hint: "Soft Brazilian guitar and sea-breeze sax." },
 ];
+const COKE: { id: CokeStyle; label: string; hint: string }[] = [
+  { id: "hindi", label: "Hindi", hint: "Folk, Sufi and indie Hindi sessions from Coke Studio India and Bharat." },
+  { id: "bollywood", label: "Bollywood", hint: "Film composers and playback voices on the Coke Studio stage." },
+  { id: "pakistani", label: "Pakistani", hint: "Coke Studio Pakistan: Abida, Atif, Ali Sethi and more." },
+];
+/** Take Coke Studio songs in turns (Hindi, Bollywood, Pakistani) so no one style fills the top. */
+function interleaveCoke(list: Song[]): Song[] {
+  const lanes = COKE.map((c) => list.filter((s) => s.cokeStyle === c.id));
+  const rest = list.filter((s) => !s.cokeStyle);
+  const out: Song[] = [];
+  for (let i = 0; lanes.some((l) => i < l.length); i++) for (const l of lanes) if (i < l.length) out.push(l[i]);
+  return [...out, ...rest];
+}
 const jazzStyleOf = (s: Song): JazzStyle | undefined => (s.genre === "catjazz" ? "catjazz" : s.jazzStyle);
 
 export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPicks }) {
@@ -75,6 +88,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
   const haystack = useMemo(() => new Map(all.map((s) => [s.id, foldText(`${s.title} ${s.artist} ${s.album} ${s.year}`)])), [all]);
   const [shelf, setShelf] = useState<string | null>(null);
   const [jazz, setJazz] = useState<JazzStyle | null>(null);
+  const [coke, setCoke] = useState<CokeStyle | null>(null);
 
   // /music/?shelf=jazz (or ?shelf=catjazz) opens straight onto a shelf.
   useEffect(() => {
@@ -92,22 +106,26 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
       (s) =>
         (shelf === "saved" ? favs.includes(s.id) : !shelfDef || shelfDef.match(s)) &&
         (shelf !== "jazz" || !jazz || jazzStyleOf(s) === jazz) &&
+        (shelf !== "coke" || !coke || s.cokeStyle === coke) &&
         (!dq || looseMatch(haystack.get(s.id) ?? "", dq)),
     );
     // Saved: most recently hearted first.
+    if (shelf === "coke" && !coke) return interleaveCoke(out);
     return shelf === "saved" ? out.sort((a, b) => favs.indexOf(a.id) - favs.indexOf(b.id)) : out;
-  }, [all, dq, haystack, shelfDef, shelf, jazz, favs]);
+  }, [all, dq, haystack, shelfDef, shelf, jazz, coke, favs]);
   const matched = useMemo(() => {
     const ok = new Set(byMood(songs, mood));
     return pool.filter((s) => ok.has(s));
   }, [pool, songs, mood]);
   const fb = useFallback(matched, pool, useFilterActive());
   const list = fb.items;
-  const inf = useInfinite(list, `${mood}|${dq}|${view}|${lang}|${shelf}|${jazz}`, view === "list" ? 40 : 12);
+  const inf = useInfinite(list, `${mood}|${dq}|${view}|${lang}|${shelf}|${jazz}|${coke}`, view === "list" ? 40 : 12);
   const jazzDef = JAZZ.find((j) => j.id === jazz);
+  const cokeDef = COKE.find((c) => c.id === coke);
   const pickShelf = (id: string | null) => {
     setShelf(id);
     setJazz(null);
+    setCoke(null);
   };
 
   return (
@@ -186,6 +204,22 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
               ))}
             </div>
           </div>
+          {shelf === "coke" && (
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+              <p className="eyebrow w-24 shrink-0 pt-3">Coke Studio</p>
+              <div className="min-w-0">
+                <div role="group" aria-label="Kind of Coke Studio" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
+                  <Pill active={coke === null} onClick={() => setCoke(null)}>All, mixed</Pill>
+                  {COKE.map((c) => (
+                    <Pill key={c.id} active={coke === c.id} onClick={() => setCoke(coke === c.id ? null : c.id)}>
+                      {c.label}
+                    </Pill>
+                  ))}
+                </div>
+                <p className="mt-3 text-sm text-muted">{cokeDef ? cokeDef.hint : "Hindi, Bollywood and Pakistani sessions, side by side."}</p>
+              </div>
+            </div>
+          )}
           {shelf === "jazz" && (
             <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
               <p className="eyebrow w-24 shrink-0 pt-3">Jazz</p>
@@ -208,7 +242,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
       {!dq && !shelf && <MoodRows picks={picks} songs={all} only={mood} />}
 
       <div className={`${shelf ? "mt-12" : "mt-20"} mb-2 flex flex-wrap items-end justify-between gap-4`}>
-        <h2 className="font-serif text-3xl text-paper">{shelf === "saved" ? "Saved" : shelf === "jazz" ? jazzDef?.label ?? "All jazz" : shelfDef ? shelfDef.label : t("music.everything")}</h2>
+        <h2 className="font-serif text-3xl text-paper">{shelf === "saved" ? "Saved" : shelf === "jazz" ? jazzDef?.label ?? "All jazz" : shelf === "coke" && cokeDef ? `Coke Studio: ${cokeDef.label}` : shelfDef ? shelfDef.label : t("music.everything")}</h2>
         <div role="tablist" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-sm">
           {([
             ["both", "All"],

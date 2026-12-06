@@ -3248,7 +3248,8 @@
     "youtubeId": "C3hOqtRQ9bs",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "hungama-hai-kyon-barpa",
@@ -3357,7 +3358,8 @@
     "youtubeId": "SMlGGRAB3Hc",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "pasoori",
@@ -3373,7 +3375,8 @@
     "youtubeId": "5Eqb_-j3FDA",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "kana-yaari",
@@ -3389,7 +3392,8 @@
     "youtubeId": "lssqkQOP7Rs",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "tu-jhoom",
@@ -3406,7 +3410,8 @@
     "youtubeId": "7D4vNcK6D38",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "tajdar-e-haram",
@@ -3423,7 +3428,8 @@
     "youtubeId": "qmBW9-fUvag",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "aaqa",
@@ -3440,7 +3446,8 @@
     "youtubeId": "YDtWSjIekMk",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "chaap-tilak",
@@ -3457,7 +3464,8 @@
     "youtubeId": "4xwFZyrdyi0",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "chandni-raat",
@@ -8145,7 +8153,8 @@
     "youtubeId": "8367ETnagHo",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "sammi-meri-waar",
@@ -8161,7 +8170,8 @@
     "youtubeId": "KHLNSxe5Y8A",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "wohi-khuda-hai",
@@ -8178,7 +8188,8 @@
     "youtubeId": "74cVT_tUpck",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "mehram",
@@ -8194,7 +8205,8 @@
     "youtubeId": "BUm_hFMlsgg",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "jhol",
@@ -8210,14 +8222,15 @@
     "youtubeId": "-2RAq5o5pwc",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "chaudhary",
     "title": "Chaudhary",
     "artist": "Amit Trivedi, Mame Khan",
-    "album": "Coke Studio @ MTV Season 3",
-    "year": 2013,
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
     "moods": [
       "lonely",
       "nostalgia"
@@ -8226,14 +8239,15 @@
     "youtubeId": "1gukvtH_a3I",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "hindi"
   },
   {
     "id": "madari",
     "title": "Madari",
     "artist": "Clinton Cerejo, Vishal Dadlani, Sonu Kakkar",
-    "album": "Coke Studio @ MTV Season 3",
-    "year": 2013,
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
     "moods": [
       "burnt-out",
       "letting-go"
@@ -8242,7 +8256,8 @@
     "youtubeId": "L-9s4nTLSdA",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "hindi"
   },
   {
     "id": "arz-kiya-hai",
@@ -8258,7 +8273,8 @@
     "youtubeId": "bP8ATWCvqzw",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "hindi"
   },
   {
     "id": "doorie",
@@ -8705,7 +8721,8 @@
     "youtubeId": "eoz9gr9QYes",
     "embedOk": true,
     "lang": "hindi",
-    "genre": "coke"
+    "genre": "coke",
+    "cokeStyle": "pakistani"
   },
   {
     "id": "here-comes-the-sun",
@@ -9406,5 +9423,328 @@
     "lang": "instrumental",
     "genre": "catjazz",
     "jazzStyle": "catjazz"
+  },
+  {
+    "id": "hivde-ro-haar",
+    "title": "Hivde Ro Haar",
+    "artist": "Mame Khan, Mohammad Faiz, Vaibhav Pani",
+    "album": "Coke Studio Bharat",
+    "year": 2026,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "Rajasthani folk, sung slow. For when home feels very far.",
+    "youtubeId": "n5lXzqhbqWU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "badri-badariyan",
+    "title": "Badri Badariyan",
+    "artist": "Amit Trivedi, Mame Khan, Mili Nair",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Monsoon clouds and a folk voice that slows everything down.",
+    "youtubeId": "6eP7jzhfXwQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "nirmohiya",
+    "title": "Nirmohiya",
+    "artist": "Amit Trivedi, Devendra Singh, Harshdeep Kaur",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "A love song to someone who won't be moved. Quiet, and a little stubborn.",
+    "youtubeId": "GzdBAWQ3dsY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "aigiri-nandini-coke-studio",
+    "title": "Aigiri Nandini",
+    "artist": "Ram Sampath, Aruna Sairam, Sona Mohapatra",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "An old hymn that sounds like strength. For when you need to stand up again.",
+    "youtubeId": "3DwGYCvYo9A",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "piya-ghar-aavenge",
+    "title": "Piya Ghar Aavenge",
+    "artist": "Kailash Kher",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "Waiting for someone to come home. Kailash Kher, warm and patient.",
+    "youtubeId": "BxV9LEVsy1c",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "khumar",
+    "title": "Khumar",
+    "artist": "Papon",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "That slow, lingering ache after someone leaves. Papon at his softest.",
+    "youtubeId": "5KT2D-L283k",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "ae-ajnabee",
+    "title": "Ae Ajnabee",
+    "artist": "Aditya Rikhari, Ravator, Kutle Khan",
+    "album": "Coke Studio Bharat",
+    "year": 2026,
+    "moods": [
+      "lonely",
+      "3am-blues"
+    ],
+    "whyItHits": "Talking to a stranger who used to be everything. Soft and late-night.",
+    "youtubeId": "ut1rfURWyCo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "bulleya-ve",
+    "title": "Bulleya Ve",
+    "artist": "Madhur Sharma, Ashok Maskeen, Swarit Shukl",
+    "album": "Coke Studio Bharat",
+    "year": 2026,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "A plea somewhere between prayer and heartbreak.",
+    "youtubeId": "hkPGOW0w2CE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "kachaudi-gali",
+    "title": "Kachaudi Gali",
+    "artist": "Rekha Bhardwaj, Utpal Udit, Khwaab",
+    "album": "Coke Studio Bharat",
+    "year": 2026,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "A walk down a lane you used to know. Rekha Bhardwaj, unhurried.",
+    "youtubeId": "UQ3sp9aAmjs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "aao-balma",
+    "title": "Aao Balma",
+    "artist": "A.R. Rahman, Ustad Ghulam Mustafa Khan",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Come back, my love. Rahman and a classical master, nothing rushed.",
+    "youtubeId": "_UZhioKe8vg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "zariya",
+    "title": "Zariya",
+    "artist": "A.R. Rahman, Ani Choying, Farah Siraj",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "Three voices from three worlds, and a hush. Rest here.",
+    "youtubeId": "wlaZSx6tqRo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "tu-aashiqui-hai",
+    "title": "Tu Aashiqui Hai",
+    "artist": "KK",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "KK's warm voice, in love and a little in awe.",
+    "youtubeId": "WuVbS20NiM0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "re-mann",
+    "title": "Re Mann",
+    "artist": "Shreya Ghoshal, Swanand Kirkire, Kanishk Seth",
+    "album": "Coke Studio Bharat",
+    "year": 2024,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "Shreya Ghoshal talking gently to a restless heart.",
+    "youtubeId": "gxet54MhNQI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "leta-jaijo-re",
+    "title": "Leta Jaijo Re",
+    "artist": "Shashwat Sachdev, Sunidhi Chauhan, Chotu Khan",
+    "album": "Coke Studio Bharat",
+    "year": 2024,
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "whyItHits": "Sunidhi Chauhan, slow and open. For letting it all go.",
+    "youtubeId": "wHpnQ3K981U",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "chitthiye",
+    "title": "Chitthiye",
+    "artist": "Sunidhi Chauhan, Wadali Brothers",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "A letter to someone far away. For missing people quietly.",
+    "youtubeId": "EbfViB3Aviw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "allah-hi-rehem",
+    "title": "Allah Hi Rehem",
+    "artist": "Shankar Mahadevan",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "A prayer for mercy, held steady by that big voice.",
+    "youtubeId": "1AKjFMFSiwk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "jiya-laage-na",
+    "title": "Jiya Laage Na",
+    "artist": "Shankar Mahadevan, Leslie Lewis",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "The heart that won't settle. Restless, sung with a sigh.",
+    "youtubeId": "fD71_NHVCy8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "naariyan",
+    "title": "Naariyan",
+    "artist": "Amit Trivedi, Karthik, Shalmali Kholgade",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Bright and driving. For the day you decide to keep going.",
+    "youtubeId": "USyQSwZ_U48",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "sawan-mein",
+    "title": "Sawan Mein",
+    "artist": "Sachin-Jigar, Divya Kumar, Jasmine Sandlas",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "nostalgia",
+      "lonely"
+    ],
+    "whyItHits": "Rain, longing, and a big voice calling someone back.",
+    "youtubeId": "uFsV0ieoU-w",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
   }
 ]

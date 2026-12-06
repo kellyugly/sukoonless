@@ -30,6 +30,9 @@ export interface Mood {
 export const JAZZ_STYLES = ["vocal", "soul", "cool", "bossa", "catjazz"] as const;
 export type JazzStyle = (typeof JAZZ_STYLES)[number];
 
+export const COKE_STYLES = ["hindi", "bollywood", "pakistani"] as const;
+export type CokeStyle = (typeof COKE_STYLES)[number];
+
 /** data/hindi-songs.json */
 export interface Song {
   id: string;
@@ -38,6 +41,8 @@ export interface Song {
   lang?: "hindi" | "english" | "instrumental";
   /** Shelf on the music page. */
   genre?: "film" | "classic" | "ghazal" | "indie" | "coke" | "pop" | "rock" | "blues" | "jazz" | "catjazz";
+  /** For Coke Studio songs: which tradition the session belongs to. */
+  cokeStyle?: CokeStyle;
   /** For jazz: vocal, soul jazz, cool & modal instrumentals, bossa nova, or a cat-jazz night mix. */
   jazzStyle?: JazzStyle;
   artist: string;
