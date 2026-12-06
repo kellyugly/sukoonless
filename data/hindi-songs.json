@@ -10907,5 +10907,1586 @@
     "lang": "english",
     "genre": "jazz",
     "jazzStyle": "vocal"
+  },
+  {
+    "id": "garaj-baras",
+    "title": "Garaj Baras",
+    "artist": "Rahat Fateh Ali Khan, Ali Azmat",
+    "album": "Coke Studio Season 1",
+    "year": 2008,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Where it all began. Two big voices, one slow monsoon.",
+    "youtubeId": "7rLxN41avhY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "zinda-coke-studio-s1",
+    "title": "Zinda",
+    "artist": "Strings",
+    "album": "Coke Studio Season 1",
+    "year": 2008,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Strings in their own words: stay alive, keep going. Plain and warm.",
+    "youtubeId": "KjF-iRLPIak",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "durr",
+    "title": "Durr",
+    "artist": "Strings, Ustaad Gullu",
+    "album": "Coke Studio Season 1",
+    "year": 2008,
+    "moods": [
+      "lonely",
+      "homesick"
+    ],
+    "whyItHits": "Distance, sung gently. A guitar that sounds like a long road.",
+    "youtubeId": "CUIuDciyNX0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "jal-pari",
+    "title": "Jal Pari",
+    "artist": "Atif Aslam",
+    "album": "Coke Studio Season 2",
+    "year": 2009,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "A mermaid in the dark and a voice that floats. Better after midnight.",
+    "youtubeId": "Kf6MsltI7lQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "aik-alif",
+    "title": "Aik Alif",
+    "artist": "Noori, Saieen Zahoor",
+    "album": "Coke Studio Season 2",
+    "year": 2009,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "One letter, one truth. A folk-rock prayer that wakes you up softly.",
+    "youtubeId": "Ra5nTlty6CM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "aankhon-kay-sagar",
+    "title": "Aankhon Kay Sagar",
+    "artist": "Shafqat Amanat Ali",
+    "album": "Coke Studio Season 2",
+    "year": 2009,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Oceans in the eyes. A slow song for a long evening.",
+    "youtubeId": "I7xqX51zqoM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "yar-daddi",
+    "title": "Yar Daddi",
+    "artist": "Ali Zafar",
+    "album": "Coke Studio Season 2",
+    "year": 2009,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A friend in a song. Easy and bright, like a morning chat.",
+    "youtubeId": "SIMb5iPyzHA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "alif-allah-chambay-di-booti",
+    "title": "Alif Allah Chambay Di Booti",
+    "artist": "Arif Lohar, Meesha Shafi",
+    "album": "Coke Studio Season 3",
+    "year": 2010,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Punjabi folk at full tilt. For when you need to move and stop thinking.",
+    "youtubeId": "gjaH2iuoYWE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "chori-chori",
+    "title": "Chori Chori",
+    "artist": "Meesha Shafi",
+    "album": "Coke Studio Season 3",
+    "year": 2010,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "Love in secret. Meesha keeps it low and steady.",
+    "youtubeId": "RZ4k4035JdA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "bibi-sanam",
+    "title": "Bibi Sanam",
+    "artist": "Zeb & Haniya",
+    "album": "Coke Studio Season 3",
+    "year": 2010,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Two voices and a lullaby of a groove. Easy to sink into.",
+    "youtubeId": "GuY-2sHJYhg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "daanah-pah-daanah",
+    "title": "Daanah Pah Daanah",
+    "artist": "Akhtar Chanal Zahri, Komal Rizvi",
+    "album": "Coke Studio Season 4",
+    "year": 2011,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Folk from the heartland, bright and loud. A big, warm sound.",
+    "youtubeId": "u3F7kcLrGvA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "pyaar-naal",
+    "title": "Pyaar Naal",
+    "artist": "Attaullah Khan Esakhelvi",
+    "album": "Coke Studio Season 4",
+    "year": 2011,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "The old Saraiki voice, soft and aching. Love, plainly said.",
+    "youtubeId": "oRoDbwoeBcQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "nindiya-re",
+    "title": "Nindiya Re",
+    "artist": "Kaavish",
+    "album": "Coke Studio Season 4",
+    "year": 2011,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "Sleep, where are you? A song for the hours when it will not come.",
+    "youtubeId": "nAIxCBm3ULk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "kangna",
+    "title": "Kangna",
+    "artist": "Fareed Ayaz, Abu Muhammad",
+    "album": "Coke Studio Season 4",
+    "year": 2011,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Qawwali with a soft touch. A bangle, a lover, a long evening.",
+    "youtubeId": "BXmIpbBOSvI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "ishq-aap-bhe-awalla",
+    "title": "Ishq Aap Bhe Awalla",
+    "artist": "Chakwal Group, Meesha Shafi",
+    "album": "Coke Studio Season 5",
+    "year": 2012,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Folk drums and a loud, glad voice. Shake the heaviness off.",
+    "youtubeId": "j52tXsEbcQM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "school-di-kitaab",
+    "title": "School Di Kitaab",
+    "artist": "Bohemia",
+    "album": "Coke Studio Season 5",
+    "year": 2012,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "Punjabi rap about where you started. Honest and a little proud.",
+    "youtubeId": "e1ZUQoRyhi4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "dasht-e-tanhai",
+    "title": "Dasht-e-Tanhai",
+    "artist": "Meesha Shafi",
+    "album": "Coke Studio Season 5",
+    "year": 2012,
+    "moods": [
+      "lonely",
+      "3am-blues"
+    ],
+    "whyItHits": "Faiz's desert of loneliness, sung low. Stays with you after it ends.",
+    "youtubeId": "tYB-6i_q4sU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "charkha-nolakha",
+    "title": "Charkha Nolakha",
+    "artist": "Atif Aslam, Qayaas",
+    "album": "Coke Studio Season 5",
+    "year": 2012,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "The spinning wheel as a long wait. Atif at his gentlest.",
+    "youtubeId": "y8qU0VcbhBY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "laage-re-nain",
+    "title": "Laage Re Nain",
+    "artist": "Ayesha Omar",
+    "album": "Coke Studio Season 6",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Eyes caught, heart gone. Soft, and a little dreamy.",
+    "youtubeId": "VuvfZ3UJEh8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "channa",
+    "title": "Channa",
+    "artist": "Atif Aslam",
+    "album": "Coke Studio Season 6",
+    "year": 2013,
+    "moods": [
+      "letting-go",
+      "quiet-ache"
+    ],
+    "whyItHits": "A plain plea to a beloved who has gone quiet.",
+    "youtubeId": "8xdbvxXPHaI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "allah-hu",
+    "title": "Allah Hu",
+    "artist": "Saieen Zahoor, Abrar-ul-Haq",
+    "album": "Coke Studio Season 6",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "A single name repeated until the room goes still.",
+    "youtubeId": "S3juikj9LVA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "tum-naraaz-ho",
+    "title": "Tum Naraaz Ho",
+    "artist": "Sajjad Ali",
+    "album": "Coke Studio Season 7",
+    "year": 2014,
+    "moods": [
+      "betrayal-anger",
+      "quiet-ache"
+    ],
+    "whyItHits": "You are angry and I am sorry. A slow, honest apology.",
+    "youtubeId": "Fx7hHmPw8IE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "nadiya",
+    "title": "Nadiya",
+    "artist": "Jimmy Khan, Rahma Ali",
+    "album": "Coke Studio Season 7",
+    "year": 2014,
+    "moods": [
+      "nostalgia",
+      "lonely"
+    ],
+    "whyItHits": "A river and a long goodbye. Soft guitars, slow water.",
+    "youtubeId": "0pHFJELNKZk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "mujhay-baar-baar",
+    "title": "Mujhay Baar Baar",
+    "artist": "Abbas Ali Khan",
+    "album": "Coke Studio Season 7",
+    "year": 2014,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Again and again I think of you. Sweet and unhurried.",
+    "youtubeId": "KaT9lEyqzU0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "man-aamadeh-am",
+    "title": "Man Aamadeh Am",
+    "artist": "Gul Panrra, Atif Aslam",
+    "album": "Coke Studio Season 8",
+    "year": 2015,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Amir Khusrau, sung as a duet. Bright, and impossible to rush.",
+    "youtubeId": "U_DSCLqgZCo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "bewajah",
+    "title": "Bewajah",
+    "artist": "Nabeel Shaukat Ali",
+    "album": "Coke Studio Season 8",
+    "year": 2015,
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "whyItHits": "No reason and every reason. For sadness that does not explain itself.",
+    "youtubeId": "o1VvgO7RNXg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "kadi-aao-ni",
+    "title": "Kadi Aao Ni",
+    "artist": "Mai Dhai, Atif Aslam",
+    "album": "Coke Studio Season 8",
+    "year": 2015,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "Come home sometime. A folk plea, with an old Punjabi sweetness.",
+    "youtubeId": "qgmqIpIbBVY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "tu-kuja-man-kuja",
+    "title": "Tu Kuja Man Kuja",
+    "artist": "Shiraz Uppal, Rafaqat Ali Khan",
+    "album": "Coke Studio Season 9",
+    "year": 2016,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Where you are, where I am. A Sufi swirl that lifts the room.",
+    "youtubeId": "ZQMn5wIoAno",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "lagi-bina-chal-mele-noon-challiye",
+    "title": "Lagi Bina / Chal Mele Noon Challiye",
+    "artist": "Saieen Zahoor, Sanam Marvi",
+    "album": "Coke Studio Season 9",
+    "year": 2016,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Two folk voices on a long ride. Joyful and loose.",
+    "youtubeId": "I3tS2oTUvHI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "paar-chanaa-de",
+    "title": "Paar Chanaa De",
+    "artist": "Shilpa Rao, Noori",
+    "album": "Coke Studio Season 9",
+    "year": 2016,
+    "moods": [
+      "quiet-ache",
+      "homesick"
+    ],
+    "whyItHits": "Across the river. A love story told by the water.",
+    "youtubeId": "TrPvQvbp3Cg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "rang",
+    "title": "Rang",
+    "artist": "Rahat Fateh Ali Khan, Amjad Sabri",
+    "album": "Coke Studio Season 9",
+    "year": 2016,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "Colour and devotion, carried by two great voices.",
+    "youtubeId": "Uks8psEpmB4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "latthay-di-chaadar",
+    "title": "Latthay Di Chaadar",
+    "artist": "Quratulain Balouch, Farhan Saeed",
+    "album": "Coke Studio Season 10",
+    "year": 2017,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A bright, swirling old Punjabi hit. Easy to sing along.",
+    "youtubeId": "SCOKysMnH50",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "faasle",
+    "title": "Faasle",
+    "artist": "Kaavish, Quratulain Balouch",
+    "album": "Coke Studio Season 10",
+    "year": 2017,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "The space between two people. Sung softly across it.",
+    "youtubeId": "9sekgEXGm-E",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "baazi",
+    "title": "Baazi",
+    "artist": "Sahir Ali Bagga, Aima Baig",
+    "album": "Coke Studio Season 10",
+    "year": 2017,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Play it loud, play it again. Bright, driving and defiant.",
+    "youtubeId": "ZYzUKdDunyI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "allahu-akbar",
+    "title": "Allahu Akbar",
+    "artist": "Ahmed Jehanzeb, Shafqat Amanat",
+    "album": "Coke Studio Season 10",
+    "year": 2017,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "A big prayer with room to breathe in it.",
+    "youtubeId": "oJaO4JdFWB8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "piya-ghar-aaya",
+    "title": "Piya Ghar Aaya",
+    "artist": "Fareed Ayaz, Abu Muhammad",
+    "album": "Coke Studio Season 11",
+    "year": 2018,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "My beloved came home. The most joyful return you can hear.",
+    "youtubeId": "WzlO79d3S8c",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "malang",
+    "title": "Malang",
+    "artist": "Sahir Ali Bagga, Aima Baig",
+    "album": "Coke Studio Season 11",
+    "year": 2018,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "A wanderer with nothing to prove. Loud, free and a little wild.",
+    "youtubeId": "OPkfKQpJKXA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "hawa-hawa",
+    "title": "Hawa Hawa",
+    "artist": "Gul Panrra, Hassan Jahangir",
+    "album": "Coke Studio Season 11",
+    "year": 2018,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "An old pop favourite, reborn with a Pashto touch. Sunny and warm.",
+    "youtubeId": "w3s8cjG2WYY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "shikwa-jawab-e-shikwa",
+    "title": "Shikwa / Jawab-e-Shikwa",
+    "artist": "Natasha Baig, Fareed Ayaz, Abu Muhammad",
+    "album": "Coke Studio Season 11",
+    "year": 2018,
+    "moods": [
+      "quiet-ache",
+      "grief"
+    ],
+    "whyItHits": "Iqbal's complaint and the answer to it. Heavy, and worth the wait.",
+    "youtubeId": "LrCek73_e_M",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "dhola",
+    "title": "Dhola",
+    "artist": "Sahir Ali Bagga, Aima Baig",
+    "album": "Coke Studio Season 12",
+    "year": 2019,
+    "moods": [
+      "betrayal-anger",
+      "quiet-ache"
+    ],
+    "whyItHits": "A folk lover's lament with a big, rough voice.",
+    "youtubeId": "gKLM8GpxQ4k",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "aaja-re-moray-saiyaan",
+    "title": "Aaja Re Moray Saiyaan",
+    "artist": "Zeb Bangash",
+    "album": "Coke Studio Season 9",
+    "year": 2016,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "Come home, my love. A classical thumri on a soft guitar.",
+    "youtubeId": "bq29w9MJKTQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "mubarik-mubarik",
+    "title": "Mubarik Mubarik",
+    "artist": "Atif Aslam, Banur's Band",
+    "album": "Coke Studio Season 12",
+    "year": 2019,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Congratulations, and good luck, from the heart. A bright, warm sound.",
+    "youtubeId": "ect_mqKkXTc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "na-tutteya-ve",
+    "title": "Na Tutteya Ve",
+    "artist": "Season opener",
+    "album": "Coke Studio 2020 (Season 13)",
+    "year": 2020,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "An energetic folk opener for a new season.",
+    "youtubeId": "kezdQcNcDCs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "gal-sunn",
+    "title": "Gal Sunn",
+    "artist": "Ali Pervez Mehdi, Meesha Shafi",
+    "album": "Coke Studio 2020 (Season 13)",
+    "year": 2020,
+    "moods": [
+      "quiet-ache",
+      "letting-go"
+    ],
+    "whyItHits": "Listen to what I am saying. Gentle, and not asking for much.",
+    "youtubeId": "HF__XxIvGlA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "saari-dunya",
+    "title": "Saari Dunya",
+    "artist": "Bohemia",
+    "album": "Coke Studio 2020 (Season 13)",
+    "year": 2020,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "The whole world, and you still want your own corner.",
+    "youtubeId": "tEibaYYqOg8",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "thagyan",
+    "title": "Thagyan",
+    "artist": "Zain Zohaib, Quratulain Balouch",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "moods": [
+      "betrayal-anger",
+      "letting-go"
+    ],
+    "whyItHits": "Cheated, and singing about it. Bright music, sharp edges.",
+    "youtubeId": "nNZvaMoiATE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "peechay-hutt",
+    "title": "Peechay Hutt",
+    "artist": "Justin Bibis, Talal Qureshi, Hasan Raheem",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "moods": [
+      "burnt-out",
+      "betrayal-anger"
+    ],
+    "whyItHits": "Step back, let me through. Hip-hop energy for a bad week.",
+    "youtubeId": "dB0AFSUl2Vk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "go",
+    "title": "Go",
+    "artist": "Abdullah Siddiqui, Atif Aslam",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "moods": [
+      "letting-go",
+      "3am-blues"
+    ],
+    "whyItHits": "Go, if you must. Calm, cool and a little sore.",
+    "youtubeId": "GR5U85eo4yQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "blockbuster",
+    "title": "Blockbuster",
+    "artist": "Faris Shafi, Umair Butt, Gharwi Group",
+    "album": "Coke Studio Season 15",
+    "year": 2023,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Loud, big and a bit cheeky. Turn it up when you need a lift.",
+    "youtubeId": "-urTPhh7gNk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "o-yaara",
+    "title": "O Yaara",
+    "artist": "Abdul Hannan, Kaavish",
+    "album": "Coke Studio Season 15",
+    "year": 2023,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Oh friend. A soft, wistful song for the ones you grew up with.",
+    "youtubeId": "4DVDFxiZKCg",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "maghron-la",
+    "title": "Maghron La",
+    "artist": "Sabri Sisters, Rozeo",
+    "album": "Coke Studio Season 15",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "lonely"
+    ],
+    "whyItHits": "Qawwali meets electronic in a soft, strange way. Stays with you.",
+    "youtubeId": "K364wKMGwF0",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "aayi-aayi",
+    "title": "Aayi Aayi",
+    "artist": "Noman Ali Rajper, Babar Mangi, Marvi Saiban",
+    "album": "Coke Studio Season 15",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Sindhi folk with big drums. A glad, joyful arrival.",
+    "youtubeId": "0SkXKAY5rRQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "rangeen",
+    "title": "Rangeen",
+    "artist": "Hasan Raheem, Izzchughtai, Umair",
+    "album": "Coke Studio Nu.WAV",
+    "year": 2026,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Colour and cool air. A modern, easy song for a warm evening.",
+    "youtubeId": "8Ix-ekSoEdY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "dil",
+    "title": "Dil",
+    "artist": "Afusic, Zoha Waseem, Ali Soomro",
+    "album": "Coke Studio Nu.WAV",
+    "year": 2026,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "A heart that will not settle. Gentle and a little restless.",
+    "youtubeId": "e-1zjovjWiA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "maheya",
+    "title": "Maheya",
+    "artist": "Asim Azhar, AARYAN, Rovalio",
+    "album": "Coke Studio Nu.WAV",
+    "year": 2026,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Dear one. A smooth, wistful track made for a night drive.",
+    "youtubeId": "ghajr4DFmSY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "shabnam",
+    "title": "Shabnam",
+    "artist": "Maanu, Zoha Waseem, Talal Qureshi",
+    "album": "Coke Studio Nu.WAV",
+    "year": 2026,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "Dew on the morning grass. Quiet and fresh.",
+    "youtubeId": "wEqbM_APWgs",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "o-majhi-re",
+    "title": "O Majhi Re",
+    "artist": "Shaan, Saurav Moni",
+    "album": "Coke Studio @ MTV Season 1",
+    "year": 2011,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Boatman, take me across. A folk calm with a big river in it.",
+    "youtubeId": "X-CKZCqH6IQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "allah-hoo",
+    "title": "Allah Hoo",
+    "artist": "Hitesh Sonik, Jyoti Nooran, Sultana Nooran",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "Sufi sisters and a name sung until it opens. Pure and strong.",
+    "youtubeId": "Pt0nqbSJiEE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "chhalla",
+    "title": "Chhalla",
+    "artist": "Hari, Sukhmani",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A Punjabi folk ring, a little rough and a lot of joy.",
+    "youtubeId": "C4NijhejNn4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "bismillah",
+    "title": "Bismillah",
+    "artist": "Salim-Sulaiman, Kailash Kher, Munawar Masoom",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "In the name of God, and a big warm voice. A fresh start in sound.",
+    "youtubeId": "w1sqYgnwEqI",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "ki-banu-duniya-da",
+    "title": "Ki Banu Duniya Da",
+    "artist": "Gurdas Maan, Diljit Dosanjh, Jatinder Shah",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "What will become of the world? A Punjabi legend's calm, honest take.",
+    "youtubeId": "pjQyBF2gwjQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "laadki",
+    "title": "Laadki",
+    "artist": "Sachin-Jigar, Taniskha S, Kirtidan G, Rekha B",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "A daughter leaving home, in folk voices. Hard to listen to dry-eyed.",
+    "youtubeId": "5U9uP6riAZM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "ae-rab",
+    "title": "Ae Rab",
+    "artist": "Dhruv Ghanekar, Master Saleem",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "sukoon",
+      "quiet-ache"
+    ],
+    "whyItHits": "O Lord, a plain Punjabi plea. Master Saleem sings it clean.",
+    "youtubeId": "VUQvQtzPDWQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "chadh-chadh-jana",
+    "title": "Chadh Chadh Jana",
+    "artist": "Ram Sampath, Bhanvari Devi, Krishna Kumar Buddha Ram",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Climb, and keep climbing. Rajasthani folk with a push behind it.",
+    "youtubeId": "GHnP54VDXDM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "anhad-naad",
+    "title": "Anhad Naad",
+    "artist": "Ram Sampath, Sona Mohapatra, Shadab Faridi",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "The unstruck sound. Sona Mohapatra over a slow, deep groove.",
+    "youtubeId": "Ft3Cr6oLwOA",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "allah-veh",
+    "title": "Allah Veh",
+    "artist": "Manj Musik, Raftaar, Jashan Singh",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "burnt-out",
+      "betrayal-anger"
+    ],
+    "whyItHits": "Rap, Punjabi and a plea to God. Loud, raw, honest.",
+    "youtubeId": "DqPxakBbWgk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "kare-mann-bhajan",
+    "title": "Kare Mann Bhajan",
+    "artist": "Salim-Sulaiman",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "A bhajan for the heart. Calm and clean.",
+    "youtubeId": "FJ0PO7asAxM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "khalasi",
+    "title": "Khalasi",
+    "artist": "Aditya Gadhvi, Achint",
+    "album": "Coke Studio Bharat",
+    "year": 2023,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "A Gujarati sailor's song that went everywhere. Big, bright and joyful.",
+    "youtubeId": "t7wSjy9Lv-o",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "magic",
+    "title": "Magic",
+    "artist": "Diljit Dosanjh, The Quickstyle",
+    "album": "Coke Studio Bharat",
+    "year": 2024,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Diljit's easy swagger over a funky groove. Turns the day around.",
+    "youtubeId": "mYWQ9dyBFlQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "udja",
+    "title": "Udja",
+    "artist": "OAFF, Savera, Burrah, Jasleen",
+    "album": "Coke Studio Bharat",
+    "year": 2023,
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "whyItHits": "Fly. A Hindi rap hymn to leaving the weight behind.",
+    "youtubeId": "0Ehp0lTRHuM",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "punjab-vekh-ke",
+    "title": "Punjab Vekh Ke",
+    "artist": "Thiarajxtt, Gulab Sidhu, Jassa Dhillon, Raaginder",
+    "album": "Coke Studio Bharat",
+    "year": 2025,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "Seeing Punjab again. For anyone far from the fields.",
+    "youtubeId": "lypisKZEcdQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "hoor",
+    "title": "Hoor",
+    "artist": "Faheem Abdullah, Arslan Nizami, Qaiser Nizami",
+    "album": "Coke Studio Bharat",
+    "year": 2026,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "A fairy-tale ache in Urdu, sung across the border.",
+    "youtubeId": "9S5_E65AbTQ",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "ishq-bawla",
+    "title": "Ishq Bawla",
+    "artist": "Dhanda Nyoliwala, Xvir Grewal",
+    "album": "Coke Studio Bharat",
+    "year": 2025,
+    "moods": [
+      "letting-go",
+      "nostalgia"
+    ],
+    "whyItHits": "Mad in love, in a Haryanvi groove. A little silly, and honest.",
+    "youtubeId": "s0bJkT5EyTc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "saiyaan",
+    "title": "Saiyaan",
+    "artist": "Shuja Haider, Rachel Viccaji",
+    "album": "Coke Studio Season 12",
+    "year": 2019,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "A slow, sweet duet for someone who left too early.",
+    "youtubeId": "F0Mfz3B16KE",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "pakistani"
+  },
+  {
+    "id": "jagao-mere-des-ko",
+    "title": "Jagao Mere Des Ko",
+    "artist": "A.R. Rahman, Suchi, Blaaze",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Wake my country. A big, hopeful song for a tired morning.",
+    "youtubeId": "7FKEy_RWwQk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "ghar",
+    "title": "Ghar",
+    "artist": "Hitesh Sonik, Piyush Mishra",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "Home, in one word. Piyush Mishra sings it like a story told at night.",
+    "youtubeId": "bfk6AzvyX4k",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "chan-kitthan",
+    "title": "Chan Kitthan",
+    "artist": "Hitesh Sonik, Sukhwinder Singh",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "Where have you been, my moon? A Punjabi folk question, sung in the dark.",
+    "youtubeId": "8FEh1ZoNmeo",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "haal-ve-rabba",
+    "title": "Haal Ve Rabba",
+    "artist": "Hitesh Sonik, Hans Raj Hans, Shruti Pathak",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "grief"
+    ],
+    "whyItHits": "Tell God your condition. A Sufi heartache, said plainly.",
+    "youtubeId": "_Ts-Se8p9ys",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "bannado",
+    "title": "Bannado",
+    "artist": "Sachin-Jigar, Tochi Raina, Bhungarkhan Manganiar",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A wedding song from the desert. Colourful and a little wistful.",
+    "youtubeId": "_-65XaYsn8w",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "birha",
+    "title": "Birha",
+    "artist": "Dhruv Ghanekar, Kalpana Patowary, Sonia Saigal",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "Separation as a folk song. Sad, but warm around the edges.",
+    "youtubeId": "8zYkp7fl-Hk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "pinjra",
+    "title": "Pinjra",
+    "artist": "Clinton Cerejo, Jonita Gandhi, Sanam Puri",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "A cage and a wish to leave it. Pop and folk, cleanly mixed.",
+    "youtubeId": "YzuFbqNfCOk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "pir-jalani",
+    "title": "Pir Jalani",
+    "artist": "Clinton Cerejo, Barmer Boys",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Desert folk from the Barmer Boys. Rough, warm and a little mystical.",
+    "youtubeId": "2RlDMP5bdQk",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "soz-o-salaam",
+    "title": "Soz O Salaam",
+    "artist": "A.R. Rahman, Ustad Ghulam Mustafa Khan",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "quiet-ache",
+      "grief"
+    ],
+    "whyItHits": "Rahman and a classical master in a quiet, serious mood.",
+    "youtubeId": "oaXbo_PZvV4",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "namaste",
+    "title": "Namaste",
+    "artist": "Salim-Sulaiman, Des Raj Lachkani, Shraddha Pandit",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "homesick"
+    ],
+    "whyItHits": "A greeting, a folk drum, and a warm welcome home.",
+    "youtubeId": "FQtgb8tF0oY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "kyun-na",
+    "title": "Kyun Na",
+    "artist": "Amit Trivedi, Dhruv Sangari, Karthik, Chandana Bala",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Why not? A playful, easy Amit Trivedi tune.",
+    "youtubeId": "JFF_Mss_uLc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "do-gallan",
+    "title": "Do Gallan",
+    "artist": "Hitesh Sonik, Alisha Batth, Vijay Prakash",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Two little words from a long-ago love. Soft Punjabi folk-pop.",
+    "youtubeId": "3l1UrLIIF1Y",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "lamh-tera",
+    "title": "Lamh Tera",
+    "artist": "Hitesh Sonik, Raghubir Yadav",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "lonely",
+      "nostalgia"
+    ],
+    "whyItHits": "A moment of yours. Raghubir Yadav tells it like a story you half remember.",
+    "youtubeId": "Bft1EZxmp1Q",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "man-patang-mast-malang",
+    "title": "Man Patang, Mast Malang",
+    "artist": "Ehsaan Noorani, Loy Mendonsa, Mahalakshmi Iyer",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "A mind like a kite, a heart like a wanderer. Light and joyful.",
+    "youtubeId": "GvkeBgc063A",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "aisi-bani",
+    "title": "Aisi Bani",
+    "artist": "Clinton Cerejo, Bianca Gomes, Vijay Prakash, Sonu Kakkar",
+    "album": "Coke Studio @ MTV Season 3",
+    "year": 2013,
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "whyItHits": "A spirited mix of voices. Bright, brash and a little silly.",
+    "youtubeId": "834hvSbqyZY",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "i-wanna-fly",
+    "title": "I Wanna Fly",
+    "artist": "Sharmilee, Babul Supriyo, Anupam Roy, Javed Akhtar",
+    "album": "Coke Studio @ MTV Season 4",
+    "year": 2015,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Fly out of the weight. Javed Akhtar in the mix, and a big lift.",
+    "youtubeId": "1Q0PZ4tRuck",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "bollywood"
+  },
+  {
+    "id": "bari-bari",
+    "title": "Bari Bari",
+    "artist": "Amit Trivedi, Shriram Iyer, Natalie Di Luccio",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "One by one, the memories. Soft pop with a folk lilt.",
+    "youtubeId": "CGu8W4cFlUw",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "kajar-bin-kare",
+    "title": "Kajar Bin Kare",
+    "artist": "Karsh Kale, Salim Merchant",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "The old Rajasthani sorrow, in a modern groove.",
+    "youtubeId": "qsnwftjlW5o",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
+  },
+  {
+    "id": "saathi-salaam",
+    "title": "Saathi Salaam",
+    "artist": "Clinton Cerejo, Sawan Khan Manganiyar",
+    "album": "Coke Studio @ MTV Season 2",
+    "year": 2012,
+    "moods": [
+      "homesick",
+      "nostalgia"
+    ],
+    "whyItHits": "Salaam to a companion. Manganiyar voices carry it a long way.",
+    "youtubeId": "z4vtCuw2774",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "coke",
+    "cokeStyle": "hindi"
   }
 ]

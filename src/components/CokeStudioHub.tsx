@@ -30,6 +30,7 @@ export function CokeStudioHub({ songs }: { songs: Song[] }) {
   const [mood, setMood] = useState<MoodId | null>(null);
   const [q, setQ] = useState("");
   const [sort, setSort] = useState<Sort>("mixed");
+  const [season, setSeason] = useState("");
   const [shown, setShown] = useState(12);
 
   useEffect(() => {
@@ -45,12 +46,23 @@ export function CokeStudioHub({ songs }: { songs: Song[] }) {
     window.history.replaceState(null, "", url);
   };
 
+  // Every season and album on the shelf, oldest first, with how many sessions each has.
+  const seasons = useMemo(() => {
+    const m = new Map<string, { year: number; n: number }>();
+    for (const s of songs) {
+      const cur = m.get(s.album);
+      if (cur) cur.n++;
+      else m.set(s.album, { year: s.year, n: 1 });
+    }
+    return [...m.entries()].sort((a, b) => a[1].year - b[1].year || a[0].localeCompare(b[0]));
+  }, [songs]);
   const counts = useMemo(() => Object.fromEntries(STYLES.map((c) => [c.id, songs.filter((s) => s.cokeStyle === c.id).length])) as Record<CokeStyle, number>, [songs]);
   const list = useMemo(() => {
     const t = q.trim().toLowerCase();
     let out = songs.filter(
       (s) =>
         (!style || s.cokeStyle === style) &&
+        (!season || s.album === season) &&
         (!mood || s.moods.includes(mood)) &&
         (!t || `${s.title} ${s.artist} ${s.album} ${s.year}`.toLowerCase().includes(t)),
     );
@@ -58,7 +70,7 @@ export function CokeStudioHub({ songs }: { songs: Song[] }) {
     else if (sort === "old") out = out.slice().sort((a, b) => a.year - b.year);
     else if (!style) out = interleave(out);
     return out;
-  }, [songs, style, mood, q, sort]);
+  }, [songs, style, season, mood, q, sort]);
   const playable = useMemo(() => list.filter((s) => s.youtubeId && s.embedOk), [list]);
   const surprise = () => {
     if (!playable.length) return;
@@ -69,8 +81,9 @@ export function CokeStudioHub({ songs }: { songs: Song[] }) {
     setMood(null);
     setQ("");
     setSort("mixed");
+    setSeason("");
   };
-  const filtered = !!(style || mood || q || sort !== "mixed");
+  const filtered = !!(style || mood || q || season || sort !== "mixed");
 
   return (
     <div>
@@ -116,6 +129,25 @@ export function CokeStudioHub({ songs }: { songs: Song[] }) {
               aria-label="Search Coke Studio"
               className="w-full bg-transparent text-paper outline-none placeholder:text-faint"
             />
+          </label>
+          <label className="flex items-center gap-2 text-sm text-muted">
+            <span className="sr-only sm:not-sr-only">Season</span>
+            <select
+              value={season}
+              onChange={(e) => {
+                setSeason(e.target.value);
+                setShown(12);
+              }}
+              aria-label="Filter by season"
+              className="max-w-[14rem] cursor-pointer rounded-full border border-line bg-night-2 px-3 py-2 text-sm text-paper outline-none focus:border-dusk"
+            >
+              <option value="">All seasons</option>
+              {seasons.map(([name, v]) => (
+                <option key={name} value={name}>
+                  {name} ({v.n})
+                </option>
+              ))}
+            </select>
           </label>
           <div role="group" aria-label="Sort" className="flex rounded-full border border-line p-0.5 text-sm">
             {(
