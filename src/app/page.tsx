@@ -3,6 +3,7 @@ import { CuratedPreview, Hero, HomeFilterBar, LateNightFeed, MoodBar } from "@/c
 import { CreatorNote, WhySukoonless } from "@/components/Welcome";
 import { ContinueListening } from "@/components/Lanes";
 import { SiteStats } from "@/components/SiteStats";
+import { SongsForThisHour } from "@/components/SongsForThisHour";
 
 export default function HomePage() {
   const songs = getSongs();
@@ -18,6 +19,7 @@ export default function HomePage() {
       <HomeFilterBar songs={songs} dialogues={dialogues} movies={getMovies()} articles={articles} memes={getMemes()} />
       <ContinueListening songs={songs} className="mx-auto max-w-page px-5 pb-14" />
       <MoodBar />
+      <SongsForThisHour songs={songs} className="pt-16" />
       <SiteStats
         stats={[
           { label: "Songs, Hindi and English", value: songs.length, href: "/music/" },

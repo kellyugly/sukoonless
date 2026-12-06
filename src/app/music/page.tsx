@@ -5,6 +5,7 @@ import { PageIntro } from "@/components/PageIntro";
 import { SupportCard } from "@/components/SupportCard";
 import { MusicFeed } from "@/components/Feeds";
 import { MoreText } from "@/components/MoreText";
+import { SongsForThisHour } from "@/components/SongsForThisHour";
 
 export const metadata: Metadata = pageMeta('Music for the hour nobody else is awake', 'Hindi and English songs for heartbreak, grief, loneliness and long nights — sorted by mood, playing right on the page.', { path: '/music/' });
 
@@ -17,6 +18,7 @@ export default function MusicPage() {
           rest="Press play and the rest keep going on their own."
         />
       </PageIntro>
+      <SongsForThisHour songs={getSongs()} className="mb-10" />
       <SupportCard className="mb-8" />
       <section className="mx-auto max-w-page px-5">
         <MusicFeed songs={getSongs()} picks={getMoodPicks()} />

@@ -9,6 +9,7 @@ type Item = { id: string; label: string; hint: string; group: string; run: (r: R
 
 const PAGES: { href: string; label: string; hint: string }[] = [
   { href: "/music/", label: "Music", hint: "Songs by mood, playing on the page" },
+  { href: "/music/#this-hour", label: "Songs for this hour", hint: "A small set picked by the time of day" },
   { href: "/coke-studio/", label: "Coke Studio", hint: "Hindi, Bollywood and Pakistani sessions" },
   { href: "/dialogues/", label: "Dialogues", hint: "Film and series lines that say it" },
   { href: "/watch/", label: "Watch", hint: "Films and series for the mood" },
