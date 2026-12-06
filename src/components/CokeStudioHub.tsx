@@ -5,7 +5,7 @@ import type { CokeStyle, Song } from "@/lib/types";
 import { MOODS, moodLabel } from "@/lib/moods";
 import type { MoodId } from "@/lib/types";
 import { Pill } from "./MoodPills";
-import { SongCard } from "./Cards";
+import { SongCard, SongRow } from "./Cards";
 import { usePlayer } from "./Player";
 import { CountUp, Reveal } from "./Motion";
 
@@ -15,7 +15,9 @@ const STYLES: { id: CokeStyle; label: string; line: string; tone: string }[] = [
   { id: "pakistani", label: "Pakistani", line: "Coke Studio Pakistan: Abida, Atif, Ali Sethi and more.", tone: "from-paper/15" },
 ];
 
-type Sort = "mixed" | "new" | "old";
+type Sort = "mixed" | "top" | "new" | "old";
+
+const compact = (n: number) => (n >= 1e9 ? `${(n / 1e9).toFixed(1)}B` : n >= 1e6 ? `${Math.round(n / 1e6)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : String(n));
 
 function interleave(list: Song[]): Song[] {
   const lanes = STYLES.map((c) => list.filter((s) => s.cokeStyle === c.id));
@@ -66,11 +68,13 @@ export function CokeStudioHub({ songs }: { songs: Song[] }) {
         (!mood || s.moods.includes(mood)) &&
         (!t || `${s.title} ${s.artist} ${s.album} ${s.year}`.toLowerCase().includes(t)),
     );
-    if (sort === "new") out = out.slice().sort((a, b) => b.year - a.year);
+    if (sort === "top") out = out.slice().sort((a, b) => (b.views ?? 0) - (a.views ?? 0));
+    else if (sort === "new") out = out.slice().sort((a, b) => b.year - a.year);
     else if (sort === "old") out = out.slice().sort((a, b) => a.year - b.year);
     else if (!style) out = interleave(out);
     return out;
   }, [songs, style, season, mood, q, sort]);
+  const top10 = useMemo(() => songs.filter((s) => s.views && s.youtubeId && s.embedOk).sort((a, b) => (b.views ?? 0) - (a.views ?? 0)).slice(0, 10), [songs]);
   const playable = useMemo(() => list.filter((s) => s.youtubeId && s.embedOk), [list]);
   const surprise = () => {
     if (!playable.length) return;
@@ -110,6 +114,27 @@ export function CokeStudioHub({ songs }: { songs: Song[] }) {
           </Reveal>
         ))}
       </div>
+
+      {top10.length > 0 && (
+        <Reveal>
+          <section aria-label="Most watched Coke Studio sessions" className="card mt-10 p-5 sm:p-7">
+            <div className="flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <p className="eyebrow">Top 10</p>
+                <h2 className="mt-1 font-serif text-3xl text-paper">The most-watched sessions</h2>
+              </div>
+              <button type="button" className="btn-ghost" onClick={() => playAll(top10)}>
+                Play the top 10
+              </button>
+            </div>
+            <ol className="mt-5 grid gap-x-8 md:grid-cols-2">
+              {top10.map((s, n) => (
+                <SongRow key={s.id} song={s} queue={top10} n={n + 1} wrapOnPhone meta={`${compact(s.views ?? 0)} views`} />
+              ))}
+            </ol>
+          </section>
+        </Reveal>
+      )}
 
       <div className="mt-10 flex flex-col gap-5" role="search">
         <div className="flex flex-wrap items-center gap-3">
@@ -153,6 +178,7 @@ export function CokeStudioHub({ songs }: { songs: Song[] }) {
             {(
               [
                 ["mixed", "Mixed"],
+                ["top", "Most watched"],
                 ["new", "Newest"],
                 ["old", "Oldest"],
               ] as [Sort, string][]

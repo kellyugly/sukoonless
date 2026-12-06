@@ -41,6 +41,8 @@ export interface Song {
   lang?: "hindi" | "english" | "instrumental";
   /** Shelf on the music page. */
   genre?: "film" | "classic" | "ghazal" | "indie" | "coke" | "pop" | "rock" | "blues" | "jazz" | "catjazz";
+  /** For Coke Studio songs: YouTube views when it was last checked (Dec 2026). Used to rank the top sessions. */
+  views?: number;
   /** For Coke Studio songs: which tradition the session belongs to. */
   cokeStyle?: CokeStyle;
   /** For jazz: vocal, soul jazz, cool & modal instrumentals, bossa nova, or a cat-jazz night mix. */

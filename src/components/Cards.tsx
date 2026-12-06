@@ -105,7 +105,7 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
 
 /** Compact row for tracklists. */
 /** wrapOnPhone: under 640px, a 64px thumbnail and titles that wrap to two lines instead of being cut. */
-export function SongRow({ song, queue, n, wrapOnPhone = false }: { song: Song; queue: Song[]; n: number; wrapOnPhone?: boolean }) {
+export function SongRow({ song, queue, n, wrapOnPhone = false, meta }: { song: Song; queue: Song[]; n: number; wrapOnPhone?: boolean; meta?: string }) {
   const { play, current, status } = usePlayer();
   const isCurrent = current?.id === song.id;
   return (
@@ -123,7 +123,7 @@ export function SongRow({ song, queue, n, wrapOnPhone = false }: { song: Song; q
             {song.artist} · {song.album}
           </span>
         </span>
-        <span className="hidden text-xs text-faint sm:block">{song.year}</span>
+        <span className="hidden text-xs text-faint sm:block">{meta ?? song.year}</span>
       </button>
       <FavButton song={song} />
     </li>
