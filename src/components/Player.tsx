@@ -404,9 +404,14 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
   // Play / pause / skip buttons on a remote or keyboard. The TV app forwards them as "sukoon:media".
   const mediaRef = useRef<(what: string) => void>(() => {});
+  const resumeRef = useRef<() => void>(() => {});
   mediaRef.current = (what: string) => {
     const p = playerRef.current;
-    if (!current) return;
+    if (!current) {
+      // Nothing playing yet: the play button picks up where the listener left off.
+      if (what === "play" || what === "toggle") resumeRef.current();
+      return;
+    }
     if (what === "next") advance(1);
     else if (what === "prev") advance(-1);
     else if (what === "play") p?.playVideo();
@@ -455,6 +460,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     seekRef.current = resume.t;
     play(resume.song);
   };
+  resumeRef.current = resumePlay;
   const dismissResume = () => {
     setResume(null);
     saveLocal(KEYS.resume, null);

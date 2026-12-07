@@ -699,3 +699,13 @@ html.tv .tv-full .tv-controls {
 html.tv .tv-full .tv-controls button {
   transform: scale(1.2);
 }
+/* shorter song cards, so a whole row fits on the screen */
+html.tv .tv-why .eyebrow {
+  display: none;
+}
+html.tv .tv-why p:not(.eyebrow) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}

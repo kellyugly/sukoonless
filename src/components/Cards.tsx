@@ -73,7 +73,7 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
           {song.album} · {song.year}
         </p>
 
-        <div className="mt-4 border-l-2 border-amber/50 pl-4">
+        <div className="tv-why mt-4 border-l-2 border-amber/50 pl-4">
           <p className="eyebrow !text-amber/90">{t("card.why")}</p>
           <p className="mt-1.5 text-[0.92rem] leading-relaxed text-paper/90">{song.whyItHits}</p>
         </div>
@@ -83,7 +83,8 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
             <LangBadge song={song} />
             <MoodTags moods={song.moods.slice(0, 2)} />
           </div>
-          <div className="flex gap-3 text-xs">
+          {/* web links are no use with a TV remote */}
+          <div data-tv-hide className="flex gap-3 text-xs">
             {song.youtubeId && (
               <a href={ytWatch(song.youtubeId)} target="_blank" rel="noreferrer" className="text-muted underline decoration-line underline-offset-4 hover:text-paper">
                 YouTube ↗
@@ -94,7 +95,7 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
             </a>
           </div>
         </div>
-        <div className="mt-3 flex flex-wrap gap-2">
+        <div data-tv-hide className="mt-3 flex flex-wrap gap-2">
           <SendButton id={song.id} title={song.title} />
           <StoryButton song={song} />
         </div>
