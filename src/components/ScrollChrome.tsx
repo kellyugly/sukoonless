@@ -36,7 +36,7 @@ export function ScrollChrome() {
         onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })}
         aria-label="Back to top"
         tabIndex={far ? 0 : -1}
-        className={`fixed right-4 bottom-24 z-30 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-line bg-night-2/90 text-muted shadow-[0_10px_30px_-10px_#000] backdrop-blur transition-all duration-300 hover:text-paper max-sm:bottom-20 ${
+        className={`fixed right-4 bottom-24 z-30 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-line bg-night-2/90 text-muted shadow-[0_10px_30px_-10px_#000] backdrop-blur transition-all duration-300 hover:text-paper max-sm:bottom-36 ${
           far ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
         }`}
       >

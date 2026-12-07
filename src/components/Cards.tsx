@@ -290,7 +290,7 @@ export function MovieCard({ m }: { m: Movie }) {
       </div>
 
       <div className="flex flex-1 flex-col p-6">
-        <h3 className="font-serif text-2xl leading-tight text-paper">{m.title}</h3>
+        <h2 className="font-serif text-2xl leading-tight text-paper">{m.title}</h2>
         <p className="mt-1 text-sm text-muted">
           {m.language} · {m.year}
         </p>
@@ -339,7 +339,7 @@ export function ArticleRow({ a }: { a: Article }) {
             <span className="mx-2 text-faint">/</span>
             {a.subject}
           </p>
-          <h3 className="mt-3 font-serif text-2xl leading-snug text-paper transition-colors group-hover:text-amber sm:text-[1.7rem]">{a.title}</h3>
+          <h2 className="mt-3 font-serif text-2xl leading-snug text-paper transition-colors group-hover:text-amber sm:text-[1.7rem]">{a.title}</h2>
           <p className="mt-3 max-w-2xl leading-relaxed text-muted">{a.dek}</p>
           <p className="mt-4 text-xs text-faint">
             {formatDate(a.date)} · {a.readMinutes} min read

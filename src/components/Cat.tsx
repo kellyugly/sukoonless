@@ -69,7 +69,7 @@ export function MoodArt({ seed, className = "", label }: { seed: number; classNa
   const moonX = 40 + (seed % 220);
   const variant = (seed % 2) + 1;
   return (
-    <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" className={className} role="img" aria-label={label ?? ""}>
+    <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" className={className} {...(label ? { role: "img", "aria-label": label } : { "aria-hidden": true })}>
       <rect width="320" height="180" fill={bg} />
       <circle cx={moonX} cy="58" r="44" fill={fg} opacity="0.12" />
       <circle cx={moonX} cy="58" r="16" fill={fg} opacity="0.5" />

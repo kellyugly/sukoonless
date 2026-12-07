@@ -4,8 +4,16 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { MOODS } from "@/lib/moods";
 import { useMood } from "./MoodProvider";
+import { usePlayer } from "./Player";
+import { smartSearch } from "@/lib/smartSearch";
+import { foldText, looseMatch } from "@/lib/search";
+import type { Song } from "@/lib/types";
 
 type Item = { id: string; label: string; hint: string; group: string; run: (r: ReturnType<typeof useRouter>) => void };
+type Line = { id: string; quote: string; translation?: string; character: string; title: string };
+type Index = { songs: Song[]; lines: Line[] };
+
+const EXAMPLES = ["sad pakistani", "lofi to sleep", "rain", "old hindi", "Atif Aslam"];
 
 const PAGES: { href: string; label: string; hint: string }[] = [
   { href: "/music/", label: "Music", hint: "Songs by mood, playing on the page" },
@@ -38,6 +46,9 @@ export const openPalette = () => window.dispatchEvent(new Event("sukoon:palette"
 export function CommandPalette() {
   const router = useRouter();
   const { setMood } = useMood();
+  const { play, playAll } = usePlayer();
+  const [index, setIndex] = useState<Index | null>(null);
+  const [failed, setFailed] = useState(false);
   const [open, setOpen] = useState(false);
   const [q, setQ] = useState("");
   const [i, setI] = useState(0);
@@ -76,11 +87,38 @@ export function CommandPalette() {
     [setMood],
   );
 
-  const shown = useMemo(() => {
+  // The song list is fetched the first time the box opens, so pages stay light.
+  useEffect(() => {
+    if (!open || index) return;
+    setFailed(false);
+    fetch("/search.json")
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((d: Index) => setIndex(d))
+      .catch(() => setFailed(true));
+  }, [open, index]);
+
+  const found = useMemo(() => (index && q.trim().length > 1 ? smartSearch(index.songs, q) : []), [index, q]);
+
+  const shown = useMemo<Item[]>(() => {
     const t = q.trim().toLowerCase();
     if (!t) return items;
-    return items.filter((x) => `${x.label} ${x.hint} ${x.group}`.toLowerCase().includes(t));
-  }, [items, q]);
+    const out: Item[] = [];
+    if (found.length > 1)
+      out.push({
+        id: "play-all",
+        label: `▶ Play all ${found.length} matches`,
+        hint: "Shuffled",
+        group: "Songs",
+        run: () => playAll(found, { shuffle: true }),
+      });
+    for (const s of found.slice(0, 7)) out.push({ id: `song-${s.id}`, label: s.title, hint: `${s.artist} · ${s.album}`, group: "Songs", run: () => play(s, found) });
+    if (index && t.length > 2) {
+      const f = foldText(t);
+      for (const l of index.lines.filter((l) => looseMatch(foldText(`${l.quote} ${l.translation ?? ""} ${l.title} ${l.character}`), f)).slice(0, 3))
+        out.push({ id: `line-${l.id}`, label: `“${l.quote}”`, hint: l.title, group: "Film lines", run: (r) => r.push("/dialogues/") });
+    }
+    return [...out, ...items.filter((x) => `${x.label} ${x.hint} ${x.group}`.toLowerCase().includes(t))];
+  }, [items, q, found, index, play, playAll]);
 
   useEffect(() => setI(0), [q, open]);
   useEffect(() => {
@@ -142,14 +180,43 @@ export function CommandPalette() {
                 setI((n) => Math.max(0, n - 1));
               } else if (e.key === "Enter") go(shown[i]);
             }}
-            placeholder="Jump to a page, a mood, a shelf…"
+            placeholder="Search songs, singers, moods…"
             aria-label="Search and jump"
+            role="combobox"
+            aria-expanded="true"
+            aria-controls="palette-list"
+            aria-activedescendant={shown[i] ? `palette-${shown[i].id}` : undefined}
             className="h-14 w-full bg-transparent text-paper outline-none placeholder:text-faint"
           />
           <kbd className="hidden rounded border border-line px-1.5 py-0.5 text-[10px] text-faint sm:block">Esc</kbd>
         </div>
-        <ul ref={listRef} role="listbox" className="max-h-[50vh] overflow-y-auto p-2">
-          {shown.length === 0 && <li className="px-3 py-6 text-center text-sm text-muted">Nothing here. Try “mood”, “jazz” or “coke”.</li>}
+        {!q.trim() && (
+          <div className="flex flex-wrap items-center gap-2 border-b border-line px-4 py-3">
+            <span className="text-xs text-faint">Try</span>
+            {EXAMPLES.map((x) => (
+              <button
+                key={x}
+                type="button"
+                onClick={() => {
+                  setQ(x);
+                  inputRef.current?.focus();
+                }}
+                className="cursor-pointer rounded-full border border-line px-3 py-1 text-xs text-muted hover:border-amber/60 hover:text-paper"
+              >
+                {x}
+              </button>
+            ))}
+          </div>
+        )}
+        <p className="sr-only" role="status">
+          {q.trim() ? `${shown.length} results` : ""}
+        </p>
+        <ul ref={listRef} id="palette-list" role="listbox" aria-label="Results" className="max-h-[50vh] overflow-y-auto p-2">
+          {shown.length === 0 && (
+            <li className="px-3 py-6 text-center text-sm text-muted">
+              {failed ? "Couldn’t load the song list. Check your connection and try again." : !index ? "Loading songs…" : "Nothing here. Try a singer, a mood like “calm”, or “ghazal”."}
+            </li>
+          )}
           {shown.map((it, n) => {
             const head = it.group !== lastGroup ? ((lastGroup = it.group), <li key={`h-${it.group}`} role="presentation" className="eyebrow px-3 pt-3 pb-1">{it.group}</li>) : null;
             return (
@@ -158,14 +225,15 @@ export function CommandPalette() {
                 <button
                   type="button"
                   role="option"
+                  id={`palette-${it.id}`}
                   aria-selected={n === i}
                   data-i={n}
                   onMouseEnter={() => setI(n)}
                   onClick={() => go(it)}
                   className={`flex w-full cursor-pointer items-baseline justify-between gap-4 rounded-xl px-3 py-2.5 text-left ${n === i ? "bg-amber-soft text-paper" : "text-paper"}`}
                 >
-                  <span className="text-sm">{it.label}</span>
-                  <span className="truncate text-xs text-faint">{it.hint}</span>
+                  <span className="min-w-0 truncate text-sm">{it.label}</span>
+                  <span className="max-w-[50%] shrink-0 truncate text-xs text-muted">{it.hint}</span>
                 </button>
               </li>
             );

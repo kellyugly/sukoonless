@@ -16,6 +16,9 @@ interface PrefsCtx {
   chosen: boolean | null; // null = not read from storage yet
   night: boolean;
   setNight: (on: boolean) => void;
+  /** Larger text across the site. */
+  bigText: boolean;
+  setBigText: (on: boolean) => void;
   /** The roaming cat. */
   catOn: boolean;
   setCatOn: (on: boolean) => void;
@@ -28,6 +31,8 @@ const Ctx = createContext<PrefsCtx>({
   chosen: null,
   night: false,
   setNight: () => {},
+  bigText: false,
+  setBigText: () => {},
   catOn: true,
   setCatOn: () => {},
   t: (k) => translate(k, "both"),
@@ -36,12 +41,14 @@ const Ctx = createContext<PrefsCtx>({
 const LANG_KEY = "sukoonless:lang";
 const NIGHT_KEY = "sukoonless:night";
 const CAT_KEY = "sukoonless:cat";
+const BIG_KEY = "sukoonless:bigtext";
 
 export function PrefsProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState<Lang>("both");
   const [chosen, setChosen] = useState<boolean | null>(null);
   const [night, setNightState] = useState(false);
   const [catOn, setCatState] = useState(true);
+  const [bigText, setBigState] = useState(false);
 
   useEffect(() => {
     try {
@@ -57,6 +64,7 @@ export function PrefsProvider({ children }: { children: React.ReactNode }) {
       const h = new Date().getHours();
       setNightState(n === "on" || (n === null && h >= 0 && h < 5));
       setCatState(window.localStorage.getItem(CAT_KEY) !== "off");
+      setBigState(window.localStorage.getItem(BIG_KEY) === "on");
     } catch {
       setChosen(false);
     }
@@ -94,9 +102,21 @@ export function PrefsProvider({ children }: { children: React.ReactNode }) {
     }
   }, []);
 
+  useEffect(() => {
+    document.documentElement.classList.toggle("big-text", bigText);
+  }, [bigText]);
+  const setBigText = useCallback((on: boolean) => {
+    setBigState(on);
+    try {
+      window.localStorage.setItem(BIG_KEY, on ? "on" : "off");
+    } catch {
+      /* ignore */
+    }
+  }, []);
+
   const t = useCallback((k: StrKey) => translate(k, lang), [lang]);
 
-  return <Ctx.Provider value={{ lang, setLang, chosen, night, setNight, catOn, setCatOn, t }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ lang, setLang, chosen, night, setNight, bigText, setBigText, catOn, setCatOn, t }}>{children}</Ctx.Provider>;
 }
 
 export const usePrefs = () => useContext(Ctx);

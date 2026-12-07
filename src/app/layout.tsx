@@ -13,6 +13,8 @@ import { InstallCard } from "@/components/InstallCard";
 import { CommandPalette } from "@/components/CommandPalette";
 import { ScrollChrome } from "@/components/ScrollChrome";
 import { TvRemote } from "@/components/TvRemote";
+import { TabBar } from "@/components/TabBar";
+import { Shortcuts } from "@/components/Shortcuts";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const lora = Lora({ subsets: ["latin"], variable: "--font-lora", style: ["normal", "italic"], display: "swap" });
@@ -74,6 +76,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <CommandPalette />
               <ScrollChrome />
               <TvRemote />
+              <TabBar />
+              <Shortcuts />
             </PlayerProvider>
           </MoodProvider>
         </PrefsProvider>

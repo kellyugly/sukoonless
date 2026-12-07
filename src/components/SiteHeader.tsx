@@ -34,11 +34,79 @@ const LANGS: { id: Lang; label: string; title: string }[] = [
   { id: "en", label: "English", title: "English songs, lines and films only" },
 ];
 
+/** Language, lights and text size, behind one button. */
+function DisplayMenu() {
+  const { lang, setLang, night, setNight, bigText, setBigText } = usePrefs();
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: MouseEvent) => ref.current && !ref.current.contains(e.target as Node) && setOpen(false);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+  return (
+    <div ref={ref} className="relative">
+      <button
+        type="button"
+        aria-haspopup="dialog"
+        aria-expanded={open}
+        aria-label="Display settings: language, lights and text size"
+        title="Language, lights and text size"
+        onClick={() => setOpen((o) => !o)}
+        className={`flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border font-serif text-sm transition-colors ${open ? "border-amber/60 bg-amber-soft text-paper" : "border-line text-muted hover:text-paper"}`}
+      >
+        Aa
+      </button>
+      {open && (
+        <div role="dialog" aria-label="Display settings" className="absolute right-0 z-50 mt-3 w-64 animate-fade-in rounded-2xl border border-line bg-night-2 p-4 shadow-[0_24px_60px_-20px_#000]">
+          <p className="eyebrow">Language</p>
+          <div role="group" aria-label="Language" className="mt-2 flex rounded-full border border-line p-0.5 text-sm">
+            {LANGS.map((l) => (
+              <button
+                key={l.id}
+                type="button"
+                title={l.title}
+                aria-pressed={lang === l.id}
+                onClick={() => setLang(l.id)}
+                className={`flex-1 cursor-pointer rounded-full py-1.5 transition-colors ${lang === l.id ? "bg-paper text-night" : "text-muted hover:text-paper"}`}
+              >
+                {l.label}
+              </button>
+            ))}
+          </div>
+          <Toggle label="Bigger text" on={bigText} onClick={() => setBigText(!bigText)} />
+          <Toggle label="Lights low (3 AM mode)" on={night} onClick={() => setNight(!night)} />
+          <div className="mt-4 border-t border-line pt-3">
+            <ShareButton variant="footer" />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Toggle({ label, on, onClick }: { label: string; on: boolean; onClick: () => void }) {
+  return (
+    <button type="button" role="switch" aria-checked={on} onClick={onClick} className="mt-3 flex w-full cursor-pointer items-center justify-between gap-3 text-left text-sm text-paper">
+      <span>{label}</span>
+      <span aria-hidden className={`relative h-6 w-10 shrink-0 rounded-full transition-colors ${on ? "bg-amber" : "bg-line"}`}>
+        <span className={`absolute top-1 h-4 w-4 rounded-full bg-night transition-all ${on ? "left-5" : "left-1"}`} />
+      </span>
+    </button>
+  );
+}
+
 export function SiteHeader() {
   const path = usePathname() ?? "/";
   const p = path.endsWith("/") ? path : path + "/";
   const isActive = (href: string, also: string[] = []) => [href, ...also].some((h) => p.startsWith(h));
-  const { lang, setLang, night, setNight } = usePrefs();
+  const { lang, setLang, night, setNight, bigText, setBigText } = usePrefs();
   const { mood, setMood } = useMood();
   // The active mood, visible from every page, with its own ×.
   const moodChip = mood ? (
@@ -130,57 +198,27 @@ export function SiteHeader() {
         </button>
         </div>
 
-        <div className="tv-tools ml-auto hidden items-center gap-2 sm:flex lg:order-last">
+        <div className="tv-tools ml-auto hidden items-center gap-2 sm:flex lg:order-last lg:ml-0">
+          {moodChip}
           <button
             type="button"
             onClick={openPalette}
-            aria-label="Search and jump (Command K)"
-            title="Search and jump (⌘K / Ctrl K)"
-            className="flex cursor-pointer items-center gap-2 rounded-full border border-line px-3 py-1.5 text-xs text-muted transition-colors hover:text-paper"
+            aria-label="Search songs, singers and moods (Command K)"
+            title="Search (⌘K / Ctrl K)"
+            className="flex h-9 cursor-pointer items-center gap-2 rounded-full border border-line px-3 text-xs text-muted transition-colors hover:border-amber/60 hover:text-paper"
           >
             <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
               <circle cx="11" cy="11" r="7" />
               <path d="m20 20-3.5-3.5" />
             </svg>
-            <span className="hidden xl:inline">Search</span>
-            <kbd className="hidden rounded border border-line px-1 text-[10px] text-faint xl:block">⌘K</kbd>
+            <span>Search</span>
+            <kbd className="hidden rounded border border-line px-1 text-[10px] xl:block">⌘K</kbd>
           </button>
-          <ShareButton variant="nav" />
-          {moodChip}
-          <div role="group" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-xs">
-            {LANGS.map((l) => (
-              <button
-                key={l.id}
-                type="button"
-                title={l.title}
-                aria-pressed={lang === l.id}
-                onClick={() => setLang(l.id)}
-                className={`cursor-pointer rounded-full px-2.5 py-1 transition-colors ${lang === l.id ? "bg-paper text-night" : "text-muted hover:text-paper"}`}
-              >
-                {l.label}
-              </button>
-            ))}
-          </div>
-          <button
-            type="button"
-            aria-pressed={night}
-            onClick={() => setNight(!night)}
-            data-tv-hide
-            aria-label="3 AM mode: switch to a darker, warmer theme"
-            title="3 AM mode: switch to a darker, warmer, stiller theme"
-            className={`flex cursor-pointer items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-xs transition-colors ${
-              night ? "border-amber/60 bg-amber-soft text-paper" : "border-line text-muted hover:text-paper"
-            }`}
-          >
-            <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="currentColor" aria-hidden>
-              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
-            </svg>
-            <span className="hidden sm:inline">Lights low</span>
-          </button>
+          <DisplayMenu />
         </div>
 
         <nav aria-label="Main" className="tv-nav hidden w-full sm:block sm:w-auto lg:ml-auto">
-          <ul className="flex items-center gap-5 text-sm sm:gap-7">
+          <ul className="flex items-center gap-5 text-sm sm:gap-7 lg:gap-5 xl:gap-7">
             {NAV.map((n) => {
               const active = isActive(n.href, n.also);
               return (
@@ -270,6 +308,14 @@ export function SiteHeader() {
             ))}
           </div>
           <div className="mt-6 flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              aria-pressed={bigText}
+              onClick={() => setBigText(!bigText)}
+              className={`cursor-pointer rounded-full border px-4 py-2 text-sm transition-colors ${bigText ? "border-amber/60 bg-amber-soft text-paper" : "border-line text-muted"}`}
+            >
+              Bigger text
+            </button>
             <button
               type="button"
               aria-pressed={night}

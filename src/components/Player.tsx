@@ -479,7 +479,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       {visible && <div className="h-28 sm:h-32" aria-hidden />}
       {/* offline with nothing in the player: a slim, quiet strip in its place */}
       {offline && !visible && (
-        <div role="status" className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-night-2/95 px-5 py-3 text-center text-sm text-amber backdrop-blur-lg">
+        <div role="status" className="above-tabs fixed inset-x-0 bottom-0 z-50 border-t border-line bg-night-2/95 px-5 py-3 text-center text-sm text-amber backdrop-blur-lg">
           {OFFLINE}
         </div>
       )}
@@ -488,7 +488,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         role={full ? "dialog" : "region"}
         aria-modal={full || undefined}
         aria-label={full ? "Now playing" : "Music player"}
-        className={`fixed inset-x-0 bottom-0 z-50 ${full ? "tv-full top-0" : `transition-transform duration-500 ${visible ? "translate-y-0" : "translate-y-[110%]"}`}`}
+        className={`above-tabs fixed inset-x-0 bottom-0 z-50 ${full ? "tv-full top-0" : `transition-transform duration-500 ${visible ? "translate-y-0" : "translate-y-[110%]"}`}`}
       >
         <div className="tv-panel relative border-t border-line bg-night-2/95 shadow-[0_-20px_60px_-20px_#000] backdrop-blur-lg">
           {/* progress */}
@@ -537,7 +537,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
                   <span className="text-faint normal-case tracking-normal">· {index + 1}/{queue.length}</span>
                 </p>
               )}
-              <p className="tv-title mt-1 truncate font-serif text-lg text-paper sm:text-xl">{shown?.title}</p>
+              <p aria-live="polite" className="tv-title mt-1 truncate font-serif text-lg text-paper sm:text-xl">{shown?.title}</p>
               <p className="tv-artist truncate text-xs text-muted sm:text-sm">
                 {shown?.artist} · {shown?.album}
               </p>

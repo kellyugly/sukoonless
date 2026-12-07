@@ -4,6 +4,7 @@ import { CreatorNote, WhySukoonless } from "@/components/Welcome";
 import { ContinueListening } from "@/components/Lanes";
 import { SiteStats } from "@/components/SiteStats";
 import { SongsForThisHour } from "@/components/SongsForThisHour";
+import { BecauseYouPlayed } from "@/components/BecauseYouPlayed";
 
 export default function HomePage() {
   const songs = getSongs();
@@ -18,6 +19,7 @@ export default function HomePage() {
       <Hero dialogues={dialogues} songs={songs} />
       <HomeFilterBar songs={songs} dialogues={dialogues} movies={getMovies()} articles={articles} memes={getMemes()} />
       <ContinueListening songs={songs} className="mx-auto max-w-page px-5 pb-14" />
+      <BecauseYouPlayed songs={songs} className="pb-14" />
       <MoodBar />
       <SongsForThisHour songs={songs} className="pt-16" />
       <SiteStats

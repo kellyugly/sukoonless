@@ -8,7 +8,7 @@
   --color-line: #2a2b31;
   --color-paper: #eae6df;
   --color-muted: #9a968f;
-  --color-faint: #6b6862;
+  --color-faint: #8b877f;
   --color-amber: #d49a6a;
   --color-amber-soft: #d49a6a1f;
   --color-dusk: #6c849a;
@@ -708,4 +708,33 @@ html.tv .tv-why p:not(.eyebrow) {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   overflow: hidden;
+}
+
+/* ------------------------------------------------------- Ease of use */
+html.big-text {
+  font-size: 115%;
+}
+/* a clear ring for anyone moving with the keyboard */
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 2px;
+}
+/* phones: room for the tab bar at the bottom */
+@media (max-width: 39.99rem) {
+  html:not(.tv) {
+    --tabs: calc(3.75rem + env(safe-area-inset-bottom, 0px));
+  }
+  html:not(.tv) body {
+    padding-bottom: var(--tabs);
+  }
+  html:not(.tv) .above-tabs {
+    bottom: var(--tabs);
+  }
+  /* the player slides fully out of sight, past the tab bar, when it has nothing to show */
+  html:not(.tv) .above-tabs.translate-y-\[110\%\] {
+    translate: 0 calc(110% + var(--tabs));
+  }
+}
+html.tv [data-tabbar] {
+  display: none;
 }

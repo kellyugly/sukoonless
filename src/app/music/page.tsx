@@ -14,8 +14,8 @@ export default function MusicPage() {
     <>
       <PageIntro eyebrow="Hindi blues, lo-fi, jazz, Coke Studio & English soul" title="Songs for the hour nobody else is awake." cat={{ pose: "sit" }}>
         <MoreText
-          first="Five hand-picked songs for every mood, from Sukoon to Homesick, then the full shelves: ambient and lo-fi, Bollywood, ghazals, Coke Studio (Hindi, Bollywood and Pakistani), indie, blues and a whole jazz corner with vocal, soul, bossa nova and cat-jazz night mixes."
-          rest="Press play and the rest keep going on their own."
+          first="Pick a mood or a shelf and press play. The rest keep going on their own."
+          rest="Five hand-picked songs for every mood, from Sukoon to Homesick, then the full shelves: ambient and lo-fi, Bollywood, ghazals, Coke Studio (Hindi, Bollywood and Pakistani), indie, blues and a whole jazz corner with vocal, soul, bossa nova and cat-jazz night mixes."
         />
       </PageIntro>
       <SongsForThisHour songs={getSongs()} className="mb-10" />
