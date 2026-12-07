@@ -36,7 +36,9 @@ export function InstallCard() {
 
     const standalone =
       window.matchMedia?.("(display-mode: standalone)").matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
-    if (standalone || visits < 2 || loadLocal<boolean>(DISMISSED, false)) return;
+    // Inside the iOS or Android app there is nothing to install.
+    const inApp = !!(window as Window & { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.();
+    if (inApp || standalone || visits < 2 || loadLocal<boolean>(DISMISSED, false)) return;
 
     const ua = navigator.userAgent;
     const isIos = /iPhone|iPad|iPod/.test(ua) || (ua.includes("Macintosh") && navigator.maxTouchPoints > 1);

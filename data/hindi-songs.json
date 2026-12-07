@@ -1760,6 +1760,23 @@
     "cokeStyle": "bollywood"
   },
   {
+    "id": "banjaara-mtv-unplugged",
+    "title": "Banjaara (MTV Unplugged)",
+    "artist": "Mohammed Irfan",
+    "album": "MTV Unplugged",
+    "year": 2014,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "The same wanderer, stripped back. Mohammed Irfan's voice with room around it.",
+    "youtubeId": "5t6ppA5-208",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "film",
+    "cokeStyle": "bollywood"
+  },
+  {
     "id": "sunn-raha-hai",
     "title": "Sunn Raha Hai",
     "artist": "Ankit Tiwari",

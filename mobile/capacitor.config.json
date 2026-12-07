@@ -1,0 +1,13 @@
+{
+  "appId": "app.sukoonless.mobile",
+  "appName": "Sukoonless",
+  "webDir": "www",
+  "backgroundColor": "#111215",
+  "server": {
+    "url": "https://sukoonless.vercel.app",
+    "errorPath": "offline.html"
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

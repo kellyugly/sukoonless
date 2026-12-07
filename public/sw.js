@@ -1,8 +1,8 @@
 /* Sukoonless offline helper: keeps pages, scripts and the text data (songs, lines, reads are
    built into the pages) on this device so they open without internet. Music, videos and
    thumbnails come from YouTube and are never cached here. */
-const VERSION = "sukoonless-v1";
-const PAGES = ["/", "/music/", "/dialogues/", "/watch/", "/reads/", "/lighter/", "/whispers/", "/no-contact/", "/tonight/", "/manifest.webmanifest", "/icons/icon-192.png"];
+const VERSION = "sukoonless-v2";
+const PAGES = ["/", "/music/", "/coke-studio/", "/dialogues/", "/watch/", "/reads/", "/lighter/", "/whispers/", "/no-contact/", "/tonight/", "/manifest.webmanifest", "/icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
