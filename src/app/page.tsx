@@ -22,7 +22,7 @@ export default function HomePage() {
       <SongsForThisHour songs={songs} className="pt-16" />
       <SiteStats
         stats={[
-          { label: "Songs, Hindi and English", value: songs.length, href: "/music/" },
+          { label: "Songs and mixes", value: songs.length, href: "/music/" },
           { label: "Coke Studio sessions", value: coke.length, href: "/coke-studio/" },
           { label: "Film and series lines", value: dialogues.length, href: "/dialogues/" },
           { label: "Films and series to watch", value: movies.length, href: "/watch/" },

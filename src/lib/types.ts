@@ -30,6 +30,9 @@ export interface Mood {
 export const JAZZ_STYLES = ["vocal", "soul", "cool", "bossa", "catjazz"] as const;
 export type JazzStyle = (typeof JAZZ_STYLES)[number];
 
+export const AMBIENT_STYLES = ["lofi", "desi", "piano", "space", "rain", "indian"] as const;
+export type AmbientStyle = (typeof AMBIENT_STYLES)[number];
+
 export const COKE_STYLES = ["hindi", "bollywood", "pakistani"] as const;
 export type CokeStyle = (typeof COKE_STYLES)[number];
 
@@ -40,11 +43,13 @@ export interface Song {
   /** hindi = Hindi/Hindustani vocals, english = English vocals, instrumental = no lyrics (jazz, mixes). */
   lang?: "hindi" | "english" | "instrumental";
   /** Shelf on the music page. */
-  genre?: "film" | "classic" | "ghazal" | "indie" | "coke" | "pop" | "rock" | "blues" | "jazz" | "catjazz";
+  genre?: "film" | "classic" | "ghazal" | "indie" | "coke" | "pop" | "rock" | "blues" | "jazz" | "catjazz" | "ambient";
   /** For Coke Studio songs: YouTube views when it was last checked (Dec 2026). Used to rank the top sessions. */
   views?: number;
   /** For Coke Studio songs: which tradition the session belongs to. */
   cokeStyle?: CokeStyle;
+  /** For ambient: lo-fi beats, Hindi lo-fi, piano and strings, slow ambient, rain and nature, Indian instrumental. */
+  ambientStyle?: AmbientStyle;
   /** For jazz: vocal, soul jazz, cool & modal instrumentals, bossa nova, or a cat-jazz night mix. */
   jazzStyle?: JazzStyle;
   artist: string;

@@ -12675,5 +12675,923 @@
     "genre": "coke",
     "cokeStyle": "hindi",
     "views": 1719827
+  },
+  {
+    "id": "lofi-to-relax-and-study",
+    "title": "Lofi to Relax and Study",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Soft beats that ask nothing of you. Good company while you work.",
+    "youtubeId": "CFGLoQIhmow",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "1-a-m-study-session",
+    "title": "1 A.M. Study Session",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2019,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "An hour for the late desk lamp and the tired eyes.",
+    "youtubeId": "lTRiuFIWV54",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "best-of-lofi-hip-hop",
+    "title": "Best of Lofi Hip Hop",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Six hours of warm crackle. Put it on and forget about it.",
+    "youtubeId": "n61ULEU7CO0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "bedtime-lofi",
+    "title": "Bedtime Lofi",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Eight slow hours for the night you cannot switch off.",
+    "youtubeId": "UJs6__K7gSY",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "beats-to-chill-to",
+    "title": "Beats to Chill To",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2018,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Easy, unhurried, a little dusty. Rest is allowed.",
+    "youtubeId": "-FlxM_0S2lA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "blue-monday",
+    "title": "Blue Monday",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "Sad lofi for a grey day, gently done.",
+    "youtubeId": "xsDnEj2Hx4Q",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "chillhop-essentials-winter",
+    "title": "Chillhop Essentials: Winter",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2026,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Blanket weather, in beats.",
+    "youtubeId": "ADEV7bZwCVY",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "chillhop-essentials-summer",
+    "title": "Chillhop Essentials: Summer",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Window open, evening air, nowhere to be.",
+    "youtubeId": "OkjC4z5dFrg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "alone-with-my-thoughts",
+    "title": "Alone With My Thoughts",
+    "artist": "The Jazz Hop Café",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "lonely",
+      "3am-blues"
+    ],
+    "whyItHits": "For sitting with it instead of running from it.",
+    "youtubeId": "-tTVJ3UIGUA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "things-will-never-be-the-same",
+    "title": "Things Will Never Be the Same",
+    "artist": "The Jazz Hop Café",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "letting-go",
+      "grief"
+    ],
+    "whyItHits": "Rainy lofi for the after.",
+    "youtubeId": "ypniZS3yafk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "chill-study-beats-4",
+    "title": "Chill Study Beats 4",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2017,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Jazzy loops that keep you steady.",
+    "youtubeId": "8iU8LPEa4o0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "rain-and-sadness",
+    "title": "Rain and Sadness",
+    "artist": "Dreamy",
+    "album": "Long mix",
+    "year": 2019,
+    "moods": [
+      "quiet-ache",
+      "3am-blues"
+    ],
+    "whyItHits": "Rain on the glass and a slow beat under it.",
+    "youtubeId": "DsZAFD5Y0sM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "sleep-lofi-hits",
+    "title": "Sleep Lofi Hits",
+    "artist": "Saregama",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ],
+    "whyItHits": "Old Hindi favourites, slowed down for sleep.",
+    "youtubeId": "rzg0gQDC3Lc",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ambient",
+    "ambientStyle": "desi"
+  },
+  {
+    "id": "kishore-kumar-lofi",
+    "title": "Kishore Kumar Lofi",
+    "artist": "Saregama",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Kishore, slow and hazy. Like a radio in the next room.",
+    "youtubeId": "4lf-mkobo1U",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ambient",
+    "ambientStyle": "desi"
+  },
+  {
+    "id": "bollywood-lofi-mix",
+    "title": "Bollywood Lofi Mix",
+    "artist": "Tips",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "An hour of film songs with the edges softened.",
+    "youtubeId": "oRSUx5Eh-QU",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ambient",
+    "ambientStyle": "desi"
+  },
+  {
+    "id": "romantic-lofi-hits",
+    "title": "Romantic Lofi Hits",
+    "artist": "Tips",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Slowed love songs for remembering someone.",
+    "youtubeId": "K25xd9M5e8I",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ambient",
+    "ambientStyle": "desi"
+  },
+  {
+    "id": "mind-relax-lofi-mashup",
+    "title": "Mind Relax Lofi Mashup",
+    "artist": "Tips",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Familiar tunes, gently blurred together.",
+    "youtubeId": "dFXEAMUDk6o",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ambient",
+    "ambientStyle": "desi"
+  },
+  {
+    "id": "nonstop-bollywood-lofi",
+    "title": "Nonstop Bollywood Lofi",
+    "artist": "Zee Music",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Newer film songs at half the pulse.",
+    "youtubeId": "nKQhbkdIU9U",
+    "embedOk": true,
+    "lang": "hindi",
+    "genre": "ambient",
+    "ambientStyle": "desi"
+  },
+  {
+    "id": "nuvole-bianche",
+    "title": "Nuvole Bianche",
+    "artist": "Ludovico Einaudi",
+    "album": "Una Mattina",
+    "year": 2004,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "White clouds on a piano. It lets you breathe out.",
+    "youtubeId": "sR2W2scFS4Y",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "experience",
+    "title": "Experience",
+    "artist": "Ludovico Einaudi",
+    "album": "In a Time Lapse",
+    "year": 2013,
+    "moods": [
+      "letting-go",
+      "burnt-out"
+    ],
+    "whyItHits": "Starts small and keeps lifting.",
+    "youtubeId": "1e9B31FLT-s",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "river-flows-in-you",
+    "title": "River Flows in You",
+    "artist": "Yiruma",
+    "album": "First Love",
+    "year": 2001,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Simple, flowing, and instantly familiar.",
+    "youtubeId": "7maJOI3QMu0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "kiss-the-rain",
+    "title": "Kiss the Rain",
+    "artist": "Yiruma",
+    "album": "From the Yellow Room",
+    "year": 2003,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "A rainy window set to piano.",
+    "youtubeId": "imGaOIm5HOk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "on-the-nature-of-daylight",
+    "title": "On the Nature of Daylight",
+    "artist": "Max Richter",
+    "album": "The Blue Notebooks",
+    "year": 2004,
+    "moods": [
+      "grief",
+      "quiet-ache"
+    ],
+    "whyItHits": "Strings that hold what words cannot.",
+    "youtubeId": "InyT9Gyoz_o",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "says",
+    "title": "Says",
+    "artist": "Nils Frahm",
+    "album": "Spaces",
+    "year": 2013,
+    "moods": [
+      "letting-go",
+      "3am-blues"
+    ],
+    "whyItHits": "One pulse that slowly opens into something huge.",
+    "youtubeId": "dIwwjy4slI8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "saman",
+    "title": "saman",
+    "artist": "Ólafur Arnalds",
+    "album": "re:member",
+    "year": 2018,
+    "moods": [
+      "sukoon",
+      "quiet-ache"
+    ],
+    "whyItHits": "Two quiet minutes that feel like a held hand.",
+    "youtubeId": "jzcWhWrDnAY",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "near-light",
+    "title": "Near Light",
+    "artist": "Ólafur Arnalds",
+    "album": "Living Room Songs",
+    "year": 2011,
+    "moods": [
+      "lonely",
+      "sukoon"
+    ],
+    "whyItHits": "Strings, piano and a soft beat, close to the ear.",
+    "youtubeId": "0kYc55bXJFI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "summer",
+    "title": "Summer",
+    "artist": "Joe Hisaishi",
+    "album": "Kikujiro",
+    "year": 1999,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "Sounds like a childhood holiday.",
+    "youtubeId": "l0GN40EL1VU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "i-giorni",
+    "title": "I Giorni",
+    "artist": "Ludovico Einaudi",
+    "album": "I Giorni",
+    "year": 2001,
+    "moods": [
+      "nostalgia",
+      "grief"
+    ],
+    "whyItHits": "The days, one after another.",
+    "youtubeId": "Uffjii1hXzU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "clair-de-lune",
+    "title": "Clair de Lune",
+    "artist": "Claude Debussy · Menahem Pressler",
+    "album": "Suite bergamasque",
+    "year": 1905,
+    "moods": [
+      "sukoon",
+      "3am-blues"
+    ],
+    "whyItHits": "Moonlight, taken very slowly.",
+    "youtubeId": "-Bxpm0EmOMU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "gymnop-die-no-1",
+    "title": "Gymnopédie No. 1",
+    "artist": "Erik Satie · Rousseau",
+    "album": "Gymnopédies",
+    "year": 1888,
+    "moods": [
+      "sukoon",
+      "lonely"
+    ],
+    "whyItHits": "The calmest few notes ever written down.",
+    "youtubeId": "2WfaotSK3mI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "weightless",
+    "title": "Weightless",
+    "artist": "Marconi Union",
+    "album": "Weightless",
+    "year": 2011,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Made to slow you down. Let it.",
+    "youtubeId": "UfcAVejslrU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "1-1",
+    "title": "1/1",
+    "artist": "Brian Eno",
+    "album": "Ambient 1: Music for Airports",
+    "year": 1978,
+    "moods": [
+      "sukoon",
+      "3am-blues"
+    ],
+    "whyItHits": "The record that gave ambient its name.",
+    "youtubeId": "LKZ3fGR2SDY",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "an-ending-ascent",
+    "title": "An Ending (Ascent)",
+    "artist": "Brian Eno",
+    "album": "Apollo",
+    "year": 1983,
+    "moods": [
+      "grief",
+      "letting-go"
+    ],
+    "whyItHits": "Floating, with no weight at all.",
+    "youtubeId": "OlaTeXX3uH8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "avril-14th",
+    "title": "Avril 14th",
+    "artist": "Aphex Twin",
+    "album": "Drukqs",
+    "year": 2001,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "Two minutes of small, careful piano.",
+    "youtubeId": "uxTdTaNIUxo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "19-stone-in-focus",
+    "title": "#19 (Stone in Focus)",
+    "artist": "Aphex Twin",
+    "album": "Selected Ambient Works Volume II",
+    "year": 1994,
+    "moods": [
+      "lonely",
+      "3am-blues"
+    ],
+    "whyItHits": "A slow drone for staring at the ceiling.",
+    "youtubeId": "iHzuygQd3do",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "dayvan-cowboy",
+    "title": "Dayvan Cowboy",
+    "artist": "Boards of Canada",
+    "album": "The Campfire Headphase",
+    "year": 2005,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "Hazy, then suddenly wide open.",
+    "youtubeId": "A2zKARkpDW4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "awake",
+    "title": "Awake",
+    "artist": "Tycho",
+    "album": "Awake",
+    "year": 2014,
+    "moods": [
+      "burnt-out",
+      "letting-go"
+    ],
+    "whyItHits": "Bright, clean motion for getting up again.",
+    "youtubeId": "VZBrZV3nHAA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "your-hand-in-mine",
+    "title": "Your Hand in Mine",
+    "artist": "Explosions in the Sky",
+    "album": "The Earth Is Not a Cold Dead Place",
+    "year": 2003,
+    "moods": [
+      "nostalgia",
+      "grief"
+    ],
+    "whyItHits": "Guitars that say what you meant to.",
+    "youtubeId": "4jqcVdEJkFM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "gentle-night-rain",
+    "title": "Gentle Night Rain",
+    "artist": "The Relaxed Guy",
+    "album": "Nature sound",
+    "year": 2014,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Just rain on a dark night.",
+    "youtubeId": "q76bMs-NwRk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain"
+  },
+  {
+    "id": "piano-and-rain",
+    "title": "Piano and Rain",
+    "artist": "Soothing Relaxation",
+    "album": "Long mix",
+    "year": 2018,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Soft piano with the weather behind it.",
+    "youtubeId": "o8GrqUSdzi0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain"
+  },
+  {
+    "id": "you-and-me",
+    "title": "You and Me",
+    "artist": "Soothing Relaxation",
+    "album": "Long mix",
+    "year": 2018,
+    "moods": [
+      "lonely",
+      "sukoon"
+    ],
+    "whyItHits": "Piano and soft rain for falling asleep.",
+    "youtubeId": "Lp6XlsBm_Lw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain"
+  },
+  {
+    "id": "rainstorm",
+    "title": "Rainstorm",
+    "artist": "Calm",
+    "album": "Nature sound",
+    "year": 2018,
+    "moods": [
+      "burnt-out",
+      "3am-blues"
+    ],
+    "whyItHits": "A louder storm, for a louder head.",
+    "youtubeId": "yIQd2Ya0Ziw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain"
+  },
+  {
+    "id": "cabin-rain-and-fireplace",
+    "title": "Cabin Rain and Fireplace",
+    "artist": "Calmed By Nature",
+    "album": "Nature sound",
+    "year": 2020,
+    "moods": [
+      "homesick",
+      "sukoon"
+    ],
+    "whyItHits": "A warm room while it pours outside.",
+    "youtubeId": "1RcVIuZ8Wdk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain"
+  },
+  {
+    "id": "forest-birdsong",
+    "title": "Forest Birdsong",
+    "artist": "johnnielawson",
+    "album": "Nature sound",
+    "year": 2013,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Morning in the woods, no phone.",
+    "youtubeId": "2G8LAiHSCAs",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain"
+  },
+  {
+    "id": "ocean-waves-for-sleep",
+    "title": "Ocean Waves for Sleep",
+    "artist": "Soothing Relaxation",
+    "album": "Long mix",
+    "year": 2018,
+    "moods": [
+      "grief",
+      "sukoon"
+    ],
+    "whyItHits": "The tide keeps going, so you can rest.",
+    "youtubeId": "L6VBHflOeuY",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain"
+  },
+  {
+    "id": "peaceful-flute",
+    "title": "Peaceful Flute",
+    "artist": "Pt. Hariprasad Chaurasia",
+    "album": "Hindustani classical",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "homesick"
+    ],
+    "whyItHits": "A bansuri that sounds like early morning at home.",
+    "youtubeId": "M_qRB-HbOpg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
+  },
+  {
+    "id": "best-of-bansuri",
+    "title": "Best of Bansuri",
+    "artist": "Pt. Hariprasad Chaurasia",
+    "album": "Hindustani classical",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "A long, unhurried afternoon of flute.",
+    "youtubeId": "soEvUHEgExM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
+  },
+  {
+    "id": "midnight-stillness",
+    "title": "Midnight Stillness",
+    "artist": "Pt. Hariprasad Chaurasia",
+    "album": "Ragas for Relaxation",
+    "year": 2015,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "A night raga for a quiet mind.",
+    "youtubeId": "OBUauvQLrQQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
+  },
+  {
+    "id": "santoor-for-calm",
+    "title": "Santoor for Calm",
+    "artist": "Pt. Shivkumar Sharma",
+    "album": "Hindustani classical",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Strings like light on water.",
+    "youtubeId": "0-19bzs5NoM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
+  },
+  {
+    "id": "raga-basant-peace",
+    "title": "Raga Basant: Peace",
+    "artist": "Pt. Shivkumar Sharma",
+    "album": "Ragas for Relaxation",
+    "year": 2016,
+    "moods": [
+      "letting-go",
+      "sukoon"
+    ],
+    "whyItHits": "A spring raga, light and clear.",
+    "youtubeId": "eapl_XTpfBU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
+  },
+  {
+    "id": "evening-meditation",
+    "title": "Evening Meditation",
+    "artist": "Various artists",
+    "album": "Music Today",
+    "year": 2015,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "Gentle Indian instruments for closing the day.",
+    "youtubeId": "NDzN2hdW0W0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
+  },
+  {
+    "id": "early-evening-ragas",
+    "title": "Early Evening Ragas",
+    "artist": "Pt. Ravi Shankar",
+    "album": "Hindustani classical",
+    "year": 2023,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Sitar at the turn of the day.",
+    "youtubeId": "KMMlKe7gg7E",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
+  },
+  {
+    "id": "raag-bhairavi",
+    "title": "Raag Bhairavi",
+    "artist": "Ustad Bismillah Khan",
+    "album": "Hindustani classical",
+    "year": 2026,
+    "moods": [
+      "grief",
+      "homesick"
+    ],
+    "whyItHits": "The shehnai, tender and old as memory.",
+    "youtubeId": "FjwCSNkRiBo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
+  },
+  {
+    "id": "lasya",
+    "title": "Lasya",
+    "artist": "Anoushka Shankar",
+    "album": "Land of Gold",
+    "year": 2016,
+    "moods": [
+      "letting-go",
+      "quiet-ache"
+    ],
+    "whyItHits": "Sitar that dances without hurry.",
+    "youtubeId": "3aWIuJGZHGU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian"
   }
 ]

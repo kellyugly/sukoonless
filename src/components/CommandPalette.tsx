@@ -22,6 +22,7 @@ const PAGES: { href: string; label: string; hint: string }[] = [
 ];
 
 const SHELVES: { id: string; label: string }[] = [
+  { id: "ambient", label: "Ambient & lo-fi shelf" },
   { id: "coke", label: "Coke Studio shelf" },
   { id: "film", label: "Bollywood shelf" },
   { id: "ghazal", label: "Ghazals shelf" },

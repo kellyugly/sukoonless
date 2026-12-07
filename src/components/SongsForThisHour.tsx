@@ -73,7 +73,7 @@ export function SongsForThisHour({ songs: all, className = "" }: { songs: Song[]
   const slot = hour === null ? null : slotFor(hour);
   const picks = useMemo(() => {
     if (!slot || !now) return [];
-    const pool = songsFor(all, lang).filter((s) => s.youtubeId && s.embedOk && s.lang !== "instrumental" && s.moods.some((m) => slot.moods.includes(m)));
+    const pool = songsFor(all, lang).filter((s) => s.youtubeId && s.embedOk && s.lang !== "instrumental" && s.genre !== "ambient" && s.moods.some((m) => slot.moods.includes(m)));
     // Songs that match the first (main) mood of the hour rank higher.
     const main = pool.filter((s) => s.moods.includes(slot.moods[0]));
     const rest = pool.filter((s) => !s.moods.includes(slot.moods[0]));
@@ -84,6 +84,11 @@ export function SongsForThisHour({ songs: all, className = "" }: { songs: Song[]
   }, [all, lang, slot, now, round]);
 
   const byId = useMemo(() => new Map(all.map((s) => [s.id, s])), [all]);
+  // No words: ambient and lo-fi that suit the hour, shuffled.
+  const ambientNow = useMemo(
+    () => (slot ? all.filter((s) => s.genre === "ambient" && s.moods.some((m) => slot.moods.includes(m))) : []),
+    [all, slot],
+  );
   const saveSet = () => {
     if (!slot || !picks.length) return;
     const key = picks.map((s) => s.id).join("|");
@@ -127,6 +132,9 @@ export function SongsForThisHour({ songs: all, className = "" }: { songs: Song[]
               </button>
               <button type="button" className="btn-ghost" onClick={() => setRound((r) => r + 1)} aria-label="Pick another set of songs for this hour">
                 Another set
+              </button>
+              <button type="button" className="btn-ghost" onClick={() => playAll(ambientNow, { shuffle: true })} disabled={!ambientNow.length} aria-label="Play ambient and lo-fi for this hour">
+                Just ambient
               </button>
               <button type="button" className="btn-ghost" onClick={saveSet} disabled={!picks.length} aria-label="Save this hour's set to play later">
                 Save this set
