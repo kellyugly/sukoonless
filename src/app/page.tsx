@@ -10,7 +10,7 @@ export default function HomePage() {
   const dialogues = getDialogues();
   const articles = getArticles();
   const movies = getMovies();
-  const coke = songs.filter((s) => s.genre === "coke");
+  const coke = songs.filter((s) => s.genre === "coke" || !!s.cokeStyle);
   const cokeCount = (st: string) => coke.filter((s) => s.cokeStyle === st).length;
 
   return (

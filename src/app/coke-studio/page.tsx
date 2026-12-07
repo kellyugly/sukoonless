@@ -13,14 +13,14 @@ export const metadata: Metadata = pageMeta(
 
 export default function CokeStudioPage() {
   const all = getSongs();
-  const songs = all.filter((s) => s.genre === "coke");
-  // Film songs that sit beside the sessions: Mohammed Irfan's Banjaara leads, then film songs by singers who also appear on the shelf.
+  // The shelf: every Coke Studio session, plus any song a listener asked to see beside them (tagged with a cokeStyle).
+  const songs = all.filter((s) => s.genre === "coke" || !!s.cokeStyle);
+  // Film songs that sit beside the sessions: film songs by singers who also appear on the shelf.
   const names = (a: string) => a.split(/,|&| x | and /).map((n) => n.trim().toLowerCase()).filter((n) => n.length > 3);
   const cokeVoices = new Set(songs.flatMap((s) => names(s.artist)));
-  const lead = all.find((s) => s.id === "banjaara");
-  const seen = new Set<string>(lead ? names(lead.artist) : []);
+  const seen = new Set<string>();
   const related = all
-    .filter((s) => s.genre === "film" && s.embedOk && s.id !== "banjaara" && names(s.artist).some((n) => cokeVoices.has(n)))
+    .filter((s) => s.genre === "film" && s.embedOk && !s.cokeStyle && names(s.artist).some((n) => cokeVoices.has(n)))
     .sort((a, b) => Number(!!b.featured) - Number(!!a.featured))
     .filter((s) => {
       const key = names(s.artist)[0];
@@ -29,7 +29,7 @@ export default function CokeStudioPage() {
       return true;
     })
     .slice(0, 7);
-  const films = [...(lead ? [lead] : []), ...related];
+  const films = related;
   return (
     <>
       <PageIntro eyebrow="Coke Studio" title="Three shores, one stage." cat={{ pose: "curl" }}>

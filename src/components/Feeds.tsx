@@ -34,7 +34,7 @@ const SHELVES: { id: string; label: string; match: (s: Song) => boolean }[] = [
   { id: "film", label: "Bollywood", match: (s) => s.genre === "film" },
   { id: "classic", label: "Old gold", match: (s) => s.genre === "classic" },
   { id: "ghazal", label: "Ghazals", match: (s) => s.genre === "ghazal" },
-  { id: "coke", label: "Coke Studio", match: (s) => s.genre === "coke" },
+  { id: "coke", label: "Coke Studio", match: (s) => s.genre === "coke" || !!s.cokeStyle },
   { id: "indie", label: "Indie", match: (s) => s.genre === "indie" },
   { id: "pop", label: "English pop & rock", match: (s) => s.genre === "pop" || s.genre === "rock" },
 ];

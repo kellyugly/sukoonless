@@ -17,7 +17,7 @@ export function FromTheFilms({ songs }: { songs: Song[] }) {
             <p className="eyebrow">From the films</p>
             <h2 className="mt-2 font-serif text-3xl text-paper sm:text-4xl">Bollywood, beside the sessions</h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted">
-              Film songs from the same voices and the same mood, starting with Mohammed Irfan&apos;s Banjaara. These are the film versions, not Coke Studio recordings.
+              Film songs from the same voices and the same mood. These are the film versions, not Coke Studio recordings.
             </p>
           </div>
           <button type="button" className="btn-ghost" onClick={() => playAll(songs)}>
