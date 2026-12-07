@@ -36,6 +36,7 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2 text-sm text-muted">
             <li><Link className="hover:text-paper" href="/music/">Music: Hindi &amp; English</Link></li>
             <li><Link className="hover:text-paper" href="/coke-studio/">Coke Studio</Link></li>
+            <li><Link className="hover:text-paper" href="/app/">Get the phone app</Link></li>
             <li><Link className="hover:text-paper" href="/dialogues/">Dialogues Vault</Link></li>
             <li><Link className="hover:text-paper" href="/watch/">Watchlist</Link></li>
             <li><Link className="hover:text-paper" href="/reads/">Read &amp; Reflect</Link></li>
