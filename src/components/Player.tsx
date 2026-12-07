@@ -9,6 +9,7 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import type { Song } from "@/lib/types";
 import { shuffle, ytThumb, ytWatch } from "@/lib/media";
+import { isTv, useTv } from "@/lib/tv";
 import { Vinyl } from "./Cat";
 import { LofiScene } from "./LofiScene";
 import { usePrefs } from "./Prefs";
@@ -102,6 +103,38 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [blocked, setBlocked] = useState<Set<string>>(new Set());
   const [progress, setProgress] = useState(0);
   const [minimised, setMinimised] = useState(false);
+  // TV only: the full-screen "Now Playing" view.
+  const tv = useTv();
+  const [tvOpen, setTvOpen] = useState(false);
+  const tvOpenRef = useRef(false);
+  tvOpenRef.current = tvOpen;
+  const openTv = useCallback(() => {
+    if (!isTv() || tvOpenRef.current) return;
+    tvOpenRef.current = true;
+    // One history step, so the remote's Back button closes this view instead of leaving the page.
+    window.history.pushState({ sukoonTv: true }, "");
+    setTvOpen(true);
+  }, []);
+  const closeTv = useCallback(() => {
+    if (window.history.state?.sukoonTv) window.history.back();
+    else setTvOpen(false);
+  }, []);
+  useEffect(() => {
+    if (!tvOpen) return;
+    const shut = () => setTvOpen(false);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && closeTv();
+    window.addEventListener("popstate", shut);
+    document.addEventListener("keydown", onKey);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const focus = window.setTimeout(() => document.querySelector<HTMLElement>("[data-tv-play]")?.focus(), 80);
+    return () => {
+      window.removeEventListener("popstate", shut);
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prev;
+      window.clearTimeout(focus);
+    };
+  }, [tvOpen, closeTv]);
   const { t } = usePrefs();
 
   const hostRef = useRef<HTMLDivElement>(null);
@@ -339,11 +372,12 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     setQueue(q);
     setIndex(i);
     setMinimised(false);
+    openTv();
     if (stateRef.current.queue[stateRef.current.index]?.id === song.id && playerRef.current && readyRef.current) {
       playerRef.current.seekTo(0, true);
       playerRef.current.playVideo();
     }
-  }, []);
+  }, [openTv]);
 
   const playAll = useCallback(
     (songs: Song[], opts?: { shuffle?: boolean }) => {
@@ -366,6 +400,33 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     setQueue([]);
     setIndex(0);
     setStatus("idle");
+  }, []);
+
+  // Play / pause / skip buttons on a remote or keyboard. The TV app forwards them as "sukoon:media".
+  const mediaRef = useRef<(what: string) => void>(() => {});
+  mediaRef.current = (what: string) => {
+    const p = playerRef.current;
+    if (!current) return;
+    if (what === "next") advance(1);
+    else if (what === "prev") advance(-1);
+    else if (what === "play") p?.playVideo();
+    else if (what === "pause") p?.pauseVideo();
+    else toggle();
+  };
+  useEffect(() => {
+    const names: Record<string, string> = { MediaPlayPause: "toggle", MediaPlay: "play", MediaPause: "pause", MediaStop: "pause", MediaTrackNext: "next", MediaTrackPrevious: "prev" };
+    const onApp = (e: Event) => mediaRef.current(String((e as CustomEvent).detail));
+    const onKey = (e: KeyboardEvent) => {
+      if (!names[e.key]) return;
+      e.preventDefault();
+      mediaRef.current(names[e.key]);
+    };
+    window.addEventListener("sukoon:media", onApp);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("sukoon:media", onApp);
+      window.removeEventListener("keydown", onKey);
+    };
   }, []);
 
   const value: PlayerCtx = {
@@ -400,6 +461,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   };
   const shown = current ?? waiting?.song ?? null;
   const visible = !!shown;
+  const full = tv && tvOpen && !!current;
   const OFFLINE = "No internet right now. The songs will wait; the lines and reads are still here.";
   const bedsideBtn = !waiting && current ? <BedsideButton onClick={() => setBedside(true)} /> : null;
   const sleepLabel =
@@ -417,20 +479,21 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       )}
 
       <div
-        role="region"
-        aria-label="Music player"
-        className={`fixed inset-x-0 bottom-0 z-50 transition-transform duration-500 ${visible ? "translate-y-0" : "translate-y-[110%]"}`}
+        role={full ? "dialog" : "region"}
+        aria-modal={full || undefined}
+        aria-label={full ? "Now playing" : "Music player"}
+        className={`fixed inset-x-0 bottom-0 z-50 ${full ? "tv-full top-0" : `transition-transform duration-500 ${visible ? "translate-y-0" : "translate-y-[110%]"}`}`}
       >
-        <div className="relative border-t border-line bg-night-2/95 shadow-[0_-20px_60px_-20px_#000] backdrop-blur-lg">
+        <div className="tv-panel relative border-t border-line bg-night-2/95 shadow-[0_-20px_60px_-20px_#000] backdrop-blur-lg">
           {/* progress */}
           <div className="absolute inset-x-0 top-0 h-[2px] bg-line/60">
             <div className="h-full bg-gradient-to-r from-dusk to-amber transition-[width] duration-1000" style={{ width: `${progress}%` }} />
           </div>
 
-          <div className="mx-auto flex max-w-page items-center gap-3 px-3 py-3 sm:gap-5 sm:px-5">
+          <div className="tv-row mx-auto flex max-w-page items-center gap-3 px-3 py-3 sm:gap-5 sm:px-5">
             {/* the YouTube video itself (kept visible, as YouTube requires) */}
             <div
-              className={`relative shrink-0 overflow-hidden rounded-lg bg-black ring-1 ring-line transition-all duration-300 ${
+              className={`tv-video relative shrink-0 overflow-hidden rounded-lg bg-black ring-1 ring-line transition-all duration-300 ${
                 minimised ? "h-[68px] w-[120px]" : "h-[84px] w-[150px] sm:h-[108px] sm:w-[192px]"
               }`}
             >
@@ -447,7 +510,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               )}
             </div>
 
-            <div className="min-w-0 flex-1">
+            <div className="tv-info min-w-0 flex-1">
               {offline ? (
                 <p className="text-xs leading-snug text-amber" role="status">
                   {OFFLINE}
@@ -468,8 +531,8 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
                   <span className="text-faint normal-case tracking-normal">· {index + 1}/{queue.length}</span>
                 </p>
               )}
-              <p className="mt-1 truncate font-serif text-lg text-paper sm:text-xl">{shown?.title}</p>
-              <p className="truncate text-xs text-muted sm:text-sm">
+              <p className="tv-title mt-1 truncate font-serif text-lg text-paper sm:text-xl">{shown?.title}</p>
+              <p className="tv-artist truncate text-xs text-muted sm:text-sm">
                 {shown?.artist} · {shown?.album}
               </p>
               {/* phones: heart and sleep timer sit under the title so the controls keep their room */}
@@ -480,11 +543,11 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               </div>
             </div>
 
-            <div className="flex shrink-0 items-center gap-1 sm:gap-2">
+            <div className="tv-controls flex shrink-0 items-center gap-1 sm:gap-2">
               <span className="hidden sm:contents">
                 {shown && <FavButton song={shown} />}
                 {!waiting && <SleepMenu sleep={sleep} label={sleepLabel} onPick={setSleep} onOff={() => endSleep(false)} />}
-                {bedsideBtn}
+                {!tv && bedsideBtn}
               </span>
               <span className={waiting ? "hidden sm:contents" : "contents"}>
                 <IconBtn label="Previous" onClick={() => advance(-1)}>
@@ -493,6 +556,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               </span>
               <button
                 type="button"
+                data-tv-play
                 onClick={waiting ? resumePlay : toggle}
                 aria-label={waiting ? `Resume ${waiting.song.title}` : status === "playing" ? "Pause" : "Play"}
                 className="group relative flex h-12 w-12 cursor-pointer items-center justify-center rounded-full bg-amber text-night shadow-[0_0_30px_-6px_#d49a6a] transition-transform hover:scale-105"
@@ -511,7 +575,17 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               </span>
             </div>
 
-            <div className="hidden shrink-0 items-center gap-3 md:flex">
+            {tv && current && (
+              <button type="button" onClick={full ? closeTv : openTv} className="btn-ghost shrink-0 whitespace-nowrap">
+                {full ? "Browse more songs" : "Full screen"}
+              </button>
+            )}
+            {tv && !full && (
+              <button type="button" onClick={waiting ? dismissResume : close} className="btn-ghost shrink-0" aria-label="Close player">
+                ✕
+              </button>
+            )}
+            <div className={`shrink-0 items-center gap-3 ${tv ? "hidden" : "hidden md:flex"}`}>
               {shown?.youtubeId && (
                 <a href={ytWatch(shown.youtubeId)} target="_blank" rel="noreferrer" className="text-xs text-muted underline decoration-line underline-offset-4 hover:text-paper">
                   YouTube ↗
@@ -524,7 +598,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
                 ✕
               </button>
             </div>
-            <button type="button" onClick={waiting ? dismissResume : close} className="cursor-pointer px-1 text-xs text-faint hover:text-paper md:hidden" aria-label="Close player">
+            <button type="button" onClick={waiting ? dismissResume : close} className={`cursor-pointer px-1 text-xs text-faint hover:text-paper md:hidden ${full ? "hidden" : ""}`} aria-label="Close player">
               ✕
             </button>
           </div>

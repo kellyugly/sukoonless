@@ -249,6 +249,7 @@ export function StoryButton({ song, dialogue, className = "" }: { song?: Song; d
   if (!story) return null;
   return (
     <button
+      data-tv-hide
       type="button"
       disabled={state === "busy"}
       onClick={async () => {

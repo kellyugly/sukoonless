@@ -14,6 +14,7 @@ export function SendButton({ id, title }: { id: string; title: string }) {
   return (
     <>
       <button
+        data-tv-hide
         type="button"
         onClick={() => setOpen(true)}
         className="pill-cat cursor-pointer rounded-full border border-line px-3.5 py-1.5 text-xs text-muted transition-colors hover:border-amber/50 hover:text-paper"

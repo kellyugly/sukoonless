@@ -1,13 +1,10 @@
 "use client";
 
 import { useEffect } from "react";
+import { isTv } from "@/lib/tv";
 
 const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
 type Dir = "ArrowUp" | "ArrowDown" | "ArrowLeft" | "ArrowRight";
-
-/** Android TV and other Android screens with no touch. `?tv=1` forces it, for trying it on a computer. */
-const isTv = () =>
-  new URLSearchParams(window.location.search).get("tv") === "1" || (/Android/i.test(navigator.userAgent) && navigator.maxTouchPoints === 0);
 
 const visible = (el: HTMLElement) => {
   const r = el.getBoundingClientRect();

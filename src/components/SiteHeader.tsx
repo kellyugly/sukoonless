@@ -108,7 +108,7 @@ export function SiteHeader() {
         tucked && !sheet ? "max-sm:-translate-y-full" : ""
       }`}
     >
-      <div className="mx-auto flex max-w-page flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 max-sm:h-14 max-sm:flex-nowrap max-sm:py-0 sm:py-3.5">
+      <div className="tv-bar mx-auto flex max-w-page flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 max-sm:h-14 max-sm:flex-nowrap max-sm:py-0 sm:py-3.5">
         <Link href="/" className="group flex items-center gap-2" aria-label="Sukoonless home">
           <LofiCatFace className="h-9 w-9 transition-transform duration-300 group-hover:-rotate-6" />
           <SukoonMark />
@@ -130,7 +130,7 @@ export function SiteHeader() {
         </button>
         </div>
 
-        <div className="ml-auto hidden items-center gap-2 sm:flex lg:order-last">
+        <div className="tv-tools ml-auto hidden items-center gap-2 sm:flex lg:order-last">
           <button
             type="button"
             onClick={openPalette}
@@ -165,6 +165,7 @@ export function SiteHeader() {
             type="button"
             aria-pressed={night}
             onClick={() => setNight(!night)}
+            data-tv-hide
             aria-label="3 AM mode: switch to a darker, warmer theme"
             title="3 AM mode: switch to a darker, warmer, stiller theme"
             className={`flex cursor-pointer items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-xs transition-colors ${
@@ -178,7 +179,7 @@ export function SiteHeader() {
           </button>
         </div>
 
-        <nav aria-label="Main" className="hidden w-full sm:block sm:w-auto lg:ml-auto">
+        <nav aria-label="Main" className="tv-nav hidden w-full sm:block sm:w-auto lg:ml-auto">
           <ul className="flex items-center gap-5 text-sm sm:gap-7">
             {NAV.map((n) => {
               const active = isActive(n.href, n.also);

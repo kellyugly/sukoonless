@@ -595,8 +595,107 @@
   .cat-step-a, .cat-step-b, .cat-tail-wiggle, .cat-ball, .cat-bat, .cat-ripple, .cat-stroll-bob { animation: none; }
 }
 
-/* TV remote: make the selected thing easy to see from the sofa (set by TvRemote). */
+/* ---------------------------------------------------------------- TV
+   Everything here applies only on a TV (html.tv, set by TvRemote). */
+html.tv {
+  font-size: 87.5%;
+}
 html.tv :focus {
   outline: 3px solid var(--color-amber) !important;
   outline-offset: 3px;
+}
+html.tv .card:focus-within {
+  border-color: var(--color-amber);
+  box-shadow: 0 0 40px -10px var(--color-amber);
+}
+html.tv [data-tv-hide] {
+  display: none !important;
+}
+/* keep clear of the edges: many TVs crop a little */
+html.tv .max-w-page {
+  max-width: none;
+  padding-left: 4vw;
+  padding-right: 4vw;
+}
+html.tv .max-w-page .max-w-page {
+  padding-left: 0;
+  padding-right: 0;
+}
+/* one slim menu row that scrolls away */
+html.tv header {
+  position: relative;
+}
+html.tv .tv-bar {
+  flex-wrap: nowrap;
+  gap: 1rem;
+  padding-top: 0.8rem;
+  padding-bottom: 0.6rem;
+}
+html.tv .tv-nav {
+  width: auto;
+  margin-left: auto;
+}
+html.tv .tv-nav > ul {
+  gap: 1.1rem;
+  white-space: nowrap;
+}
+html.tv .tv-tools {
+  order: 3;
+  margin-left: 0;
+}
+/* three or four big cards across */
+html.tv .md\:grid-cols-2.lg\:grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+html.tv .md\:grid-cols-2.lg\:grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+/* the small player bar */
+html.tv .tv-video {
+  width: 112px;
+  height: 63px;
+}
+html.tv .tv-row {
+  max-width: none;
+  padding: 0.5rem 4vw;
+}
+/* full-screen Now Playing: the same elements, laid out large */
+html.tv .tv-full .tv-panel {
+  height: 100%;
+  border: 0;
+  background: #0b0c0f;
+}
+html.tv .tv-full .tv-row {
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5vh;
+  padding: 4vh 4vw;
+  text-align: center;
+}
+html.tv .tv-full .tv-video {
+  width: min(78vw, 102vh);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+}
+html.tv .tv-full .tv-info {
+  flex: none;
+  width: 100%;
+}
+html.tv .tv-full .tv-info p {
+  justify-content: center;
+}
+html.tv .tv-full .tv-title {
+  font-size: 5.5vh;
+  line-height: 1.2;
+}
+html.tv .tv-full .tv-artist {
+  font-size: 3vh;
+}
+html.tv .tv-full .tv-controls {
+  gap: 1.5rem;
+}
+html.tv .tv-full .tv-controls button {
+  transform: scale(1.2);
 }

@@ -11,6 +11,7 @@ import { useEffect, useRef, useState } from "react";
 import { ChibiCat, ChibiWalk, WALK, type ChibiPose } from "./ChibiCat";
 import { usePrefs } from "./Prefs";
 import { usePlayer } from "./Player";
+import { isTv } from "@/lib/tv";
 
 const ACTS: ChibiPose[] = ["play", "loaf", "drink", "pounce"];
 const STAY: Record<string, number> = { play: 9000, loaf: 16000, drink: 8000, pounce: 6000 };
@@ -36,7 +37,7 @@ export function CalicoStroll() {
   const boxRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!catOn) return;
+    if (!catOn || isTv()) return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
     const timers: number[] = [];
     let raf = 0;

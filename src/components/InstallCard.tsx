@@ -7,6 +7,7 @@
 import { useEffect, useState } from "react";
 import { loadLocal, saveLocal } from "@/lib/store";
 import { usePlayer } from "./Player";
+import { isTv } from "@/lib/tv";
 
 const VISITS = "sukoonless.visits";
 const DISMISSED = "sukoonless.installDismissed";
@@ -38,7 +39,7 @@ export function InstallCard() {
       window.matchMedia?.("(display-mode: standalone)").matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
     // Inside the iOS or Android app there is nothing to install.
     const inApp = !!(window as Window & { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor?.isNativePlatform?.();
-    if (inApp || standalone || visits < 2 || loadLocal<boolean>(DISMISSED, false)) return;
+    if (inApp || isTv() || standalone || visits < 2 || loadLocal<boolean>(DISMISSED, false)) return;
 
     const ua = navigator.userAgent;
     const isIos = /iPhone|iPad|iPod/.test(ua) || (ua.includes("Macintosh") && navigator.maxTouchPoints > 1);
