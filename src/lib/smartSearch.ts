@@ -48,7 +48,9 @@ const KIND_WORDS: Record<string, (s: Song) => boolean> = {
 const FILLER = new Set(["song", "songs", "music", "play", "some", "me", "the", "a", "an", "for", "to", "of", "and", "i", "want", "something", "mix", "studio", "feeling"]);
 
 export function smartSearch(songs: Song[], query: string): Song[] {
-  const raw = foldText(query.replace(/lo[\s-]?fi/gi, "lofi").replace(/move on/gi, "moveon")).trim();
+  const plain = query.toLowerCase().replace(/lo[\s-]?fi/g, "lofi").replace(/move on/g, "moveon").trim();
+  // Folded for matching names (it respells words, so meanings are looked up on the plain words).
+  const raw = foldText(plain);
   if (!raw) return [];
   const hay = (s: Song) => foldText(`${s.title} ${s.artist} ${s.album} ${s.year}`);
 
@@ -61,10 +63,10 @@ export function smartSearch(songs: Song[], query: string): Song[] {
   const moods: MoodId[][] = [];
   const kinds: ((s: Song) => boolean)[] = [];
   const rest: string[] = [];
-  for (const w of raw.split(/\s+/)) {
-    if (MOOD_WORDS[w]) moods.push(MOOD_WORDS[w]);
-    else if (KIND_WORDS[w]) kinds.push(KIND_WORDS[w]);
-    else if (!FILLER.has(w)) rest.push(w);
+  for (const w of plain.split(/[^a-z0-9]+/).filter(Boolean)) {
+    if (Object.hasOwn(MOOD_WORDS, w)) moods.push(MOOD_WORDS[w]);
+    else if (Object.hasOwn(KIND_WORDS, w)) kinds.push(KIND_WORDS[w]);
+    else if (!FILLER.has(w)) rest.push(foldText(w));
   }
   if (!moods.length && !kinds.length) return named;
   const meant = songs.filter(

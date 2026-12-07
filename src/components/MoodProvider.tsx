@@ -74,7 +74,7 @@ export function MoodProvider({ children }: { children: React.ReactNode }) {
       {hint && (
         <div
           role="status"
-          className="fixed inset-x-0 bottom-52 z-[60] flex animate-fade-in justify-center px-5 sm:bottom-40"
+          className="fixed inset-x-0 bottom-60 z-[60] flex animate-fade-in justify-center px-5 sm:bottom-40"
         >
           <p className="max-w-md rounded-2xl border border-amber/40 bg-night-2/95 px-5 py-3 text-center text-sm leading-relaxed text-paper shadow-[0_24px_60px_-20px_#000] backdrop-blur-md">
             {moodLabel(hint)} is now applied on every page. Tap × anytime to see everything.

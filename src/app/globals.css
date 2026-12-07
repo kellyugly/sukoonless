@@ -719,6 +719,11 @@ html.big-text {
   outline: 2px solid var(--color-amber);
   outline-offset: 2px;
 }
+/* search boxes show focus on their rounded frame instead */
+label:focus-within > input:focus-visible,
+input[role="combobox"]:focus-visible {
+  outline: none;
+}
 /* phones: room for the tab bar at the bottom */
 @media (max-width: 39.99rem) {
   html:not(.tv) {

@@ -68,7 +68,7 @@ export function InstallCard() {
 
   if (!show) return null;
   return (
-    <div className={`fixed inset-x-0 z-40 flex justify-center px-4 transition-[bottom] duration-500 ${current ? "bottom-52 sm:bottom-40" : "bottom-20 sm:bottom-5"}`}>
+    <div className={`fixed inset-x-0 z-40 flex justify-center px-4 transition-[bottom] duration-500 ${current ? "bottom-60 sm:bottom-40" : "bottom-20 sm:bottom-5"}`}>
       <div role="note" className="flex w-full max-w-md animate-fade-in items-start gap-3 rounded-2xl border border-line bg-night-2/95 p-4 shadow-[0_24px_60px_-20px_#000] backdrop-blur-md">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/icons/icon-192.png" alt="" className="h-11 w-11 shrink-0 rounded-xl" />

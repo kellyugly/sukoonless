@@ -476,7 +476,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   return (
     <Ctx.Provider value={value}>
       {children}
-      {visible && <div className="h-28 sm:h-32" aria-hidden />}
+      {visible && <div className="h-40 sm:h-32" aria-hidden />}
       {/* offline with nothing in the player: a slim, quiet strip in its place */}
       {offline && !visible && (
         <div role="status" className="above-tabs fixed inset-x-0 bottom-0 z-50 border-t border-line bg-night-2/95 px-5 py-3 text-center text-sm text-amber backdrop-blur-lg">
@@ -496,7 +496,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
             <div className="h-full bg-gradient-to-r from-dusk to-amber transition-[width] duration-1000" style={{ width: `${progress}%` }} />
           </div>
 
-          <div className="tv-row mx-auto flex max-w-page items-center gap-3 px-3 py-3 sm:gap-5 sm:px-5">
+          <div className="tv-row mx-auto flex max-w-page items-center gap-3 px-3 py-3 max-sm:flex-wrap max-sm:gap-y-2 sm:gap-5 sm:px-5">
             {/* the YouTube video itself (kept visible, as YouTube requires) */}
             <div
               className={`tv-video relative shrink-0 overflow-hidden rounded-lg bg-black ring-1 ring-line transition-all duration-300 ${
@@ -541,15 +541,15 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               <p className="tv-artist truncate text-xs text-muted sm:text-sm">
                 {shown?.artist} · {shown?.album}
               </p>
-              {/* phones: heart and sleep timer sit under the title so the controls keep their room */}
-              <div className="-ml-2 flex items-center sm:hidden">
+            </div>
+
+            <div className="tv-controls flex shrink-0 items-center gap-1 max-sm:order-last max-sm:w-full max-sm:justify-center sm:gap-2">
+              {/* phones: the controls get a row of their own, so the song name keeps its room */}
+              <span className="contents sm:hidden">
                 {shown && <FavButton song={shown} />}
                 {!waiting && <SleepMenu sleep={sleep} label={sleepLabel} onPick={setSleep} onOff={() => endSleep(false)} align="left" />}
                 {bedsideBtn}
-              </div>
-            </div>
-
-            <div className="tv-controls flex shrink-0 items-center gap-1 sm:gap-2">
+              </span>
               <span className="hidden sm:contents">
                 {shown && <FavButton song={shown} />}
                 {!waiting && <SleepMenu sleep={sleep} label={sleepLabel} onPick={setSleep} onOff={() => endSleep(false)} />}
