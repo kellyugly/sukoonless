@@ -594,3 +594,9 @@
 @media (prefers-reduced-motion: reduce) {
   .cat-step-a, .cat-step-b, .cat-tail-wiggle, .cat-ball, .cat-bat, .cat-ripple, .cat-stroll-bob { animation: none; }
 }
+
+/* TV remote: make the selected thing easy to see from the sofa (set by TvRemote). */
+html.tv :focus {
+  outline: 3px solid var(--color-amber) !important;
+  outline-offset: 3px;
+}
