@@ -109,7 +109,7 @@ export function SongsForThisHour({ songs: all, className = "" }: { songs: Song[]
         </div>
         <div className="h-3" />
         {picks.length ? (
-          <ol className="relative grid gap-x-6 md:grid-cols-2">
+          <ol className="relative grid grid-cols-1 gap-x-6 md:grid-cols-2">
             {picks.map((s, i) => (
               <SongRow key={s.id} song={s} queue={picks} n={i + 1} wrapOnPhone />
             ))}

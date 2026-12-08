@@ -63,7 +63,7 @@ export function BecauseYouPlayed({ songs: all, className = "" }: { songs: Song[]
             ▶ Play these
           </button>
         </div>
-        <ol className="mt-3 grid gap-x-6 md:grid-cols-2">
+        <ol className="mt-3 grid grid-cols-1 gap-x-6 md:grid-cols-2">
           {picks.map((s, i) => (
             <SongRow key={s.id} song={s} queue={picks} n={i + 1} wrapOnPhone />
           ))}

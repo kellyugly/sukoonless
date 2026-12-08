@@ -46,9 +46,9 @@ export function MyMusic({ songs }: { songs: Song[] }) {
           Create
         </button>
       </form>
-      <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {cards.map((c) => (
-          <li key={c.id} className="card relative flex items-center gap-3 p-4 hover:!border-amber/50">
+          <li key={c.id} className="card relative flex min-w-0 items-center gap-3 p-4 hover:!border-amber/50">
             <Link href={c.href} scroll={false} className="min-w-0 flex-1 after:absolute after:inset-0">
               <span className="block truncate font-serif text-lg text-paper">{c.name}</span>
               <span className="block truncate text-xs text-muted">
