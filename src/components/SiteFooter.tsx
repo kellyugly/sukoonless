@@ -33,8 +33,8 @@ export function SiteFooter() {
 
         <div>
           <p className="eyebrow">Wander</p>
-          <ul className="mt-4 space-y-2 text-sm text-muted">
-            <li><Link className="hover:text-paper" href="/music/">Music: Hindi &amp; English</Link></li>
+          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-muted">
+            <li><Link className="hover:text-paper" href="/music/">Music library</Link></li>
             <li><Link className="hover:text-paper" href="/coke-studio/">Coke Studio</Link></li>
             <li data-tv-hide><Link className="hover:text-paper" href="/app/">Get the phone app</Link></li>
             <li><Link className="hover:text-paper" href="/dialogues/">Dialogues Vault</Link></li>

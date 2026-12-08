@@ -164,16 +164,10 @@ export function MoodBar() {
   );
 }
 
-export function CuratedPreview(props: { dialogues: Dialogue[]; articles: Article[] }) {
+export function CuratedPreview(props: { articles: Article[] }) {
   const { mood } = useMood();
   const { lang, t } = usePrefs();
-  const dialogues = useMemo(() => dialoguesFor(props.dialogues, lang), [props.dialogues, lang]);
   const articles = useMemo(() => articlesFor(props.articles, lang), [props.articles, lang]);
-
-  const spotlight = useMemo(() => {
-    const m = byMood(dialogues, mood);
-    return m.find((d) => d.spotlight) ?? m[0] ?? dialogues.find((d) => d.spotlight) ?? dialogues[0];
-  }, [dialogues, mood]);
 
   const reads = useMemo(() => {
     const m = byMood(articles, mood);
@@ -183,10 +177,6 @@ export function CuratedPreview(props: { dialogues: Dialogue[]; articles: Article
 
   return (
     <div className="mx-auto max-w-page space-y-24 px-5 pt-20">
-      <Section eyebrow={t("sec.spotEyebrow")} title={t("sec.spot")} href="/dialogues/" cta={t("sec.vault")}>
-        {spotlight && <DialogueCard d={spotlight} large />}
-      </Section>
-
       <Section eyebrow={t("sec.readsEyebrow")} title={t("sec.reads")} href="/reads/" cta={t("sec.allReads")}>
         {reads.length ? (
           <div className="grid gap-6 md:grid-cols-3">

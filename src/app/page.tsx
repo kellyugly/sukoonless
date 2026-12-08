@@ -17,7 +17,7 @@ export default function HomePage() {
       <HomeLibrary songs={songs} />
       <SongsForThisHour songs={songs} className="pt-6" />
       <BecauseYouPlayed songs={songs} className="pt-6" />
-      <CuratedPreview dialogues={dialogues} articles={articles} />
+      <CuratedPreview articles={articles} />
       <section className="mx-auto max-w-page px-5 pt-20">
         <WhySukoonless />
       </section>
