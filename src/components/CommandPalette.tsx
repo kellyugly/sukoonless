@@ -17,8 +17,6 @@ const EXAMPLES = ["no rush", "unwind jazz", "sad pakistani", "lofi to sleep", "A
 
 const PAGES: { href: string; label: string; hint: string }[] = [
   { href: "/music/", label: "Music", hint: "Songs by mood, playing on the page" },
-  { href: "/music/#this-hour", label: "Songs for this hour", hint: "A small set picked by the time of day" },
-  { href: "/coke-studio/", label: "Coke Studio", hint: "Hindi, Bollywood and Pakistani sessions" },
   { href: "/dialogues/", label: "Dialogues", hint: "Film and series lines that say it" },
   { href: "/watch/", label: "Watch", hint: "Films and series for the mood" },
   { href: "/reads/", label: "Reads", hint: "Gentle stories and voices" },
@@ -30,15 +28,12 @@ const PAGES: { href: string; label: string; hint: string }[] = [
 ];
 
 const SHELVES: { id: string; label: string }[] = [
-  { id: "instrumental", label: "Instrumental (no voice) shelf" },
-  { id: "ambient", label: "Ambient & lo-fi shelf" },
-  { id: "coke", label: "Coke Studio shelf" },
-  { id: "film", label: "Bollywood shelf" },
-  { id: "ghazal", label: "Ghazals shelf" },
-  { id: "classic", label: "Old gold shelf" },
-  { id: "indie", label: "Indie shelf" },
-  { id: "jazz", label: "Jazz shelf" },
-  { id: "blues", label: "Blues & soul shelf" },
+  { id: "hindi", label: "Hindi & Bollywood" },
+  { id: "coke", label: "Coke Studio" },
+  { id: "instrumental", label: "Instrumental (no voice)" },
+  { id: "jazz", label: "Jazz & blues" },
+  { id: "english", label: "English" },
+  { id: "saved", label: "Saved songs" },
 ];
 
 /** Open it from anywhere with this. The header button uses it too. */
@@ -64,9 +59,9 @@ export function CommandPalette() {
         label: `Coke Studio: ${s[0].toUpperCase()}${s.slice(1)}`,
         hint: "Open that side of the shelf",
         group: "Coke Studio",
-        run: (r: ReturnType<typeof useRouter>) => r.push(`/coke-studio/?style=${s}`),
+        run: (r: ReturnType<typeof useRouter>) => r.push(`/music/?shelf=coke&sub=${s}`),
       })),
-      ...SHELVES.map((s) => ({ id: `shelf-${s.id}`, label: s.label, hint: "Songs, one shelf", group: "Shelves", run: (r: ReturnType<typeof useRouter>) => r.push(`/music/?shelf=${s.id}`) })),
+      ...SHELVES.map((s) => ({ id: `shelf-${s.id}`, label: s.label, hint: "Open the collection", group: "Library", run: (r: ReturnType<typeof useRouter>) => r.push(`/music/?shelf=${s.id}`) })),
       ...MOODS.map((m) => ({
         id: `mood-${m.id}`,
         label: m.label,

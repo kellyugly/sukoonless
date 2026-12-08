@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import type { Song } from "@/lib/types";
-import { SongCard } from "./Cards";
+import { SongRow } from "./Cards";
 import { usePlayer } from "./Player";
 import { songsFor, usePrefs } from "./Prefs";
 
@@ -45,7 +45,7 @@ export function BecauseYouPlayed({ songs: all, className = "" }: { songs: Song[]
       if (used.has(who)) continue;
       used.add(who);
       out.push(s);
-      if (out.length === 3) break;
+      if (out.length === 4) break;
     }
     return { seed: history[0], picks: out };
   }, [all, recentIds, favs, lang]);
@@ -53,19 +53,21 @@ export function BecauseYouPlayed({ songs: all, className = "" }: { songs: Song[]
   if (!seed || !picks.length) return null;
   return (
     <section aria-label="Picked for you" className={`mx-auto max-w-page px-5 ${className}`}>
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <p className="eyebrow">Picked for you</p>
-          <h2 className="mt-2 font-serif text-3xl text-paper">Because you played “{seed.title}”</h2>
+      <div className="card p-5 sm:p-7">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p className="eyebrow">Picked for you</p>
+            <h2 className="mt-1 font-serif text-2xl text-paper">Because you played “{seed.title}”</h2>
+          </div>
+          <button type="button" className="btn-ghost" onClick={() => playAll(picks)}>
+            ▶ Play these
+          </button>
         </div>
-        <button type="button" className="btn-ghost" onClick={() => playAll(picks)}>
-          Play these
-        </button>
-      </div>
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {picks.map((s) => (
-          <SongCard key={s.id} song={s} queue={picks} />
-        ))}
+        <ol className="mt-3 grid gap-x-6 md:grid-cols-2">
+          {picks.map((s, i) => (
+            <SongRow key={s.id} song={s} queue={picks} n={i + 1} wrapOnPhone />
+          ))}
+        </ol>
       </div>
     </section>
   );

@@ -13,8 +13,7 @@ import { openPalette } from "./CommandPalette";
 import type { Lang } from "@/lib/i18n";
 
 const NAV = [
-  { href: "/music/", label: "Music" },
-  { href: "/coke-studio/", label: "Coke Studio" },
+  { href: "/music/", label: "Music", also: ["/coke-studio/"] },
   { href: "/dialogues/", label: "Dialogues" },
   { href: "/watch/", label: "Watch" },
   { href: "/reads/", label: "Reads", also: ["/shelf/"] },

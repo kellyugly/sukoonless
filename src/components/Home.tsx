@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { Article, Dialogue, Meme, Movie, Song } from "@/lib/types";
-import { MOODS } from "@/lib/moods";
 import { seeded, shuffle } from "@/lib/media";
 import { byMood, useMood } from "./MoodProvider";
 import { MoodPills } from "./MoodPills";
@@ -11,7 +10,6 @@ import { ArticleTile, DialogueCard, MemeCard, MovieCard, SongCard } from "./Card
 import { usePlayer } from "./Player";
 import { Paw, SleepingCat, StaffDivider, Vinyl } from "./Cat";
 import { LofiScene } from "./LofiScene";
-import { ShareButton } from "./Share";
 import { articlesFor, dialoguesFor, moviesFor, songsFor, usePrefs } from "./Prefs";
 import { SukoonMark, WELCOME_LINE } from "./Welcome";
 import { FilterBar } from "./FilterBar";
@@ -36,12 +34,12 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
         </div>
         <div className="max-sm:order-1">
           <RandomTrack songs={songs} />
-          <div className="card mt-6 flex max-w-xl flex-wrap items-center justify-between gap-4 px-5 py-4">
-            <p className="font-serif text-lg text-paper">Don&apos;t know what you need tonight?</p>
-            <Link href="/tonight/" className="btn-ghost !py-2 text-sm">
+          <p className="mt-4 text-sm text-muted">
+            Don&apos;t know what you need?{" "}
+            <Link href="/tonight/" className="text-paper underline decoration-line underline-offset-4 hover:decoration-amber">
               Help me pick
             </Link>
-          </div>
+          </p>
         </div>
         <div className="order-2 mt-7 sm:hidden">
           <p className="eyebrow mb-3">{t("mood.ask")}</p>
@@ -126,14 +124,6 @@ function RandomTrack({ songs }: { songs: Song[] }) {
         <Vinyl className="h-9 w-9 transition-transform duration-700 group-hover:rotate-[200deg]" />
         {t("hero.randomAny")}
       </button>
-      <button
-        type="button"
-        onClick={() => playAll(songs.filter((s) => s.lang === "hindi" && s.moods.includes("3am-blues")), { shuffle: true })}
-        className="btn-ghost"
-      >
-        <Vinyl className="h-5 w-5" /> The late-night mix · {songs.filter((s) => s.lang === "hindi" && s.moods.includes("3am-blues")).length} songs
-      </button>
-      <ShareButton variant="hero" />
       <Link href="/music/" className="text-sm text-muted underline decoration-line underline-offset-4 hover:text-paper">
         {t("hero.browse")} · {songsFor(songs, lang).length}
       </Link>
@@ -174,20 +164,11 @@ export function MoodBar() {
   );
 }
 
-export function CuratedPreview(props: { songs: Song[]; dialogues: Dialogue[]; articles: Article[] }) {
+export function CuratedPreview(props: { dialogues: Dialogue[]; articles: Article[] }) {
   const { mood } = useMood();
   const { lang, t } = usePrefs();
-  const songs = useMemo(() => songsFor(props.songs, lang), [props.songs, lang]);
   const dialogues = useMemo(() => dialoguesFor(props.dialogues, lang), [props.dialogues, lang]);
   const articles = useMemo(() => articlesFor(props.articles, lang), [props.articles, lang]);
-  const moodName = MOODS.find((m) => m.id === mood)?.label;
-  const moodSongs = useMemo(() => byMood(songs, mood), [songs, mood]);
-
-  const featuredSongs = useMemo(() => {
-    const featured = moodSongs.filter((s) => s.featured && s.embedOk);
-    const rest = moodSongs.filter((s) => !featured.includes(s) && s.embedOk);
-    return [...featured, ...rest, ...moodSongs.filter((s) => !s.embedOk)].slice(0, 3);
-  }, [moodSongs]);
 
   const spotlight = useMemo(() => {
     const m = byMood(dialogues, mood);
@@ -202,18 +183,6 @@ export function CuratedPreview(props: { songs: Song[]; dialogues: Dialogue[]; ar
 
   return (
     <div className="mx-auto max-w-page space-y-24 px-5 pt-20">
-      <Section eyebrow={moodName ? `${t("sec.songsEyebrow")} · ${moodName}` : t("sec.songsEyebrow")} title={t("sec.songs")} href="/music/" cta={t("sec.allMusic")}>
-        {featuredSongs.length ? (
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {featuredSongs.map((s) => (
-              <SongCard key={s.id} song={s} queue={moodSongs} />
-            ))}
-          </div>
-        ) : (
-          <Empty />
-        )}
-      </Section>
-
       <Section eyebrow={t("sec.spotEyebrow")} title={t("sec.spot")} href="/dialogues/" cta={t("sec.vault")}>
         {spotlight && <DialogueCard d={spotlight} large />}
       </Section>

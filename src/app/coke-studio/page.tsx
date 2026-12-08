@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { pageMeta } from "@/lib/seo";
-import { getSongs } from "@/lib/data";
-import { PageIntro } from "@/components/PageIntro";
-import { CokeStudioHub } from "@/components/CokeStudioHub";
-import { FromTheFilms } from "@/components/FromTheFilms";
+import { getMoodPicks, getSongs } from "@/lib/data";
+import { Library } from "@/components/Library";
 
 export const metadata: Metadata = pageMeta(
   "Coke Studio: Hindi, Bollywood and Pakistani sessions",
@@ -11,34 +10,19 @@ export const metadata: Metadata = pageMeta(
   { path: "/coke-studio/" },
 );
 
+/** The music library, opened on Coke Studio. */
 export default function CokeStudioPage() {
-  const all = getSongs();
-  // The shelf: every Coke Studio session, plus any song a listener asked to see beside them (tagged with a cokeStyle).
-  const songs = all.filter((s) => s.genre === "coke" || !!s.cokeStyle);
-  // Film songs that sit beside the sessions: film songs by singers who also appear on the shelf.
-  const names = (a: string) => a.split(/,|&| x | and /).map((n) => n.trim().toLowerCase()).filter((n) => n.length > 3);
-  const cokeVoices = new Set(songs.flatMap((s) => names(s.artist)));
-  const seen = new Set<string>();
-  const related = all
-    .filter((s) => s.genre === "film" && s.embedOk && !s.cokeStyle && names(s.artist).some((n) => cokeVoices.has(n)))
-    .sort((a, b) => Number(!!b.featured) - Number(!!a.featured))
-    .filter((s) => {
-      const key = names(s.artist)[0];
-      if (seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    })
-    .slice(0, 7);
-  const films = related;
   return (
     <>
-      <PageIntro eyebrow="Coke Studio" title="Three shores, one stage." cat={{ pose: "curl" }}>
-        Hindi folk and Sufi, Bollywood voices, and Pakistani classics, side by side. Pick a side, pick a mood, or let it surprise you.
-      </PageIntro>
+      <header className="mx-auto max-w-page px-5 pt-8 pb-5 sm:pt-12">
+        <h1 className="font-serif text-4xl text-paper">Coke Studio</h1>
+        <p className="mt-2 text-muted">Hindi, Bollywood and Pakistani sessions, by season, mood or most watched.</p>
+      </header>
       <section className="mx-auto max-w-page px-5">
-        <CokeStudioHub songs={songs} />
+        <Suspense fallback={<div className="min-h-[60vh]" />}>
+          <Library songs={getSongs()} picks={getMoodPicks()} home="coke" />
+        </Suspense>
       </section>
-      <FromTheFilms songs={films} />
     </>
   );
 }
