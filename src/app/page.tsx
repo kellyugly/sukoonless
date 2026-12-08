@@ -4,6 +4,7 @@ import { CreatorNote, WhySukoonless } from "@/components/Welcome";
 import { SongsForThisHour } from "@/components/SongsForThisHour";
 import { BecauseYouPlayed } from "@/components/BecauseYouPlayed";
 import { HomeLibrary } from "@/components/HomeLibrary";
+import { JumpBackIn } from "@/components/JumpBackIn";
 
 export default function HomePage() {
   const songs = getSongs();
@@ -14,6 +15,7 @@ export default function HomePage() {
     <>
       <Hero dialogues={dialogues} songs={songs} />
       <MoodBar />
+      <JumpBackIn songs={songs} className="pt-10" />
       <HomeLibrary songs={songs} />
       <SongsForThisHour songs={songs} className="pt-6" />
       <BecauseYouPlayed songs={songs} className="pt-6" />

@@ -4,14 +4,17 @@ import Link from "next/link";
 import type { Song } from "@/lib/types";
 import { COLLECTIONS } from "@/lib/collections";
 import { usePlayer } from "./Player";
+import { usePlaylists } from "./Playlists";
 
 /** The library at a glance: tap a name to open it, or the round button to just play it. */
 export function CollectionTiles({ songs, active, onOpen }: { songs: Song[]; active?: string | null; onOpen?: (id: string) => void }) {
   const { playAll, favs } = usePlayer();
-  const saved = songs.filter((s) => favs.includes(s.id));
+  const { lists } = usePlaylists();
+  const mine = new Set([...favs, ...lists.flatMap((p) => p.ids)]);
+  const own = songs.filter((s) => mine.has(s.id));
   const tiles = [
     ...COLLECTIONS.map((c) => ({ id: c.id, label: c.label, line: c.line, tone: c.tone, set: songs.filter(c.match) })),
-    { id: "saved", label: "Saved", line: "The songs you gave a heart.", tone: "from-amber/15", set: saved },
+    { id: "mine", label: "My music", line: lists.length ? `Saved songs and ${lists.length} playlist${lists.length === 1 ? "" : "s"}.` : "Your hearts and your own playlists.", tone: "from-amber/15", set: own },
   ];
   return (
     <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-6" aria-label="Collections">

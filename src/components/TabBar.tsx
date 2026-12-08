@@ -7,7 +7,7 @@ import { openPalette } from "./CommandPalette";
 const TABS = [
   { href: "/", label: "Home", icon: <path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z" /> },
   { href: "/music/", label: "Music", icon: <><path d="M9 17V5l11-2v12" /><circle cx="6" cy="17" r="3" /><circle cx="17" cy="15" r="3" /></> },
-  { href: "/music/?shelf=saved", label: "Saved", icon: <path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z" /> },
+  { href: "/music/?shelf=mine", label: "My music", icon: <path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z" /> },
 ];
 
 const icon = (children: React.ReactNode) => (

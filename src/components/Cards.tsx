@@ -9,6 +9,7 @@ import { formatDate } from "@/lib/format";
 import { hash, spotifySearch, spotifyTrack, ytWatch } from "@/lib/media";
 import { Thumb, YouTubeEmbed } from "./Embeds";
 import { FavButton, usePlayer } from "./Player";
+import { AddButton } from "./Playlists";
 import { StoryButton } from "./StoryShare";
 import { SendButton } from "./SendToSomeone";
 import { MoodArt, Paw, Vinyl } from "./Cat";
@@ -65,6 +66,7 @@ export function SongCard({ song, queue }: { song: Song; queue?: Song[] }) {
         </span>
       </button>
       <FavButton song={song} className="absolute top-3 left-3 z-10 bg-night/70 backdrop-blur" />
+      <AddButton song={song} className="absolute top-3 left-14 z-10 bg-night/70 backdrop-blur" />
 
       <div className="flex flex-1 flex-col p-5">
         <h3 className="font-serif text-xl leading-snug text-paper">{song.title}</h3>
@@ -127,6 +129,7 @@ export function SongRow({ song, queue, n, wrapOnPhone = false, meta }: { song: S
         <span className="hidden text-xs text-faint sm:block">{meta ?? song.year}</span>
       </button>
       <FavButton song={song} />
+      <AddButton song={song} />
     </li>
   );
 }

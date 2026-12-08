@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { MOODS } from "@/lib/moods";
 import { useMood } from "./MoodProvider";
 import { usePlayer } from "./Player";
+import { usePlaylists } from "./Playlists";
 import { smartSearch } from "@/lib/smartSearch";
 import { foldText, looseMatch } from "@/lib/search";
 import type { Song } from "@/lib/types";
@@ -33,6 +34,7 @@ const SHELVES: { id: string; label: string }[] = [
   { id: "instrumental", label: "Instrumental (no voice)" },
   { id: "jazz", label: "Jazz & blues" },
   { id: "english", label: "English" },
+  { id: "mine", label: "My music and playlists" },
   { id: "saved", label: "Saved songs" },
 ];
 
@@ -43,6 +45,7 @@ export function CommandPalette() {
   const router = useRouter();
   const { setMood } = useMood();
   const { play, playAll } = usePlayer();
+  const { lists } = usePlaylists();
   const [index, setIndex] = useState<Index | null>(null);
   const [failed, setFailed] = useState(false);
   const [open, setOpen] = useState(false);
@@ -72,6 +75,13 @@ export function CommandPalette() {
           r.push(`/mood/${m.id}/`);
         },
       })),
+      ...lists.map((p) => ({
+        id: p.id,
+        label: p.name,
+        hint: `${p.ids.length} songs`,
+        group: "Your playlists",
+        run: (r: ReturnType<typeof useRouter>) => r.push(`/music/?list=${p.id}`),
+      })),
       {
         id: "surprise",
         label: "Surprise me",
@@ -80,7 +90,7 @@ export function CommandPalette() {
         run: (r) => r.push(PAGES[Math.floor(Math.random() * PAGES.length)].href),
       },
     ],
-    [setMood],
+    [setMood, lists],
   );
 
   // The song list is fetched the first time the box opens, so pages stay light.

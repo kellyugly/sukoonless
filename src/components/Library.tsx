@@ -7,6 +7,7 @@ import { COLLECTIONS, OLD_SHELVES } from "@/lib/collections";
 import { MOODS, moodLabel } from "@/lib/moods";
 import { smartSearch } from "@/lib/smartSearch";
 import { CollectionTiles } from "./CollectionTiles";
+import { MyMusic, PlaylistView, SharedPlaylist } from "./MyMusic";
 import { SongCard, SongRow } from "./Cards";
 import { Pill } from "./MoodPills";
 import { useMood } from "./MoodProvider";
@@ -42,6 +43,9 @@ export function Library({ songs: all, picks, home }: { songs: Song[]; picks: Moo
   const subId = params.get("sub") ?? params.get("style") ?? old?.[1] ?? null;
   const sub = col?.subs.find((x) => x.id === subId);
   const open = shelf === "saved" || !!col;
+  const listId = params.get("list");
+  const shared = params.get("share");
+  const personal = shelf === "mine" || !!listId || !!shared;
 
   const [q, setQ] = useState("");
   const [sort, setSort] = useState<Sort>("curated");
@@ -125,12 +129,20 @@ export function Library({ songs: all, picks, home }: { songs: Song[]; picks: Moo
       </div>
 
       <div className="mt-5">
-        <CollectionTiles songs={spoken} active={searching ? null : shelf} onOpen={(id) => go(id === shelf && !home ? null : id)} />
+        <CollectionTiles songs={spoken} active={searching ? null : personal || shelf === "saved" ? "mine" : shelf} onOpen={(id) => go(id === shelf && !home ? null : id)} />
       </div>
 
       <div ref={listTop} className="scroll-mt-20" />
 
-      {open || searching ? (
+      {personal && !searching ? (
+        shared ? (
+          <SharedPlaylist songs={all} name={shared} ids={params.get("ids") ?? ""} />
+        ) : listId ? (
+          <PlaylistView songs={all} id={listId} />
+        ) : (
+          <MyMusic songs={all} />
+        )
+      ) : open || searching ? (
         <section aria-label={title} className="mt-8">
           <div className="flex flex-wrap items-center gap-3">
             <h2 className="mr-auto font-serif text-3xl text-paper">

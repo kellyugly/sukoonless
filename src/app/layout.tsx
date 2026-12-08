@@ -6,6 +6,8 @@ import { MoodProvider } from "@/components/MoodProvider";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { PlayerProvider } from "@/components/Player";
+import { PlaylistsProvider } from "@/components/Playlists";
+import { PlaylistDialog } from "@/components/PlaylistDialog";
 import { Analytics } from "@vercel/analytics/next";
 import { PrefsProvider } from "@/components/Prefs";
 import { CalicoStroll } from "@/components/CalicoStroll";
@@ -65,6 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <PrefsProvider>
           <MoodProvider>
+            <PlaylistsProvider>
             <PlayerProvider>
               <SiteHeader />
               <main id="main" className="flex-1">
@@ -78,7 +81,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <TvRemote />
               <TabBar />
               <Shortcuts />
+              <PlaylistDialog />
             </PlayerProvider>
+            </PlaylistsProvider>
           </MoodProvider>
         </PrefsProvider>
         {/* anonymous, cookie-free visitor counts (Vercel dashboard → Analytics) */}

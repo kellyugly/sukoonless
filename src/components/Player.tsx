@@ -10,6 +10,8 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState } f
 import type { Song } from "@/lib/types";
 import { shuffle, ytThumb, ytWatch } from "@/lib/media";
 import { isTv, useTv } from "@/lib/tv";
+import { AddButton } from "./Playlists";
+import { UpNext } from "./UpNext";
 import { Vinyl } from "./Cat";
 import { LofiScene } from "./LofiScene";
 import { usePrefs } from "./Prefs";
@@ -29,6 +31,10 @@ interface PlayerCtx {
   blocked: Set<string>;
   play: (song: Song, queue?: Song[]) => void;
   playAll: (songs: Song[], opts?: { shuffle?: boolean }) => void;
+  /** Slot a song in straight after the one playing. */
+  playNext: (song: Song) => void;
+  /** Put a song at the end of the queue. */
+  addToQueue: (song: Song) => void;
   toggle: () => void;
   next: () => void;
   prev: () => void;
@@ -434,7 +440,30 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
+  const [upNext, setUpNext] = useState(false);
+  const closeUpNext = useCallback(() => setUpNext(false), []);
+  // Queue edits keep the playing song where it is, so it never restarts.
+  const insert = (song: Song, next: boolean) => {
+    const { queue: q, index: i } = stateRef.current;
+    if (!q.length) return play(song, [song]);
+    const now = q[i];
+    if (now?.id === song.id) return;
+    const rest = q.filter((s) => s.id !== song.id);
+    const at = rest.findIndex((s) => s.id === now?.id);
+    rest.splice(next ? at + 1 : rest.length, 0, song);
+    setQueue(rest.map((s) => (s.id === now?.id ? now : s)));
+    setIndex(at);
+  };
+  const removeAt = (n: number) => {
+    const { index: i } = stateRef.current;
+    if (n === i) return;
+    setQueue((q) => q.filter((_, k) => k !== n));
+    if (n < i) setIndex(i - 1);
+  };
+
   const value: PlayerCtx = {
+    playNext: (song) => insert(song, true),
+    addToQueue: (song) => insert(song, false),
     current,
     status,
     queue,
@@ -491,6 +520,15 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         className={`above-tabs fixed inset-x-0 bottom-0 z-50 ${full ? "tv-full top-0" : `transition-transform duration-500 ${visible ? "translate-y-0" : "translate-y-[110%]"}`}`}
       >
         <div className="tv-panel relative border-t border-line bg-night-2/95 shadow-[0_-20px_60px_-20px_#000] backdrop-blur-lg">
+          {upNext && current && !full && (
+            <UpNext
+              queue={queue}
+              index={index}
+              onJump={(n) => setIndex(n)}
+              onRemove={removeAt}
+              onClose={closeUpNext}
+            />
+          )}
           {/* progress */}
           <div className="absolute inset-x-0 top-0 h-[2px] bg-line/60">
             <div className="h-full bg-gradient-to-r from-dusk to-amber transition-[width] duration-1000" style={{ width: `${progress}%` }} />
@@ -547,11 +585,13 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               {/* phones: the controls get a row of their own, so the song name keeps its room */}
               <span className="contents sm:hidden">
                 {shown && <FavButton song={shown} />}
+                {shown && !waiting && <AddButton song={shown} />}
                 {!waiting && <SleepMenu sleep={sleep} label={sleepLabel} onPick={setSleep} onOff={() => endSleep(false)} align="left" />}
                 {bedsideBtn}
               </span>
               <span className="hidden sm:contents">
                 {shown && <FavButton song={shown} />}
+                {shown && !waiting && <AddButton song={shown} />}
                 {!waiting && <SleepMenu sleep={sleep} label={sleepLabel} onPick={setSleep} onOff={() => endSleep(false)} />}
                 {!tv && bedsideBtn}
               </span>
@@ -581,6 +621,21 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               </span>
             </div>
 
+            {current && !full && queue.length > 1 && (
+              <button
+                type="button"
+                onClick={() => setUpNext((o) => !o)}
+                aria-haspopup="dialog"
+                aria-expanded={upNext}
+                aria-label="Show up next"
+                title="Up next"
+                className={`flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full transition-colors hover:bg-white/5 max-sm:absolute max-sm:top-10 max-sm:right-2 ${upNext ? "text-amber" : "text-muted hover:text-paper"}`}
+              >
+                <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
+                  <path d="M4 7h11M4 12h11M4 17h7M18 14v7M18 14l3 2" />
+                </svg>
+              </button>
+            )}
             {tv && current && (
               <button type="button" onClick={full ? closeTv : openTv} className="btn-ghost shrink-0 whitespace-nowrap">
                 {full ? "Browse more songs" : "Full screen"}
