@@ -19,7 +19,7 @@ const primary = "cursor-pointer rounded-full bg-amber px-4 py-2 text-sm font-med
 /** Saved songs and your own playlists, side by side. */
 export function MyMusic({ songs }: { songs: Song[] }) {
   const { favs, playAll } = usePlayer();
-  const { lists, create } = usePlaylists();
+  const { lists, create, openShare } = usePlaylists();
   const router = useRouter();
   const [name, setName] = useState("");
   const cards = [
@@ -56,6 +56,11 @@ export function MyMusic({ songs }: { songs: Song[] }) {
                 {c.set.length ? ` · ${c.set.slice(0, 3).map((s) => s.title).join(", ")}` : c.hint ? ` · ${c.hint}` : ""}
               </span>
             </Link>
+            {c.id !== "saved" && (
+              <button type="button" onClick={() => openShare(c.id)} aria-label={`Share ${c.name}`} className="relative z-10 shrink-0 cursor-pointer rounded-full border border-line px-3 py-1.5 text-xs text-muted hover:border-amber/60 hover:text-paper">
+                Share
+              </button>
+            )}
             <button type="button" onClick={() => playAll(c.set)} disabled={!c.set.length} aria-label={`Play ${c.name}`} className="relative z-10 flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-full bg-amber text-night disabled:cursor-default disabled:opacity-30">
               ▶
             </button>
@@ -68,13 +73,12 @@ export function MyMusic({ songs }: { songs: Song[] }) {
 
 /** One of your playlists: play, rename, reorder, share or delete it. */
 export function PlaylistView({ songs, id }: { songs: Song[]; id: string }) {
-  const { lists, rename, remove, toggle, move } = usePlaylists();
+  const { lists, rename, remove, toggle, move, openShare } = usePlaylists();
   const { playAll } = usePlayer();
   const router = useRouter();
   const [editing, setEditing] = useState(false);
   const [name, setName] = useState("");
   const [confirm, setConfirm] = useState(false);
-  const [note, setNote] = useState("");
   const list = lists.find((p) => p.id === id);
   const set = useMemo(() => pick(songs, list?.ids ?? []), [songs, list]);
 
@@ -87,19 +91,6 @@ export function PlaylistView({ songs, id }: { songs: Song[]; id: string }) {
         </Link>
       </div>
     );
-
-  const share = async () => {
-    const url = `${window.location.origin}/music/?share=${encodeURIComponent(list.name)}&ids=${encodeURIComponent(list.ids.slice(0, 100).join(","))}`;
-    try {
-      if (navigator.share && window.matchMedia("(pointer: coarse)").matches) await navigator.share({ title: list.name, url });
-      else {
-        await navigator.clipboard.writeText(url);
-        setNote(list.ids.length > 100 ? "Link copied (first 100 songs)." : "Link copied. Anyone who opens it can play and keep this playlist.");
-      }
-    } catch {
-      setNote(url);
-    }
-  };
 
   return (
     <section aria-label={list.name} className="mt-8">
@@ -135,7 +126,10 @@ export function PlaylistView({ songs, id }: { songs: Song[]; id: string }) {
         <button type="button" className="btn-ghost" onClick={() => playAll(set, { shuffle: true })} disabled={!set.length}>
           Shuffle
         </button>
-        <button type="button" className="btn-ghost" onClick={share} disabled={!set.length}>
+        <button type="button" className="btn-ghost !border-amber/60 !text-paper" onClick={() => openShare(list.id)}>
+          <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+            <path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" />
+          </svg>
           Share
         </button>
         <button
@@ -170,9 +164,7 @@ export function PlaylistView({ songs, id }: { songs: Song[]; id: string }) {
           </button>
         )}
       </div>
-      <p role="status" aria-live="polite" className="min-h-5 pt-1 text-xs break-all text-amber">
-        {note}
-      </p>
+      <div className="h-4" />
       {set.length === 0 ? (
         <div className="card p-8 text-center text-sm text-muted">Nothing in here yet. Open a collection above, or search, and tap + on any song.</div>
       ) : (

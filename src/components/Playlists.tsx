@@ -30,6 +30,12 @@ interface Ctx {
   /** The song the "Add to…" window is open for. */
   adding: Song | null;
   openAdd: (song: Song | null) => void;
+  /** The playlist whose share window is open. */
+  sharing: string | null;
+  openShare: (id: string | null) => void;
+  /** "Saved to …" message with Open and Share. */
+  notice: { id: string; text: string } | null;
+  setNotice: (n: { id: string; text: string } | null) => void;
 }
 
 const Context = createContext<Ctx | null>(null);
@@ -39,16 +45,40 @@ export const usePlaylists = () => {
   return c;
 };
 
+/** A link that carries the playlist's name and songs; whoever opens it can play and keep it. */
+export const playlistLink = (p: Playlist) => `${window.location.origin}/music/?share=${encodeURIComponent(p.name)}&ids=${encodeURIComponent(p.ids.slice(0, 100).join(","))}`;
+
+/** Sets saved from "Songs for this hour" used to live on their own; they are playlists now. */
+function adoptHourSets(lists: Playlist[]): Playlist[] {
+  const sets = loadLocal<{ id: string; name: string; at: number; ids: string[] }[]>(KEYS.hourSets, []);
+  if (!Array.isArray(sets) || !sets.length) return lists;
+  const moved = sets
+    .filter((s) => s && Array.isArray(s.ids))
+    .map((s) => ({ id: `pl-set-${s.id}`, name: `${s.name} · ${new Date(s.at).toLocaleDateString([], { day: "numeric", month: "short" })}`, ids: s.ids, created: s.at }))
+    .filter((s) => !lists.some((p) => p.id === s.id));
+  const next = [...lists, ...moved];
+  saveLocal(KEYS.playlists, next);
+  saveLocal(KEYS.hourSets, null);
+  return next;
+}
+
 const clean = (name: string) => name.replace(/\s+/g, " ").trim().slice(0, NAME_MAX) || "My playlist";
 
 export function PlaylistsProvider({ children }: { children: React.ReactNode }) {
   const [lists, setLists] = useState<Playlist[]>([]);
   const [adding, setAdding] = useState<Song | null>(null);
+  const [sharing, setSharing] = useState<string | null>(null);
+  const [notice, setNotice] = useState<{ id: string; text: string } | null>(null);
+  useEffect(() => {
+    if (!notice) return;
+    const t = window.setTimeout(() => setNotice(null), 9000);
+    return () => window.clearTimeout(t);
+  }, [notice]);
 
   useEffect(() => {
     const read = () => {
       const saved = loadLocal<Playlist[]>(KEYS.playlists, []);
-      setLists(Array.isArray(saved) ? saved.filter((p) => p && typeof p.id === "string" && Array.isArray(p.ids)) : []);
+      setLists(adoptHourSets(Array.isArray(saved) ? saved.filter((p) => p && typeof p.id === "string" && Array.isArray(p.ids)) : []));
     };
     read();
     // Another tab changed them.
@@ -91,6 +121,10 @@ export function PlaylistsProvider({ children }: { children: React.ReactNode }) {
       }),
     adding,
     openAdd: setAdding,
+    sharing,
+    openShare: setSharing,
+    notice,
+    setNotice,
   };
 
   return <Context.Provider value={value}>{children}</Context.Provider>;

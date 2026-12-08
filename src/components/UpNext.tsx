@@ -7,7 +7,7 @@ import { NAME_MAX, usePlaylists } from "./Playlists";
 
 /** What is playing and what comes after it. Jump, drop a song, or keep the lot as a playlist. */
 export function UpNext({ queue, index, onJump, onRemove, onClose }: { queue: Song[]; index: number; onJump: (i: number) => void; onRemove: (i: number) => void; onClose: () => void }) {
-  const { create } = usePlaylists();
+  const { create, setNotice } = usePlaylists();
   const [name, setName] = useState("");
   const [note, setNote] = useState("");
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -56,8 +56,9 @@ export function UpNext({ queue, index, onJump, onRemove, onClose }: { queue: Son
         onSubmit={(e) => {
           e.preventDefault();
           if (!name.trim()) return;
-          create(name, queue.map((s) => s.id));
-          setNote(`Saved as “${name.trim()}”`);
+          const id = create(name, queue.map((s) => s.id));
+          setNote(`Saved as “${name.trim()}”. Find it in My music.`);
+          setNotice({ id, text: `Saved as “${name.trim()}”` });
           setName("");
         }}
       >

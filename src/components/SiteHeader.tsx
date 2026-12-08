@@ -10,10 +10,12 @@ import { moodLabel } from "@/lib/moods";
 import { SukoonMark } from "./Welcome";
 import { ShareButton } from "./Share";
 import { openPalette } from "./CommandPalette";
+import { usePlaylists } from "./Playlists";
 import type { Lang } from "@/lib/i18n";
 
 const NAV = [
   { href: "/music/", label: "Music", also: ["/coke-studio/"] },
+  { href: "/music/?shelf=mine", label: "My music" },
   { href: "/dialogues/", label: "Dialogues" },
   { href: "/watch/", label: "Watch" },
   { href: "/reads/", label: "Reads", also: ["/shelf/"] },
@@ -102,6 +104,7 @@ function Toggle({ label, on, onClick }: { label: string; on: boolean; onClick: (
 }
 
 export function SiteHeader() {
+  const { lists } = usePlaylists();
   const path = usePathname() ?? "/";
   const p = path.endsWith("/") ? path : path + "/";
   const isActive = (href: string, also: string[] = []) => [href, ...also].some((h) => p.startsWith(h));
@@ -224,6 +227,7 @@ export function SiteHeader() {
                 <li key={n.href}>
                   <Link href={n.href} aria-current={active ? "page" : undefined} className={linkCls(active)}>
                     {n.label}
+                    {n.label === "My music" && lists.length > 0 && <span className="ml-1.5 rounded-full bg-amber-soft px-1.5 text-[10px] text-amber tabular-nums">{lists.length}</span>}
                     {active && <span className="absolute inset-x-0 -bottom-0.5 h-px bg-amber" aria-hidden />}
                   </Link>
                 </li>

@@ -5,17 +5,7 @@ import type { MoodId, Song } from "@/lib/types";
 import { SongRow } from "./Cards";
 import { usePlayer } from "./Player";
 import { usePrefs, songsFor } from "./Prefs";
-import { KEYS, loadLocal, saveLocal } from "@/lib/store";
-
-/** A set the listener kept: the hour it was made for and the songs, by id. Stays on this device. */
-interface SavedSet {
-  id: string;
-  name: string;
-  at: number;
-  ids: string[];
-}
-const MAX_SETS = 12;
-const when = (ms: number) => new Date(ms).toLocaleString([], { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+import { usePlaylists } from "./Playlists";
 
 interface Slot {
   name: string;
@@ -53,14 +43,7 @@ export function SongsForThisHour({ songs: all, className = "" }: { songs: Song[]
   const { lang } = usePrefs();
   const [now, setNow] = useState<Date | null>(null);
   const [round, setRound] = useState(0);
-  const [sets, setSets] = useState<SavedSet[]>([]);
-  const [note, setNote] = useState("");
-
-  useEffect(() => setSets(loadLocal<SavedSet[]>(KEYS.hourSets, [])), []);
-  const persist = (next: SavedSet[]) => {
-    setSets(next);
-    saveLocal(KEYS.hourSets, next.length ? next : null);
-  };
+  const { lists, create, setNotice } = usePlaylists();
 
   useEffect(() => {
     setNow(new Date());
@@ -82,22 +65,17 @@ export function SongsForThisHour({ songs: all, className = "" }: { songs: Song[]
     return [...first, ...more];
   }, [all, lang, slot, now, round]);
 
-  const byId = useMemo(() => new Map(all.map((s) => [s.id, s])), [all]);
   const saveSet = () => {
     if (!slot || !picks.length) return;
-    const key = picks.map((s) => s.id).join("|");
-    if (sets.some((x) => x.ids.join("|") === key)) {
-      setNote("That set is already saved.");
+    const ids = picks.map((s) => s.id);
+    const same = lists.find((p) => p.ids.join("|") === ids.join("|"));
+    if (same) {
+      setNotice({ id: same.id, text: `Already saved as “${same.name}”` });
       return;
     }
-    persist([{ id: `${Date.now()}`, name: slot.name, at: Date.now(), ids: picks.map((s) => s.id) }, ...sets].slice(0, MAX_SETS));
-    setNote("Saved. Find it below.");
+    const name = `${slot.name} · ${new Date().toLocaleDateString([], { day: "numeric", month: "short" })}`;
+    setNotice({ id: create(name, ids), text: `Saved to My music as “${name}”` });
   };
-  const playSet = (set: SavedSet) => {
-    const songs = set.ids.map((id) => byId.get(id)).filter((s): s is Song => !!s && !!s.youtubeId);
-    if (songs.length) playAll(songs);
-  };
-  useEffect(() => setNote(""), [round]);
 
   // Reserve the space before the clock is known, so the page does not jump.
   if (!slot || !now)
@@ -124,14 +102,12 @@ export function SongsForThisHour({ songs: all, className = "" }: { songs: Song[]
             <button type="button" className="btn-ghost" onClick={() => setRound((r) => r + 1)} aria-label="Pick another set of songs for this hour">
               Another set
             </button>
-            <button type="button" className="btn-ghost" onClick={saveSet} disabled={!picks.length} aria-label="Save this hour's set to play later">
-              Save
+            <button type="button" className="btn-ghost" onClick={saveSet} disabled={!picks.length} aria-label="Save these songs as a playlist">
+              Save as playlist
             </button>
           </div>
         </div>
-        <p className="relative min-h-5 text-right text-xs text-amber" role="status" aria-live="polite">
-          {note}
-        </p>
+        <div className="h-3" />
         {picks.length ? (
           <ol className="relative grid gap-x-6 md:grid-cols-2">
             {picks.map((s, i) => (
@@ -140,32 +116,6 @@ export function SongsForThisHour({ songs: all, className = "" }: { songs: Song[]
           </ol>
         ) : (
           <p className="relative text-sm text-muted">Nothing fits this hour in the language you picked. Switch the language at the top to see more.</p>
-        )}
-        {sets.length > 0 && (
-          <details className="relative mt-4 border-t border-line/60 pt-3">
-            <summary className="cursor-pointer text-sm text-muted hover:text-paper">Your saved sets · {sets.length}</summary>
-            <ul className="mt-3 space-y-2">
-              {sets.map((set) => {
-                const songs = set.ids.map((id) => byId.get(id)).filter((s): s is Song => !!s);
-                return (
-                  <li key={set.id} className="flex items-center gap-3 rounded-2xl border border-line px-4 py-2.5">
-                    <div className="min-w-0 flex-1">
-                      <p className="truncate text-sm text-paper">
-                        {set.name} <span className="text-faint">· {when(set.at)}</span>
-                      </p>
-                      <p className="truncate text-xs text-muted">{songs.map((s) => s.title).join(", ") || "Songs no longer on the site"}</p>
-                    </div>
-                    <button type="button" className="btn-ghost !px-3 !py-1.5" onClick={() => playSet(set)} disabled={!songs.length} aria-label={`Play saved set ${set.name}, ${when(set.at)}`}>
-                      Play
-                    </button>
-                    <button type="button" className="cursor-pointer rounded-full px-2 py-1 text-lg leading-none text-faint hover:text-paper" onClick={() => persist(sets.filter((x) => x.id !== set.id))} aria-label={`Remove saved set ${set.name}, ${when(set.at)}`} title="Remove">
-                      ×
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          </details>
         )}
       </div>
     </section>
