@@ -4,8 +4,8 @@ import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { FilterBar, MoreDivider, ZeroNote, useFallback, useFilterActive } from "./FilterBar";
 import { foldText, looseMatch } from "@/lib/search";
 import { Bookshelf } from "./Shelf";
-import type { AmbientStyle, Article, ArticleCategory, CokeStyle, Dialogue, DialogueLanguage, DialogueSource, JazzStyle, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
-import { DIALOGUE_LANGUAGES, DIALOGUE_SOURCES } from "@/lib/types";
+import type { AmbientStyle, Vibe, Article, ArticleCategory, CokeStyle, Dialogue, DialogueLanguage, DialogueSource, JazzStyle, Meme, MoodPicks, Movie, ShelfItem, Song } from "@/lib/types";
+import { DIALOGUE_LANGUAGES, DIALOGUE_SOURCES, VIBES } from "@/lib/types";
 import { byMood, useMood } from "./MoodProvider";
 import { MoodPills, Pill } from "./MoodPills";
 import { ArticleRow, DialogueCard, MemeCard, MovieCard, SongCard, SongRow } from "./Cards";
@@ -29,6 +29,7 @@ function Count({ n, noun }: { n: number; noun: string }) {
 
 /** Music shelves (genres). Jazz gathers every kind of jazz, cat-jazz mixes included. */
 const SHELVES: { id: string; label: string; match: (s: Song) => boolean }[] = [
+  { id: "instrumental", label: "Instrumental (no voice)", match: (s) => s.lang === "instrumental" },
   { id: "ambient", label: "Ambient & lo-fi", match: (s) => s.genre === "ambient" },
   { id: "jazz", label: "Jazz", match: (s) => s.genre === "jazz" || s.genre === "catjazz" },
   { id: "blues", label: "Blues & soul", match: (s) => s.genre === "blues" },
@@ -99,6 +100,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
   const [jazz, setJazz] = useState<JazzStyle | null>(null);
   const [coke, setCoke] = useState<CokeStyle | null>(null);
   const [ambient, setAmbient] = useState<AmbientStyle | null>(null);
+  const [vibe, setVibe] = useState<Vibe | null>(null);
 
   // /music/?shelf=jazz (or ?shelf=catjazz) opens straight onto a shelf.
   useEffect(() => {
@@ -118,27 +120,30 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
         (shelf !== "jazz" || !jazz || jazzStyleOf(s) === jazz) &&
         (shelf !== "coke" || !coke || s.cokeStyle === coke) &&
         (shelf !== "ambient" || !ambient || s.ambientStyle === ambient) &&
+        (shelf !== "instrumental" || !vibe || s.vibe === vibe) &&
         (!dq || looseMatch(haystack.get(s.id) ?? "", dq)),
     );
     // Saved: most recently hearted first.
     if (shelf === "coke" && !coke) return interleaveCoke(out);
     return shelf === "saved" ? out.sort((a, b) => favs.indexOf(a.id) - favs.indexOf(b.id)) : out;
-  }, [all, dq, haystack, shelfDef, shelf, jazz, coke, ambient, favs]);
+  }, [all, dq, haystack, shelfDef, shelf, jazz, coke, ambient, vibe, favs]);
   const matched = useMemo(() => {
     const ok = new Set(byMood(songs, mood));
     return pool.filter((s) => ok.has(s));
   }, [pool, songs, mood]);
   const fb = useFallback(matched, pool, useFilterActive());
   const list = fb.items;
-  const inf = useInfinite(list, `${mood}|${dq}|${view}|${lang}|${shelf}|${jazz}|${coke}|${ambient}`, view === "list" ? 40 : 12);
+  const inf = useInfinite(list, `${mood}|${dq}|${view}|${lang}|${shelf}|${jazz}|${coke}|${ambient}|${vibe}`, view === "list" ? 40 : 12);
   const jazzDef = JAZZ.find((j) => j.id === jazz);
   const cokeDef = COKE.find((c) => c.id === coke);
   const ambientDef = AMBIENT.find((a) => a.id === ambient);
+  const vibeDef = VIBES.find((v) => v.id === vibe);
   const pickShelf = (id: string | null) => {
     setShelf(id);
     setJazz(null);
     setCoke(null);
     setAmbient(null);
+    setVibe(null);
   };
 
   return (
@@ -233,6 +238,22 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
               </div>
             </div>
           )}
+          {shelf === "instrumental" && (
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+              <p className="eyebrow w-24 shrink-0 pt-3">No voice</p>
+              <div className="min-w-0">
+                <div role="group" aria-label="Instrumental mood" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
+                  <Pill active={vibe === null} onClick={() => setVibe(null)}>All instrumental</Pill>
+                  {VIBES.map((v) => (
+                    <Pill key={v.id} active={vibe === v.id} onClick={() => setVibe(vibe === v.id ? null : v.id)}>
+                      {v.label}
+                    </Pill>
+                  ))}
+                </div>
+                <p className="mt-3 text-sm text-muted">{vibeDef ? vibeDef.line : "Jazz, lo-fi, piano, ragas and rain. Nothing but instruments and weather."}</p>
+              </div>
+            </div>
+          )}
           {shelf === "ambient" && (
             <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
               <p className="eyebrow w-24 shrink-0 pt-3">Ambient</p>
@@ -271,7 +292,7 @@ export function MusicFeed({ songs: all, picks }: { songs: Song[]; picks: MoodPic
       {!dq && !shelf && <MoodRows picks={picks} songs={all} only={mood} />}
 
       <div className={`${shelf ? "mt-12" : "mt-20"} mb-2 flex flex-wrap items-end justify-between gap-4`}>
-        <h2 className="font-serif text-3xl text-paper">{shelf === "saved" ? "Saved" : shelf === "jazz" ? jazzDef?.label ?? "All jazz" : shelf === "coke" && cokeDef ? `Coke Studio: ${cokeDef.label}` : shelf === "ambient" && ambientDef ? ambientDef.label : shelfDef ? shelfDef.label : t("music.everything")}</h2>
+        <h2 className="font-serif text-3xl text-paper">{shelf === "saved" ? "Saved" : shelf === "jazz" ? jazzDef?.label ?? "All jazz" : shelf === "coke" && cokeDef ? `Coke Studio: ${cokeDef.label}` : shelf === "ambient" && ambientDef ? ambientDef.label : shelf === "instrumental" && vibeDef ? `Instrumental: ${vibeDef.label}` : shelfDef ? shelfDef.label : t("music.everything")}</h2>
         <div role="tablist" aria-label="Language" className="flex rounded-full border border-line p-0.5 text-sm">
           {([
             ["both", "All"],

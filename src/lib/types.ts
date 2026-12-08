@@ -33,6 +33,16 @@ export type JazzStyle = (typeof JAZZ_STYLES)[number];
 export const AMBIENT_STYLES = ["lofi", "desi", "piano", "space", "rain", "indian"] as const;
 export type AmbientStyle = (typeof AMBIENT_STYLES)[number];
 
+/** Moods for music without a voice. */
+export const VIBES = [
+  { id: "no-rush", label: "No rush", line: "Slow, roomy jazz and keys. Take all the time you like." },
+  { id: "good-day", label: "Good day", line: "Light, bright swing and bossa to start well." },
+  { id: "unwind", label: "Unwind", line: "Warm beats and mellow horns for after work." },
+  { id: "solitude", label: "Solitude", line: "Quiet piano for being alone, kindly." },
+  { id: "settling-down", label: "Settling down", line: "Rain, soft jazz and ambient for the end of the day." },
+] as const;
+export type Vibe = (typeof VIBES)[number]["id"];
+
 export const COKE_STYLES = ["hindi", "bollywood", "pakistani"] as const;
 export type CokeStyle = (typeof COKE_STYLES)[number];
 
@@ -48,6 +58,8 @@ export interface Song {
   views?: number;
   /** For Coke Studio songs: which tradition the session belongs to. */
   cokeStyle?: CokeStyle;
+  /** For instrumentals (no voice): which of the five moods it suits. */
+  vibe?: Vibe;
   /** For ambient: lo-fi beats, Hindi lo-fi, piano and strings, slow ambient, rain and nature, Indian instrumental. */
   ambientStyle?: AmbientStyle;
   /** For jazz: vocal, soul jazz, cool & modal instrumentals, bossa nova, or a cat-jazz night mix. */

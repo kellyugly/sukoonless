@@ -23,6 +23,11 @@ const KIND_WORDS: Record<string, (s: Song) => boolean> = {
   hindi: (s) => s.lang === "hindi",
   english: (s) => s.lang === "english",
   instrumental: (s) => s.lang === "instrumental",
+  norush: (s) => s.vibe === "no-rush",
+  goodday: (s) => s.vibe === "good-day",
+  unwind: (s) => s.vibe === "unwind",
+  solitude: (s) => s.vibe === "solitude",
+  settlingdown: (s) => s.vibe === "settling-down",
   coke: (s) => s.genre === "coke" || !!s.cokeStyle,
   pakistani: (s) => s.cokeStyle === "pakistani",
   bollywood: (s) => s.genre === "film" || s.cokeStyle === "bollywood",
@@ -48,7 +53,15 @@ const KIND_WORDS: Record<string, (s: Song) => boolean> = {
 const FILLER = new Set(["song", "songs", "music", "play", "some", "me", "the", "a", "an", "for", "to", "of", "and", "i", "want", "something", "mix", "studio", "feeling"]);
 
 export function smartSearch(songs: Song[], query: string): Song[] {
-  const plain = query.toLowerCase().replace(/lo[\s-]?fi/g, "lofi").replace(/move on/g, "moveon").trim();
+  const plain = query
+    .toLowerCase()
+    .replace(/lo[\s-]?fi/g, "lofi")
+    .replace(/move on/g, "moveon")
+    .replace(/no[\s-]?rush/g, "norush")
+    .replace(/good[\s-]?day/g, "goodday")
+    .replace(/settl(e|ing)[\s-]?(down|in)/g, "settlingdown")
+    .replace(/(no|without)[\s-]?(voice|vocals?|words|lyrics|singing)|voiceless/g, "instrumental")
+    .trim();
   // Folded for matching names (it respells words, so meanings are looked up on the plain words).
   const raw = foldText(plain);
   if (!raw) return [];

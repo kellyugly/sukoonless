@@ -13,7 +13,7 @@ type Item = { id: string; label: string; hint: string; group: string; run: (r: R
 type Line = { id: string; quote: string; translation?: string; character: string; title: string };
 type Index = { songs: Song[]; lines: Line[] };
 
-const EXAMPLES = ["sad pakistani", "lofi to sleep", "rain", "old hindi", "Atif Aslam"];
+const EXAMPLES = ["no rush", "unwind jazz", "sad pakistani", "lofi to sleep", "Atif Aslam"];
 
 const PAGES: { href: string; label: string; hint: string }[] = [
   { href: "/music/", label: "Music", hint: "Songs by mood, playing on the page" },
@@ -30,6 +30,7 @@ const PAGES: { href: string; label: string; hint: string }[] = [
 ];
 
 const SHELVES: { id: string; label: string }[] = [
+  { id: "instrumental", label: "Instrumental (no voice) shelf" },
   { id: "ambient", label: "Ambient & lo-fi shelf" },
   { id: "coke", label: "Coke Studio shelf" },
   { id: "film", label: "Bollywood shelf" },

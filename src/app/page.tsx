@@ -5,6 +5,7 @@ import { ContinueListening } from "@/components/Lanes";
 import { SiteStats } from "@/components/SiteStats";
 import { SongsForThisHour } from "@/components/SongsForThisHour";
 import { BecauseYouPlayed } from "@/components/BecauseYouPlayed";
+import { InstrumentalMoods } from "@/components/InstrumentalMoods";
 
 export default function HomePage() {
   const songs = getSongs();
@@ -22,6 +23,7 @@ export default function HomePage() {
       <BecauseYouPlayed songs={songs} className="pb-14" />
       <MoodBar />
       <SongsForThisHour songs={songs} className="pt-16" />
+      <InstrumentalMoods songs={songs} className="pt-16" />
       <SiteStats
         stats={[
           { label: "Songs and mixes", value: songs.length, href: "/music/" },

@@ -4942,7 +4942,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
   },
   {
     "id": "round-midnight",
@@ -4960,7 +4961,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "solitude"
   },
   {
     "id": "naima",
@@ -4978,7 +4980,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
   },
   {
     "id": "my-funny-valentine",
@@ -5013,7 +5016,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "unwind"
   },
   {
     "id": "in-a-sentimental-mood",
@@ -5032,7 +5036,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
   },
   {
     "id": "peace-piece",
@@ -5051,7 +5056,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
   },
   {
     "id": "lush-life",
@@ -5103,7 +5109,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "unwind"
   },
   {
     "id": "body-and-soul",
@@ -5120,7 +5127,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "unwind"
   },
   {
     "id": "waltz-for-debby",
@@ -5139,7 +5147,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
   },
   {
     "id": "moanin",
@@ -5156,7 +5165,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "take-five",
@@ -5173,7 +5183,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "good-day"
   },
   {
     "id": "so-what",
@@ -5190,7 +5201,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
   },
   {
     "id": "homeward-bound",
@@ -5415,7 +5427,8 @@
     "youtubeId": "6mfgfJvGfTg",
     "embedOk": true,
     "lang": "instrumental",
-    "genre": "blues"
+    "genre": "blues",
+    "vibe": "solitude"
   },
   {
     "id": "ain-t-no-love-in-the-heart-of-the-city",
@@ -6355,7 +6368,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "unwind"
   },
   {
     "id": "ruby-my-dear",
@@ -6373,7 +6387,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "solitude"
   },
   {
     "id": "it-never-entered-my-mind",
@@ -6408,7 +6423,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
   },
   {
     "id": "my-foolish-heart",
@@ -6425,7 +6441,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "solitude"
   },
   {
     "id": "goodbye-pork-pie-hat",
@@ -6442,7 +6459,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "solitude"
   },
   {
     "id": "mood-indigo",
@@ -6459,7 +6477,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "solitude"
   },
   {
     "id": "solitude",
@@ -6494,7 +6513,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "maiden-voyage",
@@ -6512,7 +6532,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
   },
   {
     "id": "django",
@@ -6529,7 +6550,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "unwind"
   },
   {
     "id": "cast-your-fate-to-the-wind",
@@ -6547,7 +6569,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "cool"
+    "jazzStyle": "cool",
+    "vibe": "good-day"
   },
   {
     "id": "back-to-december",
@@ -8341,7 +8364,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "the-sidewinder",
@@ -8358,7 +8382,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "watermelon-man",
@@ -8375,7 +8400,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "cantaloupe-island",
@@ -8392,7 +8418,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "the-in-crowd",
@@ -8409,7 +8436,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "idle-moments",
@@ -8426,7 +8454,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "no-rush"
   },
   {
     "id": "sugar",
@@ -8443,7 +8472,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "back-at-the-chicken-shack",
@@ -8460,7 +8490,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "work-song",
@@ -8476,7 +8507,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "soul"
+    "jazzStyle": "soul",
+    "vibe": "good-day"
   },
   {
     "id": "the-girl-from-ipanema",
@@ -8527,7 +8559,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "bossa"
+    "jazzStyle": "bossa",
+    "vibe": "good-day"
   },
   {
     "id": "wave",
@@ -8544,7 +8577,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "bossa"
+    "jazzStyle": "bossa",
+    "vibe": "good-day"
   },
   {
     "id": "blue-bossa",
@@ -8561,7 +8595,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "jazz",
-    "jazzStyle": "bossa"
+    "jazzStyle": "bossa",
+    "vibe": "good-day"
   },
   {
     "id": "fly-me-to-the-moon",
@@ -9064,7 +9099,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "unwind"
   },
   {
     "id": "mix-meyusak02wc",
@@ -9084,7 +9120,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "unwind"
   },
   {
     "id": "mix-g4dscvhrxc8",
@@ -9102,7 +9139,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "no-rush"
   },
   {
     "id": "mix-oy2ofdeejmk",
@@ -9122,7 +9160,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-bsui0pnlqfu",
@@ -9140,7 +9179,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "solitude"
   },
   {
     "id": "mix-laxkv4lk3sy",
@@ -9159,7 +9199,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-tg2cnkiucuo",
@@ -9179,7 +9220,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-o-9-o5m9lxm",
@@ -9197,7 +9239,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-8em7btm7-xq",
@@ -9217,7 +9260,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-iwunnm-vuzy",
@@ -9235,7 +9279,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-mkypqsowvr0",
@@ -9255,7 +9300,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "unwind"
   },
   {
     "id": "mix-vluzb4k68i0",
@@ -9274,7 +9320,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "unwind"
   },
   {
     "id": "mix-paqxugxoxge",
@@ -9293,7 +9340,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-c0-ejqqcrwi",
@@ -9312,7 +9360,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "unwind"
   },
   {
     "id": "mix-xc0a7d2x3be",
@@ -9331,7 +9380,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-7vy0h3erria",
@@ -9349,7 +9399,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "no-rush"
   },
   {
     "id": "mix-bytxpfj44uo",
@@ -9367,7 +9418,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "no-rush"
   },
   {
     "id": "mix-599pb-6w2gy",
@@ -9385,7 +9437,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "unwind"
   },
   {
     "id": "mix-rcuynq15mac",
@@ -9403,7 +9456,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-n4x22ti5rpc",
@@ -9421,7 +9475,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-numn0anegum",
@@ -9439,7 +9494,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "settling-down"
   },
   {
     "id": "mix-jfpdaur794a",
@@ -9457,7 +9513,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "catjazz",
-    "jazzStyle": "catjazz"
+    "jazzStyle": "catjazz",
+    "vibe": "solitude"
   },
   {
     "id": "hivde-ro-haar",
@@ -12691,7 +12748,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "no-rush"
   },
   {
     "id": "1-a-m-study-session",
@@ -12708,7 +12766,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
   },
   {
     "id": "best-of-lofi-hip-hop",
@@ -12725,7 +12784,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "unwind"
   },
   {
     "id": "bedtime-lofi",
@@ -12742,7 +12802,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "settling-down"
   },
   {
     "id": "beats-to-chill-to",
@@ -12759,7 +12820,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "unwind"
   },
   {
     "id": "blue-monday",
@@ -12776,7 +12838,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
   },
   {
     "id": "chillhop-essentials-winter",
@@ -12793,7 +12856,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "settling-down"
   },
   {
     "id": "chillhop-essentials-summer",
@@ -12810,7 +12874,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
   },
   {
     "id": "alone-with-my-thoughts",
@@ -12827,7 +12892,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
   },
   {
     "id": "things-will-never-be-the-same",
@@ -12844,7 +12910,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
   },
   {
     "id": "chill-study-beats-4",
@@ -12861,7 +12928,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
   },
   {
     "id": "rain-and-sadness",
@@ -12878,7 +12946,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "lofi"
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
   },
   {
     "id": "sleep-lofi-hits",
@@ -12997,7 +13066,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "unwind"
   },
   {
     "id": "experience",
@@ -13014,7 +13084,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "good-day"
   },
   {
     "id": "river-flows-in-you",
@@ -13031,7 +13102,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "no-rush"
   },
   {
     "id": "kiss-the-rain",
@@ -13048,7 +13120,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "solitude"
   },
   {
     "id": "on-the-nature-of-daylight",
@@ -13065,7 +13138,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "solitude"
   },
   {
     "id": "says",
@@ -13082,7 +13156,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "unwind"
   },
   {
     "id": "saman",
@@ -13099,7 +13174,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "settling-down"
   },
   {
     "id": "near-light",
@@ -13116,7 +13192,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "solitude"
   },
   {
     "id": "summer",
@@ -13133,7 +13210,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "good-day"
   },
   {
     "id": "i-giorni",
@@ -13150,7 +13228,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "no-rush"
   },
   {
     "id": "clair-de-lune",
@@ -13167,7 +13246,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "settling-down"
   },
   {
     "id": "gymnop-die-no-1",
@@ -13184,7 +13264,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "piano"
+    "ambientStyle": "piano",
+    "vibe": "settling-down"
   },
   {
     "id": "weightless",
@@ -13201,7 +13282,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "space"
+    "ambientStyle": "space",
+    "vibe": "settling-down"
   },
   {
     "id": "1-1",
@@ -13218,7 +13300,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "space"
+    "ambientStyle": "space",
+    "vibe": "settling-down"
   },
   {
     "id": "an-ending-ascent",
@@ -13235,7 +13318,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "space"
+    "ambientStyle": "space",
+    "vibe": "settling-down"
   },
   {
     "id": "avril-14th",
@@ -13252,7 +13336,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "space"
+    "ambientStyle": "space",
+    "vibe": "solitude"
   },
   {
     "id": "19-stone-in-focus",
@@ -13269,7 +13354,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "space"
+    "ambientStyle": "space",
+    "vibe": "solitude"
   },
   {
     "id": "dayvan-cowboy",
@@ -13286,7 +13372,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "space"
+    "ambientStyle": "space",
+    "vibe": "good-day"
   },
   {
     "id": "awake",
@@ -13303,7 +13390,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "space"
+    "ambientStyle": "space",
+    "vibe": "good-day"
   },
   {
     "id": "your-hand-in-mine",
@@ -13320,7 +13408,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "space"
+    "ambientStyle": "space",
+    "vibe": "unwind"
   },
   {
     "id": "gentle-night-rain",
@@ -13337,7 +13426,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "rain"
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
   },
   {
     "id": "piano-and-rain",
@@ -13354,7 +13444,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "rain"
+    "ambientStyle": "rain",
+    "vibe": "unwind"
   },
   {
     "id": "you-and-me",
@@ -13371,7 +13462,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "rain"
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
   },
   {
     "id": "rainstorm",
@@ -13388,7 +13480,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "rain"
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
   },
   {
     "id": "cabin-rain-and-fireplace",
@@ -13405,7 +13498,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "rain"
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
   },
   {
     "id": "forest-birdsong",
@@ -13422,7 +13516,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "rain"
+    "ambientStyle": "rain",
+    "vibe": "good-day"
   },
   {
     "id": "ocean-waves-for-sleep",
@@ -13439,7 +13534,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "rain"
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
   },
   {
     "id": "peaceful-flute",
@@ -13456,7 +13552,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "good-day"
   },
   {
     "id": "best-of-bansuri",
@@ -13473,7 +13570,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "no-rush"
   },
   {
     "id": "midnight-stillness",
@@ -13490,7 +13588,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "settling-down"
   },
   {
     "id": "santoor-for-calm",
@@ -13507,7 +13606,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "unwind"
   },
   {
     "id": "raga-basant-peace",
@@ -13524,7 +13624,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "good-day"
   },
   {
     "id": "evening-meditation",
@@ -13541,7 +13642,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "unwind"
   },
   {
     "id": "early-evening-ragas",
@@ -13558,7 +13660,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "unwind"
   },
   {
     "id": "raag-bhairavi",
@@ -13575,7 +13678,8 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "solitude"
   },
   {
     "id": "lasya",
@@ -13592,6 +13696,637 @@
     "embedOk": true,
     "lang": "instrumental",
     "genre": "ambient",
-    "ambientStyle": "indian"
+    "ambientStyle": "indian",
+    "vibe": "good-day"
+  },
+  {
+    "id": "midnight-blue",
+    "title": "Midnight Blue",
+    "artist": "Kenny Burrell",
+    "album": "Midnight Blue",
+    "year": 1963,
+    "moods": [
+      "sukoon",
+      "3am-blues"
+    ],
+    "whyItHits": "A guitar that takes its time. Blue, warm and unhurried.",
+    "youtubeId": "F5xhrGqTeos",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "no-rush",
+    "jazzStyle": "soul"
+  },
+  {
+    "id": "poinciana",
+    "title": "Poinciana",
+    "artist": "Ahmad Jamal",
+    "album": "At the Pershing",
+    "year": 1958,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "A piano that leaves big, lovely gaps.",
+    "youtubeId": "Z0e2G32f3IU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "no-rush",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "jazz-for-slow-hours",
+    "title": "Jazz for Slow Hours",
+    "artist": "Cafe Music BGM",
+    "album": "Long mix",
+    "year": 2016,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Hours of easy café jazz that never pushes.",
+    "youtubeId": "o26qoCYLdS8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "no-rush",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "coffee-shop-piano-and-guitar",
+    "title": "Coffee Shop Piano and Guitar",
+    "artist": "Cafe Music BGM",
+    "album": "Long mix",
+    "year": 2019,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Piano and guitar for working at your own pace.",
+    "youtubeId": "BywDOO99Ia0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "no-rush",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "bumpin-on-sunset",
+    "title": "Bumpin' on Sunset",
+    "artist": "Wes Montgomery",
+    "album": "Tequila",
+    "year": 1966,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "A slow drive with the windows down.",
+    "youtubeId": "s0lCzYLFT4U",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "no-rush",
+    "jazzStyle": "soul"
+  },
+  {
+    "id": "linus-and-lucy",
+    "title": "Linus and Lucy",
+    "artist": "Vince Guaraldi Trio",
+    "album": "A Charlie Brown Christmas",
+    "year": 1964,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Impossible to hear without smiling a little.",
+    "youtubeId": "x6zypc_LhnM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "good-day",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "soul-sauce",
+    "title": "Soul Sauce",
+    "artist": "Cal Tjader",
+    "album": "Soul Sauce",
+    "year": 1964,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Vibraphone and a Latin swing for a bright kitchen.",
+    "youtubeId": "NZPJI2xGwkM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "good-day",
+    "jazzStyle": "soul"
+  },
+  {
+    "id": "slow-mornings",
+    "title": "Slow Mornings",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Jazzy beats for the first cup.",
+    "youtubeId": "d0MeskbA0ec",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "good-day",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "morning-at-an-italian-caf",
+    "title": "Morning at an Italian Café",
+    "artist": "Cat Coffee",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Sunny café jazz to start the day gently.",
+    "youtubeId": "9jVykkV6tvQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "good-day",
+    "jazzStyle": "bossa"
+  },
+  {
+    "id": "positive-morning-jazz",
+    "title": "Positive Morning Jazz",
+    "artist": "Lounge Music",
+    "album": "Long mix",
+    "year": 2020,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Cheerful without being loud about it.",
+    "youtubeId": "8cN7LWGO-gE",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "good-day",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "and-it-s-monday-again",
+    "title": "And It's Monday Again",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "burnt-out",
+      "sukoon"
+    ],
+    "whyItHits": "Mellow boom-bap to get you through the start.",
+    "youtubeId": "O_stmaXMIiI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "good-day",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "aruarian-dance",
+    "title": "Aruarian Dance",
+    "artist": "Nujabes",
+    "album": "Samurai Champloo",
+    "year": 2004,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A guitar loop you could stay inside all evening.",
+    "youtubeId": "qYcoJpqCha4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "unwind",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "round-midnight-guitar",
+    "title": "'Round Midnight (Guitar)",
+    "artist": "Wes Montgomery Trio",
+    "album": "The Wes Montgomery Trio",
+    "year": 1959,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "The midnight standard, played soft on guitar.",
+    "youtubeId": "PvnP5CiRvZI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "unwind",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "afternoon-jazz",
+    "title": "Afternoon Jazz",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Half an hour of jazz lofi to loosen your shoulders.",
+    "youtubeId": "-R0UYHS8A_A",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "unwind",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "jazz-lofi-three-hours",
+    "title": "Jazz Lofi, Three Hours",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2026,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Sax and keys over lazy drums.",
+    "youtubeId": "CBSlu_VMS9U",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "unwind",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "chillhop-at-the-diner",
+    "title": "Chillhop at the Diner",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2026,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A late booth, a warm drink, nowhere to be.",
+    "youtubeId": "Liv0MXUPiqo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "unwind",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "warm-summer-nights",
+    "title": "Warm Summer Nights",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2017,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Instrumental beats for sitting outside after dark.",
+    "youtubeId": "98MQOJWdEME",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "unwind",
+    "ambientStyle": "lofi"
+  },
+  {
+    "id": "early-summer",
+    "title": "Early Summer",
+    "artist": "Ryo Fukui",
+    "album": "Scenery",
+    "year": 1976,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Japanese piano jazz that keeps opening up.",
+    "youtubeId": "F5EFsUU7RRA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "unwind",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "caf-saxophone",
+    "title": "Café Saxophone",
+    "artist": "Dr.SaxLove",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "lonely"
+    ],
+    "whyItHits": "A smooth sax for the end of a long day.",
+    "youtubeId": "U3n31M81RpE",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "unwind",
+    "jazzStyle": "soul"
+  },
+  {
+    "id": "solitude-instrumental",
+    "title": "Solitude",
+    "artist": "Duke Ellington",
+    "album": "Single",
+    "year": 1934,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "Ellington wrote it for exactly this.",
+    "youtubeId": "nV3A5FjFjeg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "solitude",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "danny-boy",
+    "title": "Danny Boy",
+    "artist": "Bill Evans",
+    "album": "Time Remembered",
+    "year": 1962,
+    "moods": [
+      "lonely",
+      "grief"
+    ],
+    "whyItHits": "An old tune, alone at the piano.",
+    "youtubeId": "Ze31_ezzJdU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "solitude",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "merry-christmas-mr-lawrence",
+    "title": "Merry Christmas, Mr. Lawrence",
+    "artist": "Ryuichi Sakamoto",
+    "album": "Soundtrack",
+    "year": 1983,
+    "moods": [
+      "nostalgia",
+      "grief"
+    ],
+    "whyItHits": "A melody that sits quietly beside you.",
+    "youtubeId": "LGs_vGt0MY8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "solitude",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "my-song",
+    "title": "My Song",
+    "artist": "Keith Jarrett",
+    "album": "My Song",
+    "year": 1978,
+    "moods": [
+      "nostalgia",
+      "lonely"
+    ],
+    "whyItHits": "Open, tender and a little far away.",
+    "youtubeId": "IMLoCIzwg4g",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "solitude",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "ambre",
+    "title": "Ambre",
+    "artist": "Nils Frahm",
+    "album": "Wintermusik",
+    "year": 2009,
+    "moods": [
+      "lonely",
+      "sukoon"
+    ],
+    "whyItHits": "Small piano in a still room.",
+    "youtubeId": "GFbkF_fsW24",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "solitude",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "gnossienne-no-1",
+    "title": "Gnossienne No. 1",
+    "artist": "Erik Satie · Lang Lang",
+    "album": "Gnossiennes",
+    "year": 1890,
+    "moods": [
+      "quiet-ache",
+      "lonely"
+    ],
+    "whyItHits": "Strange, slow and perfectly alone.",
+    "youtubeId": "JA2k4sVgn6s",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "solitude",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "glass",
+    "title": "Glass",
+    "artist": "Hania Rani",
+    "album": "Esja",
+    "year": 2019,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "A circling piano for thinking things through.",
+    "youtubeId": "mneDuKb3BT8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "solitude",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "eden",
+    "title": "Eden",
+    "artist": "Hania Rani",
+    "album": "Esja",
+    "year": 2019,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "Bright and private, like early light.",
+    "youtubeId": "9R1vOdO0Gwk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "solitude",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "blissful-solitude",
+    "title": "Blissful Solitude",
+    "artist": "Fluidified",
+    "album": "Long mix",
+    "year": 2015,
+    "moods": [
+      "lonely",
+      "sukoon"
+    ],
+    "whyItHits": "An hour where being by yourself feels good.",
+    "youtubeId": "dTW2MxfqVLI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "solitude",
+    "ambientStyle": "space"
+  },
+  {
+    "id": "dream-3",
+    "title": "Dream 3",
+    "artist": "Max Richter",
+    "album": "Sleep",
+    "year": 2015,
+    "moods": [
+      "3am-blues",
+      "grief"
+    ],
+    "whyItHits": "Written to be fallen asleep to.",
+    "youtubeId": "AwpWZVG5SsQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "settling-down",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "20-17",
+    "title": "20:17",
+    "artist": "Ólafur Arnalds, Nils Frahm",
+    "album": "Trance Frendz",
+    "year": 2016,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Two pianos winding the day down.",
+    "youtubeId": "40ySIE_s6ps",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "settling-down",
+    "ambientStyle": "piano"
+  },
+  {
+    "id": "spiritual",
+    "title": "Spiritual",
+    "artist": "Pat Metheny, Charlie Haden",
+    "album": "Beyond the Missouri Sky",
+    "year": 1997,
+    "moods": [
+      "grief",
+      "sukoon"
+    ],
+    "whyItHits": "Guitar and bass, as gentle as it gets.",
+    "youtubeId": "Gh0G2uu_xSQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "settling-down",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "sleep-jazz",
+    "title": "Sleep Jazz",
+    "artist": "Cafe Music BGM",
+    "album": "Long mix",
+    "year": 2019,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Soft jazz to lower the lights with.",
+    "youtubeId": "BjuNUDV7PO4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "settling-down",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "sleep-jazz-eight-hours",
+    "title": "Sleep Jazz, Eight Hours",
+    "artist": "Cafe Music BGM",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "All night, quietly.",
+    "youtubeId": "1Qc9n75ZGts",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "settling-down",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "late-night-piano-jazz",
+    "title": "Late Night Piano Jazz",
+    "artist": "Relaxing Jazz BGM",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "A dim, slow piano for settling in.",
+    "youtubeId": "rk9tD6q2rlY",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "vibe": "settling-down",
+    "jazzStyle": "cool"
+  },
+  {
+    "id": "perfect-days",
+    "title": "Perfect Days",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2026,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Calm beats and ambient piano to close the day.",
+    "youtubeId": "NIcT1EAllBQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "vibe": "settling-down",
+    "ambientStyle": "lofi"
   }
 ]
