@@ -619,23 +619,23 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
                   <path d="M18 4v16M4 5l11 7-11 7z" />
                 </IconBtn>
               </span>
+              {current && !full && queue.length > 1 && (
+                <button
+                  type="button"
+                  onClick={() => setUpNext((o) => !o)}
+                  aria-haspopup="dialog"
+                  aria-expanded={upNext}
+                  aria-label="Show up next"
+                  title="Up next"
+                  className={`flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full transition-colors hover:bg-white/5 ${upNext ? "text-amber" : "text-muted hover:text-paper"}`}
+                >
+                  <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
+                    <path d="M4 7h11M4 12h11M4 17h7M18 14v7M18 14l3 2" />
+                  </svg>
+                </button>
+              )}
             </div>
 
-            {current && !full && queue.length > 1 && (
-              <button
-                type="button"
-                onClick={() => setUpNext((o) => !o)}
-                aria-haspopup="dialog"
-                aria-expanded={upNext}
-                aria-label="Show up next"
-                title="Up next"
-                className={`flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full transition-colors hover:bg-white/5 max-sm:absolute max-sm:top-10 max-sm:right-2 ${upNext ? "text-amber" : "text-muted hover:text-paper"}`}
-              >
-                <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
-                  <path d="M4 7h11M4 12h11M4 17h7M18 14v7M18 14l3 2" />
-                </svg>
-              </button>
-            )}
             {tv && current && (
               <button type="button" onClick={full ? closeTv : openTv} className="btn-ghost shrink-0 whitespace-nowrap">
                 {full ? "Browse more songs" : "Full screen"}
