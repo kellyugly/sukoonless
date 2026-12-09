@@ -711,7 +711,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               </button>
             )}
             {current && (
-              <button type="button" onClick={full ? closeTv : openTv} aria-label={full ? "Minimise" : "Open full screen player"} className={tv ? "btn-ghost shrink-0 whitespace-nowrap" : "flex h-9 shrink-0 cursor-pointer items-center justify-center rounded-full px-2 text-muted hover:bg-white/5 hover:text-paper"}>
+              <button type="button" onClick={full ? closeTv : openTv} aria-label={full ? "Minimise" : "Open full screen player"} className={`tv-min ${tv ? "btn-ghost shrink-0 whitespace-nowrap" : "flex h-9 shrink-0 cursor-pointer items-center justify-center rounded-full px-2 text-muted hover:bg-white/5 hover:text-paper"}`}>
                 {tv ? (full ? "Browse more songs" : "Full screen") : full ? "Minimise ▾" : <span aria-hidden>⤢</span>}
               </button>
             )}

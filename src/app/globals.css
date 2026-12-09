@@ -674,7 +674,7 @@ html.tv .tv-row {
   text-align: center;
 }
 .tv-full .tv-video {
-  width: min(78vw, 102vh);
+  width: min(78vw, 80vh);
   height: auto;
   aspect-ratio: 16 / 9;
   border-radius: 1rem;
@@ -799,4 +799,21 @@ html.tv [data-tabbar] {
   html:not(.tv) .above-tabs.tv-full {
     bottom: 0;
   }
+}
+
+/* full-screen player: always reachable, even in a short window */
+.tv-full {
+  overflow-y: auto;
+}
+.tv-full .tv-row {
+  gap: 1.5vh;
+  padding-top: 3.5rem;
+}
+.tv-full .tv-min {
+  position: fixed;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 5;
+  background: #16171b;
+  border: 1px solid var(--color-line);
 }
