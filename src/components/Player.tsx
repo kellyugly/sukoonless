@@ -388,8 +388,24 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     return () => window.clearInterval(t);
   }, [status]);
 
+  // A song played on its own gets company: similar songs line up after it, so Next, Previous and Shuffle work.
+  const extendRelated = useCallback(async (song: Song) => {
+    try {
+      const res = await fetch("/search.json");
+      const all: Song[] = (await res.json()).songs;
+      const score = (s: Song) => (s.artist === song.artist ? 5 : 0) + (s.cokeStyle && s.cokeStyle === song.cokeStyle ? 3 : 0) + (s.genre === song.genre ? 2 : 0) + s.moods.filter((m) => song.moods.includes(m)).length;
+      const more = shuffle(all.filter((s) => s.id !== song.id && s.youtubeId && s.embedOk && s.lang === song.lang))
+        .sort((a, b) => score(b) - score(a))
+        .slice(0, 25);
+      setQueue((q) => (q.length === 1 && q[0].id === song.id ? [q[0], ...shuffle(more)] : q));
+    } catch {
+      /* offline: it plays on its own */
+    }
+  }, []);
+
   const play = useCallback((song: Song, list?: Song[]) => {
     const q = list && list.length ? list : [song];
+    if (q.length === 1) void extendRelated(song);
     const i = Math.max(0, q.findIndex((s) => s.id === song.id));
     setQueue(q);
     setIndex(i);
@@ -399,7 +415,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       playerRef.current.seekTo(0, true);
       playerRef.current.playVideo();
     }
-  }, [openTv]);
+  }, [openTv, extendRelated]);
 
   const playAll = useCallback(
     (songs: Song[], opts?: { shuffle?: boolean }) => {
