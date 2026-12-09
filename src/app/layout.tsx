@@ -8,6 +8,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { PlayerProvider } from "@/components/Player";
 import { PlaylistsProvider } from "@/components/Playlists";
 import { PlaylistDialog } from "@/components/PlaylistDialog";
+import { AmbienceMixer } from "@/components/AmbienceMixer";
 import { Analytics } from "@vercel/analytics/next";
 import { PrefsProvider } from "@/components/Prefs";
 import { CalicoStroll } from "@/components/CalicoStroll";
@@ -82,6 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <TabBar />
               <Shortcuts />
               <PlaylistDialog />
+              <AmbienceMixer />
             </PlayerProvider>
             </PlaylistsProvider>
           </MoodProvider>

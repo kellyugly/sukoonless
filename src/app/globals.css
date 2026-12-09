@@ -660,12 +660,12 @@ html.tv .tv-row {
   padding: 0.5rem 4vw;
 }
 /* full-screen Now Playing: the same elements, laid out large */
-html.tv .tv-full .tv-panel {
+.tv-full .tv-panel {
   height: 100%;
   border: 0;
   background: #0b0c0f;
 }
-html.tv .tv-full .tv-row {
+.tv-full .tv-row {
   height: 100%;
   flex-direction: column;
   justify-content: center;
@@ -673,30 +673,30 @@ html.tv .tv-full .tv-row {
   padding: 4vh 4vw;
   text-align: center;
 }
-html.tv .tv-full .tv-video {
+.tv-full .tv-video {
   width: min(78vw, 102vh);
   height: auto;
   aspect-ratio: 16 / 9;
   border-radius: 1rem;
 }
-html.tv .tv-full .tv-info {
+.tv-full .tv-info {
   flex: none;
   width: 100%;
 }
-html.tv .tv-full .tv-info p {
+.tv-full .tv-info p {
   justify-content: center;
 }
-html.tv .tv-full .tv-title {
+.tv-full .tv-title {
   font-size: 5.5vh;
   line-height: 1.2;
 }
-html.tv .tv-full .tv-artist {
+.tv-full .tv-artist {
   font-size: 3vh;
 }
-html.tv .tv-full .tv-controls {
+.tv-full .tv-controls {
   gap: 1.5rem;
 }
-html.tv .tv-full .tv-controls button {
+.tv-full .tv-controls button {
   transform: scale(1.2);
 }
 /* shorter song cards, so a whole row fits on the screen */
@@ -742,4 +742,61 @@ input[role="combobox"]:focus-visible {
 }
 html.tv [data-tabbar] {
   display: none;
+}
+
+/* ---------------------------------------------------- Seek bar and full-screen player */
+.seek {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  --fill: 0%;
+}
+.seek::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, var(--color-amber) var(--fill), var(--color-line) var(--fill));
+}
+.seek::-moz-range-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: var(--color-line);
+}
+.seek::-moz-range-progress {
+  height: 3px;
+  background: var(--color-amber);
+}
+.seek::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5.5px;
+  border-radius: 9999px;
+  background: var(--color-amber);
+  border: 0;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.seek:hover::-webkit-slider-thumb,
+.seek:focus-visible::-webkit-slider-thumb,
+.tv-full .seek::-webkit-slider-thumb {
+  opacity: 1;
+}
+.seek::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--color-amber);
+  border: 0;
+}
+.tv-full .seek-top {
+  display: none;
+}
+@media (max-width: 39.99rem) {
+  .tv-full .tv-video {
+    width: 92vw;
+  }
+  html:not(.tv) .above-tabs.tv-full {
+    bottom: 0;
+  }
 }

@@ -11,6 +11,7 @@ import type { Song } from "@/lib/types";
 import { shuffle, ytThumb, ytWatch } from "@/lib/media";
 import { isTv, useTv } from "@/lib/tv";
 import { AddButton } from "./Playlists";
+import { openAmbience } from "./AmbienceMixer";
 import { UpNext } from "./UpNext";
 import { Vinyl } from "./Cat";
 import { LofiScene } from "./LofiScene";
@@ -109,13 +110,19 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [blocked, setBlocked] = useState<Set<string>>(new Set());
   const [progress, setProgress] = useState(0);
   const [minimised, setMinimised] = useState(false);
-  // TV only: the full-screen "Now Playing" view.
+  // Where we are in the song, for the seek bar and the time.
+  const [clock, setClock] = useState({ t: 0, d: 0 });
+  // After the last song: start over ("all"), repeat this song ("one"), or stop ("off").
+  const [repeat, setRepeat] = useState<"all" | "one" | "off">("all");
+  const repeatRef = useRef(repeat);
+  repeatRef.current = repeat;
+  // The full-screen "Now Playing" view: it opens by itself on a TV, and with a tap elsewhere.
   const tv = useTv();
   const [tvOpen, setTvOpen] = useState(false);
   const tvOpenRef = useRef(false);
   tvOpenRef.current = tvOpen;
   const openTv = useCallback(() => {
-    if (!isTv() || tvOpenRef.current) return;
+    if (tvOpenRef.current) return;
     tvOpenRef.current = true;
     // One history step, so the remote's Back button closes this view instead of leaving the page.
     window.history.pushState({ sukoonTv: true }, "");
@@ -247,6 +254,8 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     if (pause) {
       p?.pauseVideo();
       sleptNow();
+      // the background sounds fade out with the music
+      window.dispatchEvent(new Event("sukoon:sleep-ended"));
     }
     window.setTimeout(() => p?.setVolume(100), pause ? 600 : 0);
     setSleep(null);
@@ -334,7 +343,13 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
                 setStatus("paused");
                 setSleep(null);
                 sleptNowRef.current();
+                window.dispatchEvent(new Event("sukoon:sleep-ended"));
                 window.setTimeout(() => playerRef.current?.setVolume(100), 600);
+              } else if (repeatRef.current === "one") {
+                playerRef.current?.seekTo(0, true);
+                playerRef.current?.playVideo();
+              } else if (repeatRef.current === "off" && stateRef.current.index >= stateRef.current.queue.length - 1) {
+                setStatus("paused");
               } else advance(1);
             }
           },
@@ -364,6 +379,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       const d = p.getDuration?.() || 0;
       const at = p.getCurrentTime();
       setProgress(d ? (at / d) * 100 : 0);
+      setClock({ t: at, d });
       // Remember the song and the spot, for "pick up where you left off".
       const { queue: q, index: i } = stateRef.current;
       const song = q[i];
@@ -378,7 +394,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     setQueue(q);
     setIndex(i);
     setMinimised(false);
-    openTv();
+    if (isTv()) openTv();
     if (stateRef.current.queue[stateRef.current.index]?.id === song.id && playerRef.current && readyRef.current) {
       playerRef.current.seekTo(0, true);
       playerRef.current.playVideo();
@@ -454,6 +470,19 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     setQueue(rest.map((s) => (s.id === now?.id ? now : s)));
     setIndex(at);
   };
+  const seek = (seconds: number) => {
+    const d = clock.d || playerRef.current?.getDuration?.() || 0;
+    const to = Math.max(0, Math.min(seconds, d || seconds));
+    playerRef.current?.seekTo(to, true);
+    setClock({ t: to, d });
+    setProgress(d ? (to / d) * 100 : 0);
+  };
+  // Mix up what comes next; the song playing stays put.
+  const shuffleUpNext = () => {
+    const { queue: q, index: i } = stateRef.current;
+    const head = q.slice(0, i + 1);
+    setQueue([...head, ...shuffle(q.slice(i + 1))]);
+  };
   const removeAt = (n: number) => {
     const { index: i } = stateRef.current;
     if (n === i) return;
@@ -496,7 +525,23 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   };
   const shown = current ?? waiting?.song ?? null;
   const visible = !!shown;
-  const full = tv && tvOpen && !!current;
+  const full = tvOpen && !!current;
+  const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  const seekBar = (cls: string) => (
+    <input
+      type="range"
+      min={0}
+      max={Math.max(1, Math.floor(clock.d))}
+      step={1}
+      value={Math.min(Math.floor(clock.t), Math.max(1, Math.floor(clock.d)))}
+      onChange={(e) => seek(Number(e.target.value))}
+      disabled={!current || !clock.d}
+      aria-label="Seek"
+      aria-valuetext={`${mmss(clock.t)} of ${mmss(clock.d)}`}
+      className={`seek cursor-pointer ${cls}`}
+      style={{ ["--fill" as string]: `${progress}%` }}
+    />
+  );
   const OFFLINE = "No internet right now. The songs will wait; the lines and reads are still here.";
   const bedsideBtn = !waiting && current ? <BedsideButton onClick={() => setBedside(true)} /> : null;
   const sleepLabel =
@@ -520,8 +565,10 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         className={`above-tabs fixed inset-x-0 bottom-0 z-50 ${full ? "tv-full top-0" : `transition-transform duration-500 ${visible ? "translate-y-0" : "translate-y-[110%]"}`}`}
       >
         <div className="tv-panel relative border-t border-line bg-night-2/95 shadow-[0_-20px_60px_-20px_#000] backdrop-blur-lg">
-          {upNext && current && !full && (
+          {upNext && current && (
             <UpNext
+              inside={full}
+              onShuffle={shuffleUpNext}
               queue={queue}
               index={index}
               onJump={(n) => setIndex(n)}
@@ -530,9 +577,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
             />
           )}
           {/* progress */}
-          <div className="absolute inset-x-0 top-0 h-[2px] bg-line/60">
-            <div className="h-full bg-gradient-to-r from-dusk to-amber transition-[width] duration-1000" style={{ width: `${progress}%` }} />
-          </div>
+          <div className="seek-top absolute inset-x-0 -top-2 h-4">{seekBar("absolute inset-0 h-4 w-full")}</div>
 
           <div className="tv-row mx-auto flex max-w-page items-center gap-3 px-3 py-3 max-sm:flex-wrap max-sm:gap-y-2 sm:gap-5 sm:px-5">
             {/* the YouTube video itself (kept visible, as YouTube requires) */}
@@ -554,6 +599,13 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               )}
             </div>
 
+            {full && (
+              <div className="order-last flex w-full max-w-xl items-center gap-3 text-xs text-muted tabular-nums sm:order-none">
+                <span className="w-10 text-right">{mmss(clock.t)}</span>
+                {seekBar("h-6 min-w-0 flex-1")}
+                <span className="w-10">{mmss(clock.d)}</span>
+              </div>
+            )}
             <div className="tv-info min-w-0 flex-1">
               {offline ? (
                 <p className="text-xs leading-snug text-amber" role="status">
@@ -636,9 +688,31 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               )}
             </div>
 
-            {tv && current && (
-              <button type="button" onClick={full ? closeTv : openTv} className="btn-ghost shrink-0 whitespace-nowrap">
-                {full ? "Browse more songs" : "Full screen"}
+            {full && (
+              <div className="flex items-center gap-1">
+                <button
+                  type="button"
+                  onClick={() => setRepeat((r) => (r === "all" ? "one" : r === "one" ? "off" : "all"))}
+                  aria-label={`Repeat: ${repeat === "all" ? "all songs" : repeat === "one" ? "this song" : "off"}. Press to change`}
+                  className={`flex h-10 cursor-pointer items-center gap-1 rounded-full px-3 text-xs hover:bg-white/5 ${repeat === "off" ? "text-muted" : "text-amber"}`}
+                >
+                  Repeat {repeat === "all" ? "all" : repeat === "one" ? "one" : "off"}
+                </button>
+                <button type="button" onClick={shuffleUpNext} className="h-10 cursor-pointer rounded-full px-3 text-xs text-muted hover:bg-white/5 hover:text-paper">
+                  Shuffle next
+                </button>
+              </div>
+            )}
+            {current && (
+              <button type="button" onClick={openAmbience} aria-label="Background sounds: rain, waves, wind, fire" title="Background sounds" className="flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full text-muted hover:bg-white/5 hover:text-paper">
+                <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
+                  <path d="M7 15a4 4 0 0 1 0-8 5 5 0 0 1 9.6 1A3.5 3.5 0 0 1 17 15zM8 18v2M12 18v3M16 18v2" />
+                </svg>
+              </button>
+            )}
+            {current && (
+              <button type="button" onClick={full ? closeTv : openTv} aria-label={full ? "Minimise" : "Open full screen player"} className={tv ? "btn-ghost shrink-0 whitespace-nowrap" : "flex h-9 shrink-0 cursor-pointer items-center justify-center rounded-full px-2 text-muted hover:bg-white/5 hover:text-paper"}>
+                {tv ? (full ? "Browse more songs" : "Full screen") : full ? "Minimise ▾" : <span aria-hidden>⤢</span>}
               </button>
             )}
             {tv && !full && (

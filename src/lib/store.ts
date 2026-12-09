@@ -26,4 +26,5 @@ export const KEYS = {
   resume: "sukoonless.resume",
   hourSets: "sukoonless.hourSets",
   playlists: "sukoonless.playlists",
+  ambience: "sukoonless.ambience",
 } as const;

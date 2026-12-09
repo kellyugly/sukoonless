@@ -11,6 +11,7 @@ import { SukoonMark } from "./Welcome";
 import { ShareButton } from "./Share";
 import { openPalette } from "./CommandPalette";
 import { usePlaylists } from "./Playlists";
+import { openAmbience } from "./AmbienceMixer";
 import type { Lang } from "@/lib/i18n";
 
 const NAV = [
@@ -81,6 +82,10 @@ function DisplayMenu() {
               </button>
             ))}
           </div>
+          <button type="button" onClick={() => { setOpen(false); openAmbience(); }} className="mt-4 flex w-full cursor-pointer items-center justify-between rounded-xl border border-line px-3 py-2 text-left text-sm text-paper hover:border-amber/60">
+            <span>Background sounds</span>
+            <span className="text-xs text-muted">rain, waves, fire</span>
+          </button>
           <Toggle label="Bigger text" on={bigText} onClick={() => setBigText(!bigText)} />
           <Toggle label="Lights low (3 AM mode)" on={night} onClick={() => setNight(!night)} />
           <div className="mt-4 border-t border-line pt-3">

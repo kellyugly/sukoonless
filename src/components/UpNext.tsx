@@ -6,7 +6,7 @@ import type { Song } from "@/lib/types";
 import { NAME_MAX, usePlaylists } from "./Playlists";
 
 /** What is playing and what comes after it. Jump, drop a song, or keep the lot as a playlist. */
-export function UpNext({ queue, index, onJump, onRemove, onClose }: { queue: Song[]; index: number; onJump: (i: number) => void; onRemove: (i: number) => void; onClose: () => void }) {
+export function UpNext({ queue, index, onJump, onRemove, onClose, onShuffle, inside = false }: { queue: Song[]; index: number; onJump: (i: number) => void; onRemove: (i: number) => void; onClose: () => void; onShuffle: () => void; inside?: boolean }) {
   const { create, setNotice } = usePlaylists();
   const [name, setName] = useState("");
   const [note, setNote] = useState("");
@@ -21,11 +21,14 @@ export function UpNext({ queue, index, onJump, onRemove, onClose }: { queue: Son
   }, [onClose]);
 
   return (
-    <div role="dialog" aria-label="Up next" className="absolute right-2 bottom-full mb-2 flex max-h-[min(60vh,32rem)] w-[min(24rem,calc(100vw-1rem))] animate-fade-in flex-col rounded-2xl border border-line bg-night-2 p-3 shadow-[0_30px_80px_-20px_#000]">
+    <div role="dialog" aria-label="Up next" className={`absolute right-2 z-10 flex ${inside ? "bottom-2" : "bottom-full mb-2"} max-h-[min(60vh,32rem)] w-[min(24rem,calc(100vw-1rem))] animate-fade-in flex-col rounded-2xl border border-line bg-night-2 p-3 shadow-[0_30px_80px_-20px_#000]`}>
       <div className="flex items-center justify-between px-1">
         <p className="eyebrow">
           Up next · {Math.max(0, queue.length - index - 1)}
         </p>
+        <button type="button" onClick={onShuffle} className="ml-auto mr-1 cursor-pointer rounded-full px-3 py-1 text-xs text-muted hover:bg-white/5 hover:text-paper">
+          Shuffle next
+        </button>
         <button ref={closeRef} type="button" onClick={onClose} aria-label="Close up next" className="cursor-pointer rounded-full px-2 text-xl leading-none text-muted hover:text-paper">
           ×
         </button>
