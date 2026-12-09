@@ -21,39 +21,39 @@ export function Hero({ dialogues, songs }: { dialogues: Dialogue[]; songs: Song[
   const { status } = usePlayer();
   const { t, lang } = usePrefs();
   return (
-    <section className="relative mx-auto grid max-w-page items-center gap-10 px-5 pt-8 pb-14 sm:pt-20 lg:grid-cols-[1.25fr_1fr] lg:pb-20">
-      {/* On phones the play buttons and mood chips come first; the tagline and quote follow. */}
-      <div className="min-w-0 max-sm:flex max-sm:flex-col">
-        <p className="eyebrow animate-fade-in">{t("hero.eyebrow")}</p>
-        <h1 className="mt-7 animate-fade-in sm:mt-10" aria-label="Sukoonless">
-          <SukoonMark size="xl" animate />
-        </h1>
-        <p className="mt-5 max-w-xl animate-fade-in text-lg leading-relaxed text-muted max-sm:order-3 max-sm:mt-10 sm:text-xl">{t("tagline")}</p>
-        <div className="max-sm:order-4">
-          <RotatingDialogue dialogues={dialoguesFor(dialogues, lang)} />
-        </div>
-        <div className="max-sm:order-1">
+    <>
+      {/* The first screen does one thing: press play. Moods sit right under it. */}
+      <section className="relative mx-auto grid min-h-[calc(100svh-4.5rem)] max-w-page items-center gap-10 px-5 py-10 lg:grid-cols-[1.25fr_1fr]">
+        <div className="min-w-0">
+          <p className="eyebrow animate-fade-in">{t("hero.eyebrow")}</p>
+          <h1 className="mt-6 animate-fade-in" aria-label="Sukoonless">
+            <SukoonMark size="xl" animate />
+          </h1>
+          <p className="mt-5 max-w-xl animate-fade-in text-lg leading-relaxed text-muted sm:text-xl">{t("tagline")}</p>
           <RandomTrack songs={songs} />
-          <p className="mt-4 text-sm text-muted">
-            Don&apos;t know what you need?{" "}
+          <div className="mt-8">
+            <p className="eyebrow mb-3">{t("mood.ask")}</p>
+            <MoodPills />
+            <OpenMoodPage className="mt-3" />
+          </div>
+          <p className="mt-6 text-sm text-muted">
+            Not sure?{" "}
             <Link href="/tonight/" className="text-paper underline decoration-line underline-offset-4 hover:decoration-amber">
               Help me pick
             </Link>
           </p>
         </div>
-        <div className="order-2 mt-7 sm:hidden">
-          <p className="eyebrow mb-3">{t("mood.ask")}</p>
-          <MoodPills />
-          <OpenMoodPage className="mt-3" />
+        <div className="relative mx-auto w-full max-w-md lg:max-w-none">
+          <div className="absolute inset-8 rounded-full bg-amber/10 blur-3xl" aria-hidden />
+          <div className="relative mx-auto w-full max-w-md overflow-hidden rounded-[1.75rem] border border-line shadow-[0_40px_120px_-40px_#000]">
+            <LofiScene className="block w-full" spinning={status === "playing"} />
+          </div>
         </div>
-      </div>
-      <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-        <div className="absolute inset-8 rounded-full bg-amber/10 blur-3xl" aria-hidden />
-        <div className="relative mx-auto w-full max-w-md overflow-hidden rounded-[1.75rem] border border-line shadow-[0_40px_120px_-40px_#000]">
-          <LofiScene className="block w-full" spinning={status === "playing"} />
-        </div>
-      </div>
-    </section>
+      </section>
+      <section className="mx-auto max-w-page px-5 pb-12">
+        <RotatingDialogue dialogues={dialoguesFor(dialogues, lang)} />
+      </section>
+    </>
   );
 }
 

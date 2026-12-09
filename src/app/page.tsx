@@ -1,5 +1,5 @@
 import { getArticles, getDialogues, getSongs } from "@/lib/data";
-import { CuratedPreview, Hero, MoodBar } from "@/components/Home";
+import { CuratedPreview, Hero } from "@/components/Home";
 import { CreatorNote, WhySukoonless } from "@/components/Welcome";
 import { SongsForThisHour } from "@/components/SongsForThisHour";
 import { BecauseYouPlayed } from "@/components/BecauseYouPlayed";
@@ -14,7 +14,6 @@ export default function HomePage() {
   return (
     <>
       <Hero dialogues={dialogues} songs={songs} />
-      <MoodBar />
       <JumpBackIn songs={songs} className="pt-10" />
       <HomeLibrary songs={songs} />
       <SongsForThisHour songs={songs} className="pt-6" />
