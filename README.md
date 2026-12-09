@@ -1,6 +1,6 @@
 # Sukoonless
 
-> No noise. Just the blues, the stories, and a place to sit with it.
+> No noise. Music, film lines and stories for every quiet hour.
 
 *Sukoon* is the Hindi-Urdu word for peace — the calm after a storm. **Sukoonless** is how people
 arrive here after a heartbreak: restless, sleepless, a little lost. This is a quiet, late-night

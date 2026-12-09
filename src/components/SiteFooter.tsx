@@ -13,7 +13,7 @@ export function SiteFooter() {
         <div>
           <p className="font-serif text-2xl">Sukoonless</p>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted">
-            No noise. Just the blues, the stories, and a place to sit with it.
+            No noise. Music, film lines and stories for every quiet hour.
           </p>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted">
             <em className="text-paper">Sukoon</em> means peace — the calm after a storm. This is a place for people who

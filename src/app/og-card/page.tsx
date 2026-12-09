@@ -19,7 +19,7 @@ export default function OgCard() {
         <p className="mt-5 [&_.text-display]:text-[6.5rem]">
           <SukoonMark size="xl" />
         </p>
-        <p className="mt-6 max-w-[34rem] text-[1.7rem] leading-snug text-muted">No noise. Just the blues, the stories, and a place to sit with it.</p>
+        <p className="mt-6 max-w-[34rem] text-[1.7rem] leading-snug text-muted">No noise. Music, film lines and stories for every quiet hour.</p>
         <p className="mt-8 font-serif text-xl text-amber/90 italic">sukoonless.vercel.app</p>
       </div>
     </div>

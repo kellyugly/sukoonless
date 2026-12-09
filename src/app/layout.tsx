@@ -24,14 +24,14 @@ const lora = Lora({ subsets: ["latin"], variable: "--font-lora", style: ["normal
 
 export const metadata: Metadata = {
   title: {
-    default: "Sukoonless — No noise. Just the blues.",
+    default: "Sukoonless — Music for every quiet hour.",
     template: "%s · Sukoonless",
   },
   description:
-    "No noise. Just the blues, the stories, and a place to sit with it. For heartbreak, loneliness, grief, burnout and homesick nights — Hindi and English songs, film lines, a watchlist, books and gentle reads. No login needed.",
+    "No noise. Music, film lines and stories for every quiet hour. For heartbreak, loneliness, grief, burnout and homesick nights — Hindi and English songs, film lines, a watchlist, books and gentle reads. No login needed.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
-    title: "Sukoonless — No noise. Just the blues.",
+    title: "Sukoonless — Music for every quiet hour.",
     description: "For the ones who are sukoon-less tonight. Songs, film lines, stories and a quiet place to sit with it — Hindi and English, no login.",
     url: "/",
     siteName: "Sukoonless",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sukoonless — No noise. Just the blues.",
+    title: "Sukoonless — Music for every quiet hour.",
     description: "For the ones who are sukoon-less tonight.",
     images: [SHARE_IMAGE],
   },
