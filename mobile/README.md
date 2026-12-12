@@ -33,7 +33,8 @@ npm run sync
 npm run ios            # opens the project in Xcode
 ```
 
-In Xcode choose your team under Signing & Capabilities, then press Run. For the
+The project already uses the scene-based start-up that current Xcode requires (`SceneDelegate.swift`).
+Built and launched in the iPhone simulator. In Xcode choose your team under Signing & Capabilities, then press Run. For the
 App Store you need an Apple Developer Program membership. Apple often rejects
 apps that are only a website in a shell (guideline 4.2), so expect to add
 something app-only (for example notifications) before submitting.
