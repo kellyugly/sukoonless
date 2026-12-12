@@ -28,11 +28,11 @@ export const metadata: Metadata = {
     template: "%s · Sukoonless",
   },
   description:
-    "No noise. Songs, film lines and stories for every quiet hour. For heartbreak, loneliness, grief, burnout and homesick nights — Hindi and English songs, film lines, a watchlist, books and gentle reads. No login needed.",
+    "Free, no login. Pick a mood and press play: Hindi and English songs, Coke Studio, lo-fi and jazz, film lines and gentle reads for every quiet hour.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
     title: "Sukoonless — Songs, film lines and stories for every quiet hour.",
-    description: "For the ones who are sukoon-less tonight. Songs, film lines, stories and a quiet place to sit with it — Hindi and English, no login.",
+    description: "Pick a mood, press play. Songs, Coke Studio, lo-fi, film lines and stories for every quiet hour. Free, no login.",
     url: "/",
     siteName: "Sukoonless",
     type: "website",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Sukoonless — Songs, film lines and stories for every quiet hour.",
-    description: "For the ones who are sukoon-less tonight.",
+    description: "Pick a mood, press play. Free, no login.",
     images: [SHARE_IMAGE],
   },
   manifest: "/manifest.webmanifest",
