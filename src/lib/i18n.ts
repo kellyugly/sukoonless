@@ -2,7 +2,7 @@
 export type Lang = "both" | "hi" | "en";
 
 const S = {
-  tagline: "No noise. Music, film lines and stories for every quiet hour.",
+  tagline: "No noise. Songs, film lines and stories for every quiet hour.",
   "nav.music": "Music",
   "nav.dialogues": "Dialogues",
   "nav.watch": "Watch",
