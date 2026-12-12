@@ -6,8 +6,5 @@
   "server": {
     "url": "https://sukoonless.vercel.app",
     "errorPath": "offline.html"
-  },
-  "ios": {
-    "contentInset": "automatic"
   }
 }

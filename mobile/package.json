@@ -2,17 +2,15 @@
   "name": "sukoonless-mobile",
   "version": "1.0.0",
   "private": true,
-  "description": "iOS and Android apps for sukoonless.vercel.app",
+  "description": "Android app for sukoonless.vercel.app",
   "scripts": {
     "sync": "cap sync",
-    "android": "cap open android",
-    "ios": "cap open ios"
+    "android": "cap open android"
   },
   "dependencies": {
     "@capacitor/android": "8.3.8",
     "@capacitor/app": "^8.0.0",
-    "@capacitor/core": "8.3.8",
-    "@capacitor/ios": "8.3.8"
+    "@capacitor/core": "8.3.8"
   },
   "devDependencies": {
     "@capacitor/cli": "8.3.8"

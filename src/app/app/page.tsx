@@ -4,7 +4,7 @@ import { PageIntro } from "@/components/PageIntro";
 
 export const metadata: Metadata = pageMeta(
   "Get Sukoonless on your phone",
-  "Install Sukoonless on Android, or add it to your iPhone home screen.",
+  "Install Sukoonless on Android, or add it to your iPhone or iPad Home Screen. Free, no App Store.",
   { path: "/app/" },
 );
 
@@ -30,11 +30,10 @@ export default function AppPage() {
         </div>
         <div className="card p-7">
           <p className="eyebrow">iPhone and iPad</p>
-          <h2 className="mt-3 font-serif text-3xl text-paper">Get the app</h2>
-          <p className="mt-3 text-sm leading-relaxed text-muted">The App Store version is coming. Until then, add it to your Home Screen for the cat icon and a full-screen app today.</p>
-          <span aria-disabled="true" className="btn-jazz mt-5 !pl-6 cursor-default opacity-60">
-            App Store · coming soon
-          </span>
+          <h2 className="mt-3 font-serif text-3xl text-paper">Add it to your Home Screen</h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted">
+            There is no App Store app, and that is on purpose. Apple charges $99 a year to put an app there, and Sukoonless is free and stays quiet. This way you get the cat icon and a full-screen app, with no fee and no updates to run.
+          </p>
           <ol className="mt-6 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-muted">
             <li>Open sukoonless.vercel.app in Safari.</li>
             <li>Tap the Share button (the square with an arrow).</li>

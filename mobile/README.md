@@ -1,4 +1,4 @@
-# Sukoonless for iPhone and Android
+# Sukoonless for Android
 
 Both apps are [Capacitor](https://capacitorjs.com) shells around the live website
 (`https://sukoonless.vercel.app`). A change pushed to the website shows up in the
@@ -26,18 +26,7 @@ your own signing key. A Google Play developer account is needed.
 
 ## iPhone
 
-Needs a Mac with Xcode.
-
-```
-npm run sync
-npm run ios            # opens the project in Xcode
-```
-
-The project already uses the scene-based start-up that current Xcode requires (`SceneDelegate.swift`).
-Built and launched in the iPhone simulator. In Xcode choose your team under Signing & Capabilities, then press Run. For the
-App Store you need an Apple Developer Program membership. Apple often rejects
-apps that are only a website in a shell (guideline 4.2), so expect to add
-something app-only (for example notifications) before submitting.
+There is no iPhone app. Apple only allows installing an app on other people's phones through the App Store, which costs $99 a year. iPhone and iPad users add the website to their Home Screen from Safari instead (see the /app/ page).
 
 ## Known limits
 
