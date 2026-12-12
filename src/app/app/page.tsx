@@ -30,8 +30,11 @@ export default function AppPage() {
         </div>
         <div className="card p-7">
           <p className="eyebrow">iPhone and iPad</p>
-          <h2 className="mt-3 font-serif text-3xl text-paper">Add to Home Screen</h2>
-          <p className="mt-3 text-sm leading-relaxed text-muted">The App Store version is not ready yet. This gives you the cat icon and a full-screen app today.</p>
+          <h2 className="mt-3 font-serif text-3xl text-paper">Get the app</h2>
+          <p className="mt-3 text-sm leading-relaxed text-muted">The App Store version is coming. Until then, add it to your Home Screen for the cat icon and a full-screen app today.</p>
+          <span aria-disabled="true" className="btn-jazz mt-5 !pl-6 cursor-default opacity-60">
+            App Store · coming soon
+          </span>
           <ol className="mt-6 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-muted">
             <li>Open sukoonless.vercel.app in Safari.</li>
             <li>Tap the Share button (the square with an arrow).</li>
