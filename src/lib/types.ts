@@ -27,7 +27,7 @@ export interface Mood {
   hint: string;
 }
 
-export const JAZZ_STYLES = ["vocal", "soul", "cool", "bossa", "catjazz"] as const;
+export const JAZZ_STYLES = ["vocal", "soul", "cool", "bossa", "catjazz", "chill"] as const;
 export type JazzStyle = (typeof JAZZ_STYLES)[number];
 
 export const AMBIENT_STYLES = ["lofi", "desi", "piano", "space", "rain", "indian"] as const;
@@ -62,7 +62,7 @@ export interface Song {
   vibe?: Vibe;
   /** For ambient: lo-fi beats, Hindi lo-fi, piano and strings, slow ambient, rain and nature, Indian instrumental. */
   ambientStyle?: AmbientStyle;
-  /** For jazz: vocal, soul jazz, cool & modal instrumentals, bossa nova, or a cat-jazz night mix. */
+  /** For jazz: vocal, soul jazz, cool & modal instrumentals, bossa nova, a cat-jazz night mix, or chilled instrumental jazz. */
   jazzStyle?: JazzStyle;
   artist: string;
   /** Film or album name. Use "Single (Indie)" for non-film releases. */

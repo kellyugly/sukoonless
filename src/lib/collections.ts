@@ -1,5 +1,5 @@
 /** The music library: a few collections, each with one row of sub-lists. */
-import { VIBES, type Song } from "./types";
+import type { Song } from "./types";
 
 export interface Sub {
   id: string;
@@ -44,20 +44,28 @@ export const COLLECTIONS: Collection[] = [
     ],
   },
   {
-    id: "instrumental",
-    label: "Instrumental",
-    line: "No voice: lo-fi, piano, jazz, ragas, rain.",
+    id: "ambient",
+    label: "Ambient",
+    line: "No voice: lo-fi, rain, piano, space and ragas.",
     tone: "from-dusk/35",
-    match: (s) => s.lang === "instrumental",
-    subs: VIBES.map((v) => ({ id: v.id, label: v.label, match: (s: Song) => s.vibe === v.id })),
+    match: (s) => s.genre === "ambient",
+    subs: [
+      { id: "lofi", label: "Lo-fi", match: (s) => s.genre === "ambient" && s.ambientStyle === "lofi" },
+      { id: "rain", label: "Rain & nature", match: (s) => s.genre === "ambient" && s.ambientStyle === "rain" },
+      { id: "piano", label: "Piano", match: (s) => s.genre === "ambient" && s.ambientStyle === "piano" },
+      { id: "space", label: "Space & drift", match: (s) => s.genre === "ambient" && s.ambientStyle === "space" },
+      { id: "indian", label: "Indian (sitar, flute, raga)", match: (s) => s.genre === "ambient" && s.ambientStyle === "indian" },
+    ],
   },
   {
     id: "jazz",
     label: "Jazz & blues",
-    line: "Voices, horns and late-night mixes.",
+    line: "Soft horns, piano trios and late-night mixes. Lots of it with no voice.",
     tone: "from-dusk/20",
     match: (s) => ["jazz", "catjazz", "blues"].includes(s.genre ?? ""),
     subs: [
+      { id: "chill", label: "Chilled & relaxed", match: (s) => s.jazzStyle === "chill" },
+      { id: "novoice", label: "No-voice jazz", match: (s) => s.lang === "instrumental" && (s.genre === "jazz" || s.genre === "catjazz") },
       { id: "vocal", label: "Vocal jazz", match: (s) => s.jazzStyle === "vocal" },
       { id: "soul", label: "Soul jazz", match: (s) => s.genre === "jazz" && s.jazzStyle === "soul" },
       { id: "cool", label: "Cool & modal", match: (s) => s.genre === "jazz" && s.jazzStyle === "cool" },
@@ -86,7 +94,8 @@ export const OLD_SHELVES: Record<string, [string, string?]> = {
   classic: ["hindi", "classic"],
   ghazal: ["hindi", "ghazal"],
   indie: ["hindi", "indie"],
-  ambient: ["instrumental"],
+  ambient: ["ambient"],
+  instrumental: ["ambient"],
   catjazz: ["jazz", "catjazz"],
   blues: ["jazz", "blues"],
   pop: ["english", "pop"],

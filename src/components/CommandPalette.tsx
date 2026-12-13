@@ -31,7 +31,7 @@ const PAGES: { href: string; label: string; hint: string }[] = [
 const SHELVES: { id: string; label: string }[] = [
   { id: "hindi", label: "Hindi & Bollywood" },
   { id: "coke", label: "Coke Studio" },
-  { id: "instrumental", label: "Instrumental (no voice)" },
+  { id: "ambient", label: "Ambient (lo-fi, rain, piano, ragas)" },
   { id: "jazz", label: "Jazz & blues" },
   { id: "english", label: "English" },
   { id: "mine", label: "My music and playlists" },

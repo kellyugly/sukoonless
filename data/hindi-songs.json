@@ -14328,5 +14328,2219 @@
     "genre": "ambient",
     "vibe": "settling-down",
     "ambientStyle": "lofi"
+  },
+  {
+    "id": "in-the-zone",
+    "title": "In the Zone",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Steady, warm beats for two hours of getting things done.",
+    "youtubeId": "9M4jZuqdw04",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
+  },
+  {
+    "id": "lofi-beats-mix",
+    "title": "Lofi Beats Mix",
+    "artist": "Settle",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Soft drums and dusty keys. Nothing here asks for your attention.",
+    "youtubeId": "w1hjz0rrK28",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "chill-study-beats-2",
+    "title": "Chill Study Beats 2",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2016,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "The old Chillhop classic. Jazzy loops that never get in the way.",
+    "youtubeId": "gwDoRPcPxtc",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "unwind"
+  },
+  {
+    "id": "chillhop-essentials-spring-2020",
+    "title": "Chillhop Essentials: Spring 2020",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2020,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "A bright hour of beats for opening a window.",
+    "youtubeId": "_OkvnfzL93o",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
+  },
+  {
+    "id": "chillhop-essentials-spring-2021",
+    "title": "Chillhop Essentials: Spring 2021",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Light and sunny, with a little rain somewhere in the mix.",
+    "youtubeId": "lve6KTZTKDw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
+  },
+  {
+    "id": "chillhop-essentials-summer-2021",
+    "title": "Chillhop Essentials: Summer 2021",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Warm evening beats for a slow, easy summer.",
+    "youtubeId": "wuthjwzUFqg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
+  },
+  {
+    "id": "2-a-m-study-session",
+    "title": "2 A.M. Study Session",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2020,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "Another hour for the desk lamp and the quiet street outside.",
+    "youtubeId": "wAPCSnAhhC8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
+  },
+  {
+    "id": "late-night-vibes",
+    "title": "Late Night Vibes",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2020,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Half an hour of soft beats for when the house goes still.",
+    "youtubeId": "fTjm59DFifg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "it-s-3-am-why-so-sad",
+    "title": "It's 3 AM. Why So Sad?",
+    "artist": "Dreamy",
+    "album": "Long mix",
+    "year": 2020,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "Slow, sad lofi for the hour when everything feels heavier.",
+    "youtubeId": "hzpt3fQjY9U",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
+  },
+  {
+    "id": "side-streets",
+    "title": "Side Streets",
+    "artist": "The Jazz Hop Café",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Jazzy lofi for a walk with no destination.",
+    "youtubeId": "ALja3wAdQsM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "unwind"
+  },
+  {
+    "id": "cosy-nights",
+    "title": "Cosy Nights",
+    "artist": "The Jazz Hop Café",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "3am-blues"
+    ],
+    "whyItHits": "Two hours of midnight lofi, a blanket's worth of warmth.",
+    "youtubeId": "90QqkQNzMFk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "mornings-in-the-cafe",
+    "title": "Mornings in the Cafe",
+    "artist": "The Jazz Hop Café",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Lofi jazz for the first cup and a slow start.",
+    "youtubeId": "4xCRgK79DJ4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
+  },
+  {
+    "id": "chilly-in-winter",
+    "title": "Chilly in Winter",
+    "artist": "The Jazz Hop Café",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Gloves-on, scarf-up beats for a cold evening.",
+    "youtubeId": "u1gkrYoJIHs",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "rainy-nights",
+    "title": "Rainy Nights",
+    "artist": "ChillBeats",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Soft lofi under steady rain. Made for sleeping on.",
+    "youtubeId": "E_E28B6tpxo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "morning-coffee",
+    "title": "Morning Coffee",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "An easy hour for the kettle and the morning light.",
+    "youtubeId": "1fueZCTYkpA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
+  },
+  {
+    "id": "coffee-beats",
+    "title": "Coffee & Beats",
+    "artist": "The Jazz Hop Café",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Jazzy Japanese lofi, slow and warm.",
+    "youtubeId": "rt1mRnRp79A",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "unwind"
+  },
+  {
+    "id": "alone-with-myself",
+    "title": "Alone With Myself",
+    "artist": "Dreamy",
+    "album": "Long mix",
+    "year": 2021,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "For being on your own without feeling lonely about it.",
+    "youtubeId": "ldUT4FLxql4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
+  },
+  {
+    "id": "feel-so-alone",
+    "title": "Feel So Alone",
+    "artist": "Dreamy",
+    "album": "Long mix",
+    "year": 2020,
+    "moods": [
+      "lonely",
+      "grief"
+    ],
+    "whyItHits": "Sad lofi that keeps you company instead of fixing you.",
+    "youtubeId": "zqmIUKoe-q0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
+  },
+  {
+    "id": "peaceful-day",
+    "title": "Peaceful Day",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Calm piano with a soft beat under it. Put it on and breathe.",
+    "youtubeId": "cYPJaHT5f3E",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "chill-lofi-mix",
+    "title": "Chill Lofi Mix",
+    "artist": "Settle",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Easy, unhurried loops for a long afternoon.",
+    "youtubeId": "CLeZyIID9Bo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "chillhop-plant-caf",
+    "title": "Chillhop Plant Café",
+    "artist": "Chillhop Music",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Chillhop classics for a sunny corner and a green plant.",
+    "youtubeId": "QyGbnE-RHKA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
+  },
+  {
+    "id": "winter-lofi-mix",
+    "title": "Winter Lofi Mix",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Three hours of snowed-in, blanket-weather beats.",
+    "youtubeId": "S-4hwfyK-XQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "chill-winter-lofi",
+    "title": "Chill Winter Lofi",
+    "artist": "Settle",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Warm beats for a cold night in.",
+    "youtubeId": "lVZAkpmKbQ4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "staying-in",
+    "title": "Staying In",
+    "artist": "The Jazz Hop Café",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "The playlist for cancelling plans and not feeling bad about it.",
+    "youtubeId": "TYCBicKyVhs",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "unwind"
+  },
+  {
+    "id": "sunset-jazz-beats",
+    "title": "Sunset Jazz Beats",
+    "artist": "Settle",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Jazzhop for the golden hour before dinner.",
+    "youtubeId": "8ume7VRo2SU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "unwind"
+  },
+  {
+    "id": "morning-vibes",
+    "title": "Morning Vibes",
+    "artist": "Blue Turtle",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "A light, easy start with no hurry in it.",
+    "youtubeId": "Ny-GPZbPgOI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "good-day"
+  },
+  {
+    "id": "sunset-beach",
+    "title": "Sunset Beach",
+    "artist": "Blue Turtle",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "To relax after a long day, with the sound of the shore.",
+    "youtubeId": "vDxxR1PfR6k",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "unwind"
+  },
+  {
+    "id": "best-of-lofi-hip-hop-2022",
+    "title": "Best of Lofi Hip Hop 2022",
+    "artist": "Lofi Girl",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Three hours of the year's softest beats.",
+    "youtubeId": "i43tkaTXtwI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "tokyo-night-drive",
+    "title": "Tokyo Night Drive",
+    "artist": "Abao Vision",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "Soft lofi over empty streets and neon. Good for thinking.",
+    "youtubeId": "-Xh4BNbxpI8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "lofi",
+    "vibe": "solitude"
+  },
+  {
+    "id": "dreamy-lofi-rain",
+    "title": "Dreamy Lofi Rain",
+    "artist": "lofi night calm",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Rain and slow lofi for the nights you cannot switch off.",
+    "youtubeId": "uEQ7fH7ViXo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "night-thunderstorm",
+    "title": "Night Thunderstorm",
+    "artist": "Virtual Environments",
+    "album": "Rain sounds",
+    "year": 2020,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Heavy rain and thunder for sleeping through the storm.",
+    "youtubeId": "gP9sGBywjks",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "windy-rain-and-thunder",
+    "title": "Windy Rain and Thunder",
+    "artist": "Virtual Environments",
+    "album": "Rain sounds",
+    "year": 2020,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Two hours of wind, rain and far-off thunder.",
+    "youtubeId": "yPSshiEsYh0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "thunderstorm-and-heavy-rain",
+    "title": "Thunderstorm and Heavy Rain",
+    "artist": "New Bliss",
+    "album": "Rain sounds",
+    "year": 2020,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Three hours of rain for sleep, study or just being still.",
+    "youtubeId": "Kl2v9ydanrI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "rain-outside-the-bedroom-window",
+    "title": "Rain Outside the Bedroom Window",
+    "artist": "Rain Noise Sleep",
+    "album": "Rain sounds",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "lonely"
+    ],
+    "whyItHits": "A warm room, dark outside, rain on the glass.",
+    "youtubeId": "-DdkTBvFKG8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "autumn-rain-in-edinburgh",
+    "title": "Autumn Rain in Edinburgh",
+    "artist": "Seasonal Ambience",
+    "album": "Rain sounds",
+    "year": 2023,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Rain at the window and thunder rolling in the distance.",
+    "youtubeId": "EIctANEDYX8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "solitude"
+  },
+  {
+    "id": "the-healing-power-of-forest-sounds",
+    "title": "The Healing Power of Forest Sounds",
+    "artist": "Scenic Scenes",
+    "album": "Nature sounds",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Birdsong and leaves. A short walk with your eyes closed.",
+    "youtubeId": "eNUpTV9BGac",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "forest-river-and-birdsong",
+    "title": "Forest River and Birdsong",
+    "artist": "Naturescapes",
+    "album": "Nature sounds",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "homesick"
+    ],
+    "whyItHits": "A gentle stream and morning birds for three hours.",
+    "youtubeId": "29XymHesxa0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "ocean-waves-for-sleep-2",
+    "title": "Ocean Waves for Sleep",
+    "artist": "Soothing Relaxation",
+    "album": "Nature sounds",
+    "year": 2019,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Slow waves and soft pads to fall asleep to.",
+    "youtubeId": "PgkvwG971hw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "rain",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "the-hidden-valley",
+    "title": "The Hidden Valley",
+    "artist": "Soothing Relaxation",
+    "album": "Ambient",
+    "year": 2019,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Open ambient music for easing the day off your shoulders.",
+    "youtubeId": "2OEL4P1Rz04",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "tranquility",
+    "title": "Tranquility",
+    "artist": "Eternal Depth",
+    "album": "Ambient",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "grief"
+    ],
+    "whyItHits": "A deep, slow hour of ambient pads and quiet piano.",
+    "youtubeId": "DRFHklnN-SM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "calm",
+    "title": "Calm",
+    "artist": "Astral Ambience",
+    "album": "Ambient",
+    "year": 2022,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "Serene ambient music for late nights on your own.",
+    "youtubeId": "caAVbyTCptw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano",
+    "vibe": "solitude"
+  },
+  {
+    "id": "changing-pace",
+    "title": "Changing Pace",
+    "artist": "dwaler",
+    "album": "Ambient piano",
+    "year": 2021,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "Soft felt piano, close and quiet, like someone playing in the next room.",
+    "youtubeId": "r2AVRt-qYoo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano",
+    "vibe": "solitude"
+  },
+  {
+    "id": "relaxing-piano-music",
+    "title": "Relaxing Piano Music",
+    "artist": "Soothing Relaxation",
+    "album": "Piano",
+    "year": 2019,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Three and a half hours of gentle piano. Press play and leave it.",
+    "youtubeId": "3NycM9lYdRI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano",
+    "vibe": "unwind"
+  },
+  {
+    "id": "beautiful-piano-music-vol-1",
+    "title": "Beautiful Piano Music, Vol. 1",
+    "artist": "Soothing Relaxation",
+    "album": "Piano",
+    "year": 2019,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "An hour of simple piano for sleep and focus.",
+    "youtubeId": "lCOF9LN_Zxs",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "fall-into-sleep-instantly",
+    "title": "Fall Into Sleep Instantly",
+    "artist": "Relaxing Piano Alex Minh",
+    "album": "Piano and rain",
+    "year": 2021,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Slow piano and rain for the night you cannot sleep.",
+    "youtubeId": "loO-KqvSZ6U",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "piano",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "voyager",
+    "title": "Voyager",
+    "artist": "Futurescapes",
+    "album": "Space ambient",
+    "year": 2020,
+    "moods": [
+      "lonely",
+      "sukoon"
+    ],
+    "whyItHits": "Slow ambient drifting through space, with nothing and no one to answer to.",
+    "youtubeId": "FxIYRYhGZXo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space",
+    "vibe": "solitude"
+  },
+  {
+    "id": "cosmic-eternity",
+    "title": "Cosmic Eternity",
+    "artist": "VIATMOS",
+    "album": "Space ambient",
+    "year": 2024,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Deep space ambient for a slow journey into sleep.",
+    "youtubeId": "2bburzrOK2k",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "lo-fi-space-ambient-drone",
+    "title": "Lo-Fi Space Ambient Drone",
+    "artist": "Forgotten Dawn",
+    "album": "Space ambient",
+    "year": 2022,
+    "moods": [
+      "lonely",
+      "quiet-ache"
+    ],
+    "whyItHits": "One hour of soft drones. Sit still and let it hum.",
+    "youtubeId": "xSJV5phsp_Q",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space",
+    "vibe": "solitude"
+  },
+  {
+    "id": "ambient-1-music-for-airports",
+    "title": "Ambient 1: Music for Airports",
+    "artist": "Brian Eno",
+    "album": "Ambient 1",
+    "year": 1978,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "The record that started ambient music. Slow, patient, kind.",
+    "youtubeId": "vNwYtllyt3Q",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "the-tired-sounds-of-stars-of-the-lid",
+    "title": "The Tired Sounds of Stars of the Lid",
+    "artist": "Stars of the Lid",
+    "album": "The Tired Sounds",
+    "year": 2001,
+    "moods": [
+      "grief",
+      "lonely"
+    ],
+    "whyItHits": "Two hours of slow strings that sound like a long exhale.",
+    "youtubeId": "MaSi7Gut7xM",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space",
+    "vibe": "solitude"
+  },
+  {
+    "id": "dopamine-clouds-over-craven-cottage",
+    "title": "Dopamine Clouds Over Craven Cottage",
+    "artist": "Stars of the Lid",
+    "album": "And Their Refinement",
+    "year": 2007,
+    "moods": [
+      "grief",
+      "sukoon"
+    ],
+    "whyItHits": "Five minutes of drifting strings, like clouds going past.",
+    "youtubeId": "od1qtiWjXTw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "space",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "sitar-for-dopamine-reset",
+    "title": "Sitar for Dopamine Reset",
+    "artist": "Raga Focus",
+    "album": "Indian classical",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "A long, patient sitar hour for clearing a crowded head.",
+    "youtubeId": "SEw8IsSXRSU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "unwind"
+  },
+  {
+    "id": "gentle-healing",
+    "title": "Gentle Healing",
+    "artist": "Raga Bindu",
+    "album": "Indian classical",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Soft Indian classical strings for the end of a hard day.",
+    "youtubeId": "tKM3w2drwWo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "mind-relaxing-sitar-music",
+    "title": "Mind Relaxing Sitar Music",
+    "artist": "Pt. Ravi Shankar",
+    "album": "Hindustani classical",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Ravi Shankar's sitar at its slowest and most open.",
+    "youtubeId": "KepO-GBsqzk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "morning-flute-music",
+    "title": "Morning Flute Music",
+    "artist": "Aparmita",
+    "album": "Himalayan flute",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "homesick"
+    ],
+    "whyItHits": "A mountain flute for the first light of day.",
+    "youtubeId": "tF4z5kntXAA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "good-day"
+  },
+  {
+    "id": "bansuri-flute-music",
+    "title": "Bansuri Flute Music",
+    "artist": "Buddha's Flute",
+    "album": "Bansuri",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "homesick"
+    ],
+    "whyItHits": "Three hours of bansuri for a calm, unhurried evening.",
+    "youtubeId": "WZ5_MWPiWkQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "raag-kirwani",
+    "title": "Raag Kirwani",
+    "artist": "Ninad Daithankar",
+    "album": "Santoor",
+    "year": 2022,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "A santoor raga, tender and a little sad.",
+    "youtubeId": "6WgMZNInBdc",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "solitude"
+  },
+  {
+    "id": "classical-veena",
+    "title": "Classical Veena",
+    "artist": "Ronak Ramchandran & Sarvesh Karthik",
+    "album": "Veena",
+    "year": 2020,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Veena strings, warm and old, like a house you grew up in.",
+    "youtubeId": "1ayq6oS16jw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "flute-tabla-and-sitar",
+    "title": "Flute, Tabla and Sitar",
+    "artist": "Pt. Hariprasad Chaurasia & Ustad Zakir Hussain",
+    "album": "Hindustani classical",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "An hour of unhurried flute with tabla and sitar for company.",
+    "youtubeId": "D_qMJiE7RpQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "unwind"
+  },
+  {
+    "id": "midnight-stillness-raga-bageshri",
+    "title": "Midnight Stillness: Raga Bageshri",
+    "artist": "Pt. Hariprasad Chaurasia",
+    "album": "Night Ragas",
+    "year": 2016,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Raga Bageshri, a night raga for the hour after the lights go out.",
+    "youtubeId": "8l9QzLxpbzs",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "raga-malkauns",
+    "title": "Raga Malkauns",
+    "artist": "Pt. Hariprasad Chaurasia",
+    "album": "Night Ragas",
+    "year": 2015,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "A deep midnight raga on the bansuri.",
+    "youtubeId": "HTXm4asuA4s",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "solitude"
+  },
+  {
+    "id": "tanpura-meditation",
+    "title": "Tanpura Meditation",
+    "artist": "Rajshri Soul",
+    "album": "Tanpura",
+    "year": 2020,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "An hour of tanpura drone for quieting everything down.",
+    "youtubeId": "GUPHaaVG_zo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "indian-lofi-vibes",
+    "title": "Indian Lofi Vibes",
+    "artist": "LOFI INDIA",
+    "album": "Indian lofi",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "homesick"
+    ],
+    "whyItHits": "Sitar, tabla and tanpura with a lofi pulse. Short and warm.",
+    "youtubeId": "L95g-NpxO2E",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "unwind"
+  },
+  {
+    "id": "krishna-lofi-flute",
+    "title": "Krishna Lofi Flute",
+    "artist": "Lofi Flute",
+    "album": "Indian lofi",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "homesick"
+    ],
+    "whyItHits": "Flute and a soft beat for a calm, clear mind.",
+    "youtubeId": "7R7zObF6itg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "good-day"
+  },
+  {
+    "id": "romantic-santoor",
+    "title": "Romantic Santoor",
+    "artist": "Saandip Chaatterjee",
+    "album": "Santoor",
+    "year": 2019,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Eleven old film melodies played on the santoor.",
+    "youtubeId": "WCxvFAbT6Lk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "ambient",
+    "ambientStyle": "indian",
+    "vibe": "unwind"
+  },
+  {
+    "id": "waltz-for-debby-2",
+    "title": "Waltz for Debby",
+    "artist": "Bill Evans",
+    "album": "Waltz for Debby",
+    "year": 1961,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "A gentle piano waltz that feels like someone thinking of you.",
+    "youtubeId": "dH3GSrCmzC8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "solitude"
+  },
+  {
+    "id": "cast-your-fate-to-the-wind-2",
+    "title": "Cast Your Fate to the Wind",
+    "artist": "Vince Guaraldi Trio",
+    "album": "Jazz Impressions of Black Orpheus",
+    "year": 1962,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A piano tune that sounds like a deep breath.",
+    "youtubeId": "TAh4gYZdDUg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "unwind"
+  },
+  {
+    "id": "take-five-2",
+    "title": "Take Five",
+    "artist": "Dave Brubeck Quartet",
+    "album": "Time Out",
+    "year": 1959,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "The five-beat jazz classic, light on its feet.",
+    "youtubeId": "vmDDOFXSgAs",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "good-day"
+  },
+  {
+    "id": "midnight-blue-2",
+    "title": "Midnight Blue",
+    "artist": "Kenny Burrell",
+    "album": "Midnight Blue",
+    "year": 1963,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "A guitar for a quiet room well after midnight.",
+    "youtubeId": "eNWDwOsQqlw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "soul",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "poinciana-2",
+    "title": "Poinciana",
+    "artist": "Ahmad Jamal",
+    "album": "At the Pershing",
+    "year": 1958,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A hypnotic piano groove, relaxed and roomy.",
+    "youtubeId": "KoGCrxZyU3o",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "unwind"
+  },
+  {
+    "id": "desafinado-2",
+    "title": "Desafinado",
+    "artist": "Stan Getz & Charlie Byrd",
+    "album": "Jazz Samba",
+    "year": 1962,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "The tune that brought bossa nova to the world.",
+    "youtubeId": "L7lmMNweUVU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "bossa",
+    "vibe": "good-day"
+  },
+  {
+    "id": "full-house",
+    "title": "Full House",
+    "artist": "Wes Montgomery Quartet",
+    "album": "Full House",
+    "year": 1962,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Warm guitar, swinging and relaxed, with a live-room feel.",
+    "youtubeId": "Ji1EVosAMsA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "soul",
+    "vibe": "good-day"
+  },
+  {
+    "id": "night-train",
+    "title": "Night Train",
+    "artist": "Oscar Peterson Trio",
+    "album": "Night Train",
+    "year": 1962,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A slow-rolling blues for winding down.",
+    "youtubeId": "Dvc5tSqak2Q",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "soul",
+    "vibe": "unwind"
+  },
+  {
+    "id": "say-it-over-and-over-again",
+    "title": "Say It (Over and Over Again)",
+    "artist": "John Coltrane",
+    "album": "Ballads",
+    "year": 1963,
+    "moods": [
+      "quiet-ache",
+      "sukoon"
+    ],
+    "whyItHits": "Coltrane at his softest. A slow ballad that says it gently.",
+    "youtubeId": "oRh0hxV1_SU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "solitude"
+  },
+  {
+    "id": "they-say-it-s-wonderful",
+    "title": "They Say It's Wonderful",
+    "artist": "John Coltrane",
+    "album": "Ballads",
+    "year": 1963,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "A tender ballad for a quiet evening alone.",
+    "youtubeId": "tUnm-lxHn2A",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "solitude"
+  },
+  {
+    "id": "time-after-time",
+    "title": "Time After Time",
+    "artist": "Miles Davis",
+    "album": "You're Under Arrest",
+    "year": 1985,
+    "moods": [
+      "quiet-ache",
+      "nostalgia"
+    ],
+    "whyItHits": "Miles' muted trumpet over a slow, sad pop tune.",
+    "youtubeId": "FpZHjvFXprk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "solitude"
+  },
+  {
+    "id": "autumn-leaves-2",
+    "title": "Autumn Leaves",
+    "artist": "Cannonball Adderley",
+    "album": "Somethin' Else",
+    "year": 1958,
+    "moods": [
+      "nostalgia",
+      "3am-blues"
+    ],
+    "whyItHits": "Miles and Cannonball on the best autumn tune there is.",
+    "youtubeId": "y6hq3gjmhoc",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "soul",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "autumn-leaves-2-2",
+    "title": "Autumn Leaves",
+    "artist": "Bill Evans Trio",
+    "album": "Portrait in Jazz",
+    "year": 1960,
+    "moods": [
+      "nostalgia",
+      "quiet-ache"
+    ],
+    "whyItHits": "A piano trio that finds the soft side of the standard.",
+    "youtubeId": "r-Z8KuwI7Gc",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "solitude"
+  },
+  {
+    "id": "maiden-voyage-2",
+    "title": "Maiden Voyage",
+    "artist": "Herbie Hancock",
+    "album": "Maiden Voyage",
+    "year": 1965,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "A wide, calm tune like a ship leaving a harbour.",
+    "youtubeId": "hwmRQ0PBtXU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "portrait-in-jazz",
+    "title": "Portrait in Jazz",
+    "artist": "Bill Evans Trio",
+    "album": "Portrait in Jazz",
+    "year": 1960,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "A whole album of quiet, close piano trio.",
+    "youtubeId": "gByn-Orq9l8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "cool",
+    "vibe": "unwind"
+  },
+  {
+    "id": "bossa-nova-instrumental",
+    "title": "Bossa Nova Instrumental",
+    "artist": "Tom Jobim",
+    "album": "Bossa nova collection",
+    "year": 1965,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "Thirty-nine tunes from the man who wrote the bossa nova songbook.",
+    "youtubeId": "wR__3bqwsRQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "bossa",
+    "vibe": "good-day"
+  },
+  {
+    "id": "jazz-standards-for-solo-piano",
+    "title": "Jazz Standards for Solo Piano",
+    "artist": "Daeyoun Kim",
+    "album": "Solo piano",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "An hour of standards played slowly on one piano.",
+    "youtubeId": "9XcBfUr_gCE",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "jazz-piano-trio",
+    "title": "Jazz Piano Trio",
+    "artist": "Olepash",
+    "album": "Full album",
+    "year": 2020,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "A gentle modern trio, like a late café at closing time.",
+    "youtubeId": "XF-j4RMWuY4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "rainy-jazz-cafe",
+    "title": "Rainy Jazz Cafe",
+    "artist": "Coffee Shop Vibes",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "3am-blues"
+    ],
+    "whyItHits": "Slow jazz and rain on the café window.",
+    "youtubeId": "NJuSStkIZBg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "relaxing-jazz-background-music",
+    "title": "Relaxing Jazz Background Music",
+    "artist": "Cafe Music BGM channel",
+    "album": "Long mix",
+    "year": 2020,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "The long, easy jazz mix people leave on all day.",
+    "youtubeId": "neV3EPgvZ3g",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "late-night-jazz-piano",
+    "title": "Late Night Jazz Piano",
+    "artist": "Midnight Jazz Room",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "Two hours of jazz piano for being awake after midnight.",
+    "youtubeId": "McOfz-r6Z8g",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "solitude"
+  },
+  {
+    "id": "late-night-jazz-for-sleeping",
+    "title": "Late Night Jazz for Sleeping",
+    "artist": "Dreamscape Jazz",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Gentle jazz tunes to sleep a little better.",
+    "youtubeId": "RHOInqMOWWU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "smooth-of-night-jazz",
+    "title": "Smooth of Night Jazz",
+    "artist": "Smooth Jazz Lounge",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Calm jazz piano that stays out of the way of the night.",
+    "youtubeId": "ehtkxGI8vsU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "relaxing-jazz-at-night",
+    "title": "Relaxing Jazz at Night",
+    "artist": "Relaxing Jazz BGM",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "A soft jazz piano hour for sleep.",
+    "youtubeId": "-EdRTo61T84",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "smooth-jazz-90s",
+    "title": "Smooth Jazz 90s",
+    "artist": "EQ Lounge",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Calm, vintage instrumentals for a quiet evening.",
+    "youtubeId": "8LwTAqEY7cU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "romantic-saxophone-jazz",
+    "title": "Romantic Saxophone Jazz",
+    "artist": "Paris Melody Lounge",
+    "album": "Long mix",
+    "year": 2026,
+    "moods": [
+      "nostalgia",
+      "letting-go"
+    ],
+    "whyItHits": "Smooth sax for a night drive with the windows down.",
+    "youtubeId": "tntu_zHVCdI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "romantic-evening-saxophone",
+    "title": "Romantic Evening Saxophone",
+    "artist": "Paris Melody Lounge",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Calm sax jazz for slow nights.",
+    "youtubeId": "6soQk2q5jmw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "relax-slow-down",
+    "title": "Relax & Slow Down",
+    "artist": "Peaceful Sax Jazz",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Soft saxophone for easing the pace.",
+    "youtubeId": "AaXKINtzSGI",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "slow-jazz-saxophone",
+    "title": "Slow Jazz Saxophone",
+    "artist": "Relaxation Slow Music",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "quiet-ache"
+    ],
+    "whyItHits": "Music for quiet souls and peaceful moments.",
+    "youtubeId": "iXFT0Kdfoig",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "solitude"
+  },
+  {
+    "id": "corner-coffee-shop-jazz",
+    "title": "Corner Coffee Shop Jazz",
+    "artist": "Cozy Outdoor Jazz",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Relaxing jazz for a happy morning on the terrace.",
+    "youtubeId": "pfx4r7_WdP8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "good-day"
+  },
+  {
+    "id": "forest-cafe-jazz",
+    "title": "Forest Cafe Jazz",
+    "artist": "Tranquill Jazz Melody",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "homesick"
+    ],
+    "whyItHits": "Morning jazz with birds in the background.",
+    "youtubeId": "H94ntp93SGY",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "cafe-music-4k",
+    "title": "Cafe Music 4K",
+    "artist": "Space Jazz",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Relaxing jazz with latte-art scenes and nothing to decide.",
+    "youtubeId": "72kUZ1LaI7U",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "coffee-shop-on-a-rainy-day",
+    "title": "Coffee Shop on a Rainy Day",
+    "artist": "Cozy Jazz Tunes",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Soft jazz for a rainy afternoon indoors.",
+    "youtubeId": "sSmFBQIyXyE",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "elegant-morning-jazz-vinyl-set",
+    "title": "Elegant Morning Jazz Vinyl Set",
+    "artist": "Yawaraka Jazz",
+    "album": "Vinyl set",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Forty-six minutes of soft vinyl jazz and morning light.",
+    "youtubeId": "FAdJjGl2xw0",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "good-day"
+  },
+  {
+    "id": "morning-coffee-smooth-jazz",
+    "title": "Morning Coffee & Smooth Jazz",
+    "artist": "Bira Armezia",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "A smooth start to the day.",
+    "youtubeId": "heRBThMyspg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "good-day"
+  },
+  {
+    "id": "gentle-morning-jazz",
+    "title": "Gentle Morning Jazz",
+    "artist": "Dreams Jazz Moments",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Spring-café jazz for the first slow hour.",
+    "youtubeId": "LHqPQuINuMg",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "good-day"
+  },
+  {
+    "id": "happy-december-jazz",
+    "title": "Happy December Jazz",
+    "artist": "Cat Coffee",
+    "album": "Long mix",
+    "year": 2025,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Morning coffee, jazz and a little bossa.",
+    "youtubeId": "jCoZEbsoYh4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "good-day"
+  },
+  {
+    "id": "cozy-winter-jazz-lounge",
+    "title": "Cozy Winter Jazz Lounge",
+    "artist": "Cozy Cup Melodies",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "A snow café and soft jazz, two hours of it.",
+    "youtubeId": "-dQ75USmQZo",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "smooth-jazz-guitar",
+    "title": "Smooth Jazz Guitar",
+    "artist": "Guitar Jazz Cafe",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Cool café guitar for loosening your shoulders.",
+    "youtubeId": "E2sMjw13N8Q",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "relaxing-jazz-guitar",
+    "title": "Relaxing Jazz Guitar",
+    "artist": "enjoy's life",
+    "album": "Long mix",
+    "year": 2022,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Three hours of easy guitar jazz.",
+    "youtubeId": "rvRxuO2gF1s",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "quiet-tokyo-jazz",
+    "title": "Quiet Tokyo Jazz",
+    "artist": "ALCOVE JAZZ",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "Soft jazz for a quiet room and a deep think.",
+    "youtubeId": "KmIO-B-nCDQ",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "solitude"
+  },
+  {
+    "id": "late-night-kyoto-jazz",
+    "title": "Late Night Kyoto Jazz",
+    "artist": "NOQURA",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Jazz in a Japanese hotel lobby, late at night.",
+    "youtubeId": "YYqX0uLu5ck",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "quiet-lounge",
+    "title": "Quiet Lounge",
+    "artist": "Solento",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Gentle jazz tones for deep concentration.",
+    "youtubeId": "5HaNSGLNQ-w",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "no-rush"
+  },
+  {
+    "id": "lofi-jazz-for-work",
+    "title": "Lofi Jazz for Work",
+    "artist": "Musictag",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Calm, rich lofi jazz for a long working session.",
+    "youtubeId": "MWkIxYtB8Ag",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "lofi-jazz-study-music",
+    "title": "Lofi Jazz Study Music",
+    "artist": "Musictag",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Chill background jazz that keeps pace with you.",
+    "youtubeId": "bz5q5gl2uZA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "just-one-more-drink",
+    "title": "Just One More Drink",
+    "artist": "Tom's Jazz Lounge",
+    "album": "Jazz noir",
+    "year": 2023,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "A noir jazz mix for a stool at the end of the bar.",
+    "youtubeId": "7gtIh5dF9Xk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "solitude"
+  },
+  {
+    "id": "dark-jazz",
+    "title": "Dark Jazz",
+    "artist": "Relax Music",
+    "album": "Noir sessions",
+    "year": 2022,
+    "moods": [
+      "3am-blues",
+      "quiet-ache"
+    ],
+    "whyItHits": "Moody late-night jazz for being awake with your thoughts.",
+    "youtubeId": "gLD-WKMVYhE",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "solitude"
+  },
+  {
+    "id": "late-nights-dark-jazz",
+    "title": "Late Nights & Dark Jazz",
+    "artist": "Tom's Jazz Lounge",
+    "album": "Jazz noir",
+    "year": 2024,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "Vintage detective jazz for after midnight.",
+    "youtubeId": "q_BCyHd0vhA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "another-long-night",
+    "title": "Another Long Night",
+    "artist": "What can I get you?",
+    "album": "Jazz noir",
+    "year": 2024,
+    "moods": [
+      "3am-blues",
+      "lonely"
+    ],
+    "whyItHits": "Half an hour of smoky jazz for studying late.",
+    "youtubeId": "1hYlF-t1rx8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "solitude"
+  },
+  {
+    "id": "bossa-nova-beach",
+    "title": "Bossa Nova Beach",
+    "artist": "Relax Music",
+    "album": "Long mix",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Bossa nova with ocean waves under it.",
+    "youtubeId": "iXchWUgWlcw",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "bossa",
+    "vibe": "good-day"
+  },
+  {
+    "id": "happy-jazz-bossa-nova",
+    "title": "Happy Jazz & Bossa Nova",
+    "artist": "Bossa Nova Jazz",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Light café bossa for starting well.",
+    "youtubeId": "Y4anm6w0uiA",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "bossa",
+    "vibe": "good-day"
+  },
+  {
+    "id": "tropical-night-bossa-nova",
+    "title": "Tropical Night Bossa Nova",
+    "artist": "Relax Music",
+    "album": "Long mix",
+    "year": 2021,
+    "moods": [
+      "sukoon",
+      "nostalgia"
+    ],
+    "whyItHits": "Smooth bossa guitar for a warm night.",
+    "youtubeId": "HfTilOmpke8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "bossa",
+    "vibe": "unwind"
+  },
+  {
+    "id": "jazz-in-the-park",
+    "title": "Jazz in the Park",
+    "artist": "Cat Jazz Lounge",
+    "album": "Cat jazz",
+    "year": 2025,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Relaxing cat jazz for a sunny afternoon.",
+    "youtubeId": "LfKMmw2g614",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "catjazz",
+    "jazzStyle": "catjazz",
+    "vibe": "good-day"
+  },
+  {
+    "id": "night-smooth-jazz",
+    "title": "Night Smooth Jazz",
+    "artist": "Cloudy Notes",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "3am-blues",
+      "sukoon"
+    ],
+    "whyItHits": "One hour of smooth jazz for sleep.",
+    "youtubeId": "Gy_f4lMr514",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "settling-down"
+  },
+  {
+    "id": "relaxing-jazz-cafe-ambience",
+    "title": "Relaxing Jazz Cafe Ambience",
+    "artist": "Tranquil Jazz Indoors",
+    "album": "Long mix",
+    "year": 2023,
+    "moods": [
+      "sukoon",
+      "burnt-out"
+    ],
+    "whyItHits": "Gentle jazz piano for stress relief.",
+    "youtubeId": "h8UHTqQGpjU",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "calm-spring-jazz",
+    "title": "Calm Spring Jazz",
+    "artist": "Chill Jazz Station",
+    "album": "Long mix",
+    "year": 2024,
+    "moods": [
+      "sukoon",
+      "letting-go"
+    ],
+    "whyItHits": "Spring coffee-shop jazz, calm and light.",
+    "youtubeId": "qSk38oym3U4",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "good-day"
+  },
+  {
+    "id": "indian-jazz-after-the-evening-aalaap",
+    "title": "Indian Jazz: After the Evening Aalaap",
+    "artist": "Late Cafe Radio",
+    "album": "Playlist",
+    "year": 2024,
+    "moods": [
+      "nostalgia",
+      "homesick"
+    ],
+    "whyItHits": "Jazz with an Indian evening raga hiding inside.",
+    "youtubeId": "VgBWhMVVTm8",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
+  },
+  {
+    "id": "new-york-jazz-lounge",
+    "title": "New York Jazz Lounge",
+    "artist": "Vintage Cafe Jazz",
+    "album": "Bar jazz",
+    "year": 2021,
+    "moods": [
+      "nostalgia",
+      "sukoon"
+    ],
+    "whyItHits": "Bar jazz classics, ice in the glass.",
+    "youtubeId": "_sI_Ps7JSEk",
+    "embedOk": true,
+    "lang": "instrumental",
+    "genre": "jazz",
+    "jazzStyle": "chill",
+    "vibe": "unwind"
   }
 ]
