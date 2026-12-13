@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import type { Article, Dialogue, Meme, Movie, MoodId, Song } from "@/lib/types";
+import { lengthLabel, type Article, type Dialogue, type Meme, type Movie, type MoodId, type Song } from "@/lib/types";
 import { moodLabel } from "@/lib/moods";
 import { usePrefs } from "./Prefs";
 import { formatDate } from "@/lib/format";
@@ -123,10 +123,10 @@ export function SongRow({ song, queue, n, wrapOnPhone = false, meta }: { song: S
         <span className="min-w-0 flex-1">
           <span className={`block font-serif text-base ${wrapOnPhone ? "max-sm:line-clamp-2 sm:truncate" : "truncate"} ${isCurrent ? "text-amber" : "text-paper"}`}>{song.title}</span>
           <span className="block truncate text-xs text-muted">
-            {song.artist} · {song.album}
+            {song.artist} · {song.secs ? lengthLabel(song.secs) : song.album}
           </span>
         </span>
-        <span className="hidden text-xs text-faint sm:block">{meta ?? song.year}</span>
+        <span className="hidden text-xs text-faint sm:block">{meta ?? (song.secs ? "" : song.year)}</span>
       </button>
       <FavButton song={song} />
       <AddButton song={song} />

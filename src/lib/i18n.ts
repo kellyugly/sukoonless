@@ -11,7 +11,7 @@ const S = {
   "nav.whispers": "Whispers",
   "nav.shelf": "Books & pods",
   "nav.nocontact": "No contact",
-  "hero.eyebrow": "A late-night refuge for anyone who has lost their sukoon · no login",
+  "hero.eyebrow": "Free · no login · no ads",
   "hero.random": "Play a Random Hindi Track",
   "hero.randomAny": "Play something for tonight",
   "hero.browse": "Browse all music",

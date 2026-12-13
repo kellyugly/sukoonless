@@ -64,6 +64,8 @@ export interface Song {
   ambientStyle?: AmbientStyle;
   /** For jazz: vocal, soul jazz, cool & modal instrumentals, bossa nova, a cat-jazz night mix, or chilled instrumental jazz. */
   jazzStyle?: JazzStyle;
+  /** Length in seconds, set for music without a voice so long mixes can be told from short tracks. */
+  secs?: number;
   artist: string;
   /** Film or album name. Use "Single (Indie)" for non-film releases. */
   album: string;
@@ -202,3 +204,16 @@ export interface Meme {
   punchline: string;
   moods: MoodId[];
 }
+
+/** "4 min" for a track, "2 h mix" or "45 min mix" for a long one. Empty when the length is not known. */
+export function lengthLabel(secs?: number): string {
+  if (!secs) return "";
+  const m = Math.round(secs / 60);
+  if (secs < 20 * 60) return `${Math.max(1, m)} min`;
+  if (m < 90) return `${m} min mix`;
+  const h = Math.round((secs / 3600) * 2) / 2;
+  return `${h} h mix`;
+}
+
+/** Anything over twenty minutes counts as a long mix. */
+export const isLongMix = (s: { secs?: number }) => (s.secs ?? 0) >= 20 * 60;

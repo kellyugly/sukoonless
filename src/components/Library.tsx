@@ -2,7 +2,7 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-import type { MoodId, MoodPicks, Song } from "@/lib/types";
+import { isLongMix, type MoodId, type MoodPicks, type Song } from "@/lib/types";
 import { COLLECTIONS, OLD_SHELVES } from "@/lib/collections";
 import { MOODS, moodLabel } from "@/lib/moods";
 import { smartSearch } from "@/lib/smartSearch";
@@ -51,11 +51,13 @@ export function Library({ songs: all, picks, home }: { songs: Song[]; picks: Moo
   const [sort, setSort] = useState<Sort>("curated");
   const [view, setView] = useState<"list" | "cards">("list");
   const [season, setSeason] = useState("");
+  const [length, setLength] = useState<"all" | "short" | "long">("all");
   const [shown, setShown] = useState(PAGE);
   const searchRef = useRef<HTMLInputElement>(null);
   const listTop = useRef<HTMLDivElement>(null);
 
-  useEffect(() => setShown(PAGE), [shelf, subId, q, sort, season, mood, lang]);
+  useEffect(() => setShown(PAGE), [shelf, subId, q, sort, season, mood, lang, length]);
+  useEffect(() => setLength("all"), [shelf]);
   useEffect(() => {
     setSeason("");
     setSort("curated");
@@ -92,12 +94,13 @@ export function Library({ songs: all, picks, home }: { songs: Song[]; picks: Moo
   const list = useMemo(() => {
     let out = searching ? smartSearch(all, q) : inShelf.filter((s) => (!sub || sub.match(s)) && (!season || s.album === season));
     if (mood) out = out.filter((s) => s.moods.includes(mood));
+    if (length !== "all" && !searching) out = out.filter((s) => (length === "long") === isLongMix(s));
     if (sort === "az") return out.slice().sort((a, b) => a.title.localeCompare(b.title));
     if (sort === "new") return out.slice().sort((a, b) => b.year - a.year);
     if (sort === "old") return out.slice().sort((a, b) => a.year - b.year);
     if (sort === "top") return out.slice().sort((a, b) => (b.views ?? 0) - (a.views ?? 0));
     return shelf === "coke" && !sub && !searching ? takeTurns(out) : out;
-  }, [searching, q, all, inShelf, sub, season, mood, sort, shelf]);
+  }, [searching, q, all, inShelf, sub, season, mood, sort, shelf, length]);
 
   const title = searching ? `Results for “${q.trim()}”` : shelf === "saved" ? "Saved" : sub ? `${col!.label}: ${sub.label}` : col?.label ?? "";
   const select = "cursor-pointer rounded-full border border-line bg-night-2 px-3 py-2 text-sm text-paper outline-none focus:border-dusk";
@@ -190,6 +193,13 @@ export function Library({ songs: all, picks, home }: { songs: Song[]; picks: Moo
               <option value="old">Oldest first</option>
               {shelf === "coke" && <option value="top">Most watched</option>}
             </select>
+            {(shelf === "ambient" || shelf === "jazz") && !searching && (
+              <select aria-label="Length" value={length} onChange={(e) => setLength(e.target.value as "all" | "short" | "long")} className={select}>
+                <option value="all">Any length</option>
+                <option value="short">Short tracks</option>
+                <option value="long">Long mixes</option>
+              </select>
+            )}
             {seasons.length > 0 && !searching && (
               <select aria-label="Season" value={season} onChange={(e) => setSeason(e.target.value)} className={`${select} max-w-[13rem]`}>
                 <option value="">All seasons</option>
