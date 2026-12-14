@@ -20,6 +20,7 @@ const NAV = [
   { href: "/dialogues/", label: "Dialogues" },
   { href: "/watch/", label: "Watch" },
   { href: "/reads/", label: "Reads", also: ["/shelf/"] },
+  { href: "/app/", label: "Get the app" },
 ];
 
 const MORE = [

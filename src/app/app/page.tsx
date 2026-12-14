@@ -14,6 +14,19 @@ export default function AppPage() {
       <PageIntro eyebrow="On your phone" title="Keep a little sukoon in your pocket." cat={{ pose: "sit" }}>
         The same songs, lines and reads, one tap away. You will need the internet to load pages and play music.
       </PageIntro>
+      <section className="mx-auto mb-6 max-w-page px-5">
+        <div className="card border-amber/40 bg-amber-soft p-7">
+          <p className="eyebrow">New Android version</p>
+          <h2 className="mt-3 font-serif text-3xl text-paper">Already have the old app? Update it now.</h2>
+          <p className="mt-3 text-sm leading-relaxed text-paper/85">The old app is no longer needed. The new one does everything it did, and:</p>
+          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-paper/90">
+            <li>Music keeps playing when you lock your phone or switch apps.</li>
+            <li>A small “Playing” note in your notifications, so you can jump back in.</li>
+            <li>Your favourites and playlists stay as they are.</li>
+          </ul>
+          <p className="mt-3 text-sm text-paper/85">Download it below and install it over the old one. No need to delete anything first.</p>
+        </div>
+      </section>
       <section className="mx-auto grid max-w-page gap-6 px-5 md:grid-cols-2">
         <div className="card p-7">
           <p className="eyebrow">Android</p>
