@@ -26,7 +26,7 @@ export function SiteFooter() {
             </Link>
           </div>
           <p className="mt-6 text-xs leading-relaxed text-faint">
-            Open source and community-curated. No accounts, no tracking walls. The owner keeps a private log of visits (page, rough city, device, where you came from) to see what helps; no name, email or exact location, and it is off if your browser sends Do Not Track. Songs and clips play
+            Open source and community-curated. No accounts, no tracking walls. Songs and clips play
             through official YouTube embeds; nothing is hosted here.
           </p>
         </div>
