@@ -110,6 +110,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [status, setStatus] = useState<Status>("idle");
   // In the Android app: tell it when music plays, so it can keep going with the screen off.
   useEffect(() => {
+    (window as unknown as { __sukoonPlaying?: boolean }).__sukoonPlaying = status === "playing";
     (window as unknown as { SukoonAndroid?: { setPlaying: (on: boolean) => void } }).SukoonAndroid?.setPlaying(status === "playing");
   }, [status]);
   const [blocked, setBlocked] = useState<Set<string>>(new Set());

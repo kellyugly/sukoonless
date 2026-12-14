@@ -21,7 +21,25 @@ export function InstallCard() {
   const { current } = usePlayer();
 
   useEffect(() => {
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+    if ("serviceWorker" in navigator) {
+      const sw = navigator.serviceWorker;
+      const hadController = !!sw.controller;
+      sw.register("/sw.js", { updateViaCache: "none" })
+        .then((reg) => {
+          // Look for a newer version of the site now, and each time this tab comes back into view.
+          reg.update().catch(() => {});
+          document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && reg.update().catch(() => {}));
+        })
+        .catch(() => {});
+      // A new version just took over: reload once so the page matches it.
+      let reloaded = false;
+      sw.addEventListener("controllerchange", () => {
+        if (hadController && !reloaded && !(window as unknown as { __sukoonPlaying?: boolean }).__sukoonPlaying) {
+          reloaded = true;
+          window.location.reload();
+        }
+      });
+    }
 
     // One visit per browser session.
     let visits = loadLocal<number>(VISITS, 0);
