@@ -11,6 +11,7 @@ import { PlaylistDialog } from "@/components/PlaylistDialog";
 import { AmbienceMixer } from "@/components/AmbienceMixer";
 import { Analytics } from "@vercel/analytics/next";
 import { Tracker } from "@/components/Tracker";
+import { UpdateNudge } from "@/components/UpdateNudge";
 import { PrefsProvider } from "@/components/Prefs";
 import { CalicoStroll } from "@/components/CalicoStroll";
 import { InstallCard } from "@/components/InstallCard";
@@ -92,6 +93,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* anonymous, cookie-free visitor counts (Vercel dashboard → Analytics) */}
         <Analytics />
         <Tracker />
+        <UpdateNudge />
       </body>
     </html>
   );
