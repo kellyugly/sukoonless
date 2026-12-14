@@ -186,7 +186,9 @@ export function SiteHeader() {
       <div className="tv-bar mx-auto flex max-w-page flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 max-sm:h-14 max-sm:flex-nowrap max-sm:py-0 sm:py-3.5">
         <Link href="/" className="group flex items-center gap-2" aria-label="Sukoonless home">
           <LofiCatFace className="h-9 w-9 transition-transform duration-300 group-hover:-rotate-6" />
-          <SukoonMark />
+          <span className={path === "/" ? "max-sm:hidden" : ""}>
+            <SukoonMark />
+          </span>
         </Link>
 
         <div className="ml-auto flex items-center gap-2 sm:hidden">
