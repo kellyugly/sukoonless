@@ -11,6 +11,7 @@ import type { Song } from "@/lib/types";
 import { shuffle, ytThumb, ytWatch } from "@/lib/media";
 import { isTv, useTv } from "@/lib/tv";
 import { AddButton } from "./Playlists";
+import { StoryButton } from "./StoryShare";
 import { openAmbience } from "./AmbienceMixer";
 import { UpNext } from "./UpNext";
 import { Vinyl } from "./Cat";
@@ -580,7 +581,15 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         aria-label={full ? "Now playing" : "Music player"}
         className={`above-tabs fixed inset-x-0 bottom-0 z-50 ${full ? "tv-full top-0" : `transition-transform duration-500 ${visible ? "translate-y-0" : "translate-y-[110%]"}`}`}
       >
-        <div className="tv-panel relative border-t border-line bg-night-2/95 shadow-[0_-20px_60px_-20px_#000] backdrop-blur-lg">
+        <div className="tv-panel relative isolate border-t border-line bg-night-2/95 shadow-[0_-20px_60px_-20px_#000] backdrop-blur-lg">
+          {full && shown?.youtubeId && (
+            // the cover, blurred, as the colour of the room
+            <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={ytThumb(shown.youtubeId, "mq")} alt="" className="h-full w-full scale-125 object-cover opacity-40 blur-3xl saturate-150 transition-opacity duration-700" />
+              <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/70" />
+            </div>
+          )}
           {upNext && current && (
             <UpNext
               inside={full}
@@ -647,6 +656,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
               <p className="tv-artist truncate text-xs text-muted sm:text-sm">
                 {shown?.artist} · {shown?.album}
               </p>
+              {full && shown && !waiting && <StoryButton song={shown} className="tv-share mt-3" />}
             </div>
 
             <div className="tv-controls flex shrink-0 items-center gap-1 max-sm:order-last max-sm:w-full max-sm:justify-center sm:gap-2">

@@ -261,7 +261,7 @@ export function StoryButton({ song, dialogue, className = "" }: { song?: Song; d
       aria-live="polite"
       className={`pill-cat cursor-pointer rounded-full border border-line px-3.5 py-1.5 text-xs text-muted transition-colors hover:border-amber/50 hover:text-paper disabled:opacity-60 ${className}`}
     >
-      {state === "busy" ? "Painting it…" : state === "saved" ? "Saved to your downloads" : "Share as a story"}
+      {state === "busy" ? "Painting it…" : state === "saved" ? "Saved to your downloads" : (song ? "Share as a picture" : "Share as a story")}
     </button>
   );
 }
