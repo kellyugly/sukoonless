@@ -165,6 +165,14 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const skipTimer = useRef<number | null>(null);
 
   const current = queue[index] ?? null;
+  // Tell the visitor log which song started (see the Tracker), once per song.
+  const trackedSong = useRef("");
+  useEffect(() => {
+    if (status === "playing" && current && trackedSong.current !== current.id) {
+      trackedSong.current = current.id;
+      window.dispatchEvent(new CustomEvent("sukoon:track", { detail: { ev: "play", song: `${current.title} · ${current.artist}`, songId: current.id } }));
+    }
+  }, [status, current]);
 
   /* ---- online / offline ---- */
   const [offline, setOffline] = useState(false);

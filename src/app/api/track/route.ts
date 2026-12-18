@@ -21,7 +21,12 @@ export async function POST(req: Request) {
     const ua = req.headers.get("user-agent") ?? "";
     if (/bot|crawl|spider|preview|vercel-screenshot/i.test(ua)) return new Response(null, { status: 204 });
     const ua2 = parseUA(ua);
+    const evRaw = clip(b.ev, 8);
     const v: Visit = {
+      ev: evRaw === "time" || evRaw === "play" ? evRaw : "view",
+      dur: Math.min(Math.max(Number(b.dur) || 0, 0), 14400) || undefined,
+      song: clip(b.song, 160) || undefined,
+      utm: clip(b.utm, 100) || undefined,
       t: Date.now(),
       vid,
       path: clip(b.path, 200),

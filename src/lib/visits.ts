@@ -1,5 +1,9 @@
 /** A tiny Redis (Upstash REST) helper and the visit record, used by the visitor log. */
 export interface Visit {
+  ev?: "view" | "time" | "play"; // what happened; older records have none and mean "view"
+  dur?: number; // seconds spent on the page (ev "time")
+  song?: string; // song that started (ev "play")
+  utm?: string; // utm_source / utm_campaign tag on the link they used
   t: number; // when (ms)
   vid: string; // random id kept on the visitor's own device
   path: string;

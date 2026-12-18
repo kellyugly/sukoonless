@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 
 type UAData = {
   platform?: string;
@@ -39,6 +39,41 @@ function appleGuess(): string {
 /** Sends one small note per page view to the owner's private visitor log. Respects "Do Not Track". */
 export function Tracker() {
   const path = usePathname();
+  const base = useRef<{ vid: string; path: string; start: number; sent: boolean } | null>(null);
+  // time on page: sent when the visitor leaves or hides the page
+  useEffect(() => {
+    const send = () => {
+      const b = base.current;
+      if (!b || b.sent) return;
+      const dur = Math.round((Date.now() - b.start) / 1000);
+      if (dur < 1) return;
+      b.sent = true;
+      try {
+        navigator.sendBeacon("/api/track", JSON.stringify({ ev: "time", vid: b.vid, path: b.path, dur }));
+      } catch {}
+    };
+    const onHide = () => document.visibilityState === "hidden" && send();
+    document.addEventListener("visibilitychange", onHide);
+    window.addEventListener("pagehide", send);
+    return () => {
+      send();
+      document.removeEventListener("visibilitychange", onHide);
+      window.removeEventListener("pagehide", send);
+    };
+  }, [path]);
+  // song plays, sent by the player
+  useEffect(() => {
+    const on = (e: Event) => {
+      try {
+        const vid = localStorage.getItem("sukoonless:vid");
+        if (!vid || navigator.doNotTrack === "1" || localStorage.getItem("sukoonless:notrack") === "1") return;
+        const d = (e as CustomEvent).detail ?? {};
+        navigator.sendBeacon("/api/track", JSON.stringify({ ev: "play", vid, path: location.pathname, song: d.song }));
+      } catch {}
+    };
+    window.addEventListener("sukoon:track", on);
+    return () => window.removeEventListener("sukoon:track", on);
+  }, []);
   useEffect(() => {
     let dead = false;
     (async () => {
@@ -110,7 +145,9 @@ export function Tracker() {
           visitNo,
           first,
           ret,
+          utm: [new URLSearchParams(location.search).get("utm_source"), new URLSearchParams(location.search).get("utm_campaign")].filter(Boolean).join("/"),
         });
+        base.current = { vid, path: path + location.search, start: Date.now(), sent: false };
         fetch("/api/track", { method: "POST", body, keepalive: true }).catch(() => {});
       } catch {
         /* never break the page */
