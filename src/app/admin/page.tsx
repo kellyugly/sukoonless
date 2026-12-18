@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Visit } from "@/lib/visits";
 
 const when = (t: number) => new Date(t).toLocaleString();
@@ -105,7 +105,12 @@ export default function Admin() {
   const [open, setOpen] = useState<string | null>(null);
   const [range, setRange] = useState("7d");
   const [q, setQ] = useState("");
+  const [me, setMe] = useState(false);
   const [who, setWho] = useState<"all" | "new" | "returning">("all");
+
+  useEffect(() => {
+    setMe(localStorage.getItem("sukoonless:notrack") === "1");
+  }, []);
 
   async function load() {
     setErr("");
@@ -232,6 +237,18 @@ export default function Admin() {
           </button>
         ))}
         <button type="button" onClick={load} className="cursor-pointer rounded-full border border-line px-3 py-1 text-sm text-muted hover:text-paper">Refresh</button>
+        <button
+          type="button"
+          onClick={() => {
+            const off = localStorage.getItem("sukoonless:notrack") === "1";
+            if (off) localStorage.removeItem("sukoonless:notrack");
+            else localStorage.setItem("sukoonless:notrack", "1");
+            setMe(!off);
+          }}
+          className="cursor-pointer rounded-full border border-line px-3 py-1 text-sm text-muted hover:text-paper"
+        >
+          {me ? "My visits are not counted (tap to count again)" : "Don't count my visits on this device"}
+        </button>
         <button type="button" onClick={csv} className="cursor-pointer rounded-full border border-line px-3 py-1 text-sm text-muted hover:text-paper">Download CSV</button>
       </div>
       <p className="mt-2 text-xs text-faint">A visitor is one browser on one device (the same person on two devices counts twice). Latest 20,000 events are kept. Places are approximate, from the network.</p>
