@@ -56,6 +56,9 @@ export default function Admin() {
         <div>Devices: {count("device")}</div>
         <div>Browsers: {count("browser")}</div>
         <div>Language: {count("lang")}</div>
+        <div>Models: {count("model")}</div>
+        <div>Opened as: {count("mode")}</div>
+        <div>New vs returning: {people.filter((p) => (p.list[0].visitNo ?? 1) <= 1).length} new · {people.filter((p) => (p.list[0].visitNo ?? 1) > 1).length} returning</div>
       </dl>
       <ul className="mt-6 space-y-2">
         {people.map((p) => {
@@ -66,12 +69,24 @@ export default function Admin() {
             <li key={p.vid} className="card p-4">
               <button type="button" onClick={() => setOpen(isOpen ? null : p.vid)} className="w-full cursor-pointer text-left">
                 <span className="text-paper">{[f.city, f.region, f.country].filter(Boolean).join(", ") || "Unknown place"}</span>
-                <span className="text-muted"> · {f.device} · {f.os} · {f.browser} · {f.lang} · {f.screen}</span>
+                <span className="ml-2 rounded-full bg-amber-soft px-2 py-0.5 text-[11px] text-amber">{(f.visitNo ?? 1) <= 1 ? "New" : `Returning · visit ${f.visitNo}`}</span>
+                <span className="block text-sm text-muted">
+                  {f.model || f.device} · {f.os}{f.osv ? ` ${f.osv}` : ""} · {f.browser}{f.bv ? ` ${f.bv.split(".")[0]}` : ""} · {f.mode ?? "browser"} · {f.lang} · {f.screen}
+                </span>
                 <span className="block text-xs text-faint">
                   First came from {f.ref ? new URL(f.ref, "http://x").hostname : "a direct visit"} · {p.list.length} pages · last seen {when(last.t)} · id {p.vid.slice(0, 6)}
                 </span>
               </button>
               {isOpen && (
+                <>
+                <div className="mt-3 border-t border-line pt-3 text-xs leading-relaxed text-muted">
+                  <div>Device: {f.model || "not shared by this browser"} ({f.device}){f.arch ? ` · ${f.arch}` : ""}</div>
+                  <div>System: {f.os} {f.osv ?? ""} · Browser: {f.browser} {f.bv ?? ""} · Opened as: {f.mode ?? "browser"}</div>
+                  <div>Screen {f.screen}{f.dpr ? ` at ${f.dpr}x` : ""} · window {f.vp ?? "?"} · touch points {f.touch ?? 0}{f.cpu ? ` · ${f.cpu} CPU cores` : ""}{f.ram ? ` · about ${f.ram} GB memory` : ""}</div>
+                  <div>Connection: {f.net || "unknown"} · Timezone {f.tz} · Language {f.lang}</div>
+                  <div>First seen on this device: {f.first ? when(f.first) : when(f.t)} · visits: {f.visitNo ?? 1} · {(f.visitNo ?? 1) <= 1 ? "a new visitor" : "came back"}</div>
+                  <div>Place: {[f.city, f.region, f.country].filter(Boolean).join(", ") || "unknown"} (approximate, from the network)</div>
+                </div>
                 <ol className="mt-3 space-y-1 border-t border-line pt-3 text-sm text-muted">
                   {p.list.map((v, i) => (
                     <li key={i}>
@@ -80,6 +95,7 @@ export default function Admin() {
                     </li>
                   ))}
                 </ol>
+                </>
               )}
             </li>
           );

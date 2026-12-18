@@ -13,6 +13,21 @@ export interface Visit {
   lang: string;
   tz: string;
   screen: string;
+  // richer device details (all optional: older records and some browsers lack them)
+  model?: string; // e.g. "SM-S918B" on Android, or a best guess like "iPhone 13/14" on iPhone
+  osv?: string; // OS version
+  bv?: string; // browser version
+  arch?: string;
+  dpr?: number;
+  vp?: string; // window size
+  mode?: string; // "browser", "home-screen app" or "Android app"
+  net?: string; // connection type and speed
+  cpu?: number;
+  ram?: number;
+  touch?: number;
+  visitNo?: number; // this visitor's nth visit (1 = new)
+  first?: number; // when this device was first seen
+  ret?: boolean; // came back after a different day
 }
 
 const URL_ = () => process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL || "";
@@ -35,5 +50,9 @@ export function parseUA(ua: string) {
   const device = /iPad|Tablet/i.test(ua) ? "Tablet" : /Mobi|iPhone|Android/i.test(ua) ? "Phone" : /SmartTV|Android.*TV|AFT|Tizen|WebOS/i.test(ua) ? "TV" : "Computer";
   const os = /Android/i.test(ua) ? "Android" : /iPhone|iPad|iOS/i.test(ua) ? "iOS" : /Windows/i.test(ua) ? "Windows" : /Mac OS X/i.test(ua) ? "macOS" : /Linux/i.test(ua) ? "Linux" : "Other";
   const browser = /Edg\//.test(ua) ? "Edge" : /OPR\/|Opera/.test(ua) ? "Opera" : /SamsungBrowser/.test(ua) ? "Samsung Internet" : /Firefox\//.test(ua) ? "Firefox" : /Chrome\/|CriOS/.test(ua) ? (/; wv\)/.test(ua) ? "Android app" : "Chrome") : /Safari\//.test(ua) ? "Safari" : "Other";
-  return { device, os, browser };
+  const ver = (re: RegExp) => ua.match(re)?.[1]?.replace(/_/g, ".") ?? "";
+  const osv = ver(/Android ([\d.]+)/) || ver(/OS ([\d_]+) like Mac/) || ver(/Windows NT ([\d.]+)/) || ver(/Mac OS X ([\d_]+)/);
+  const bv = ver(/Edg\/([\d.]+)/) || ver(/OPR\/([\d.]+)/) || ver(/SamsungBrowser\/([\d.]+)/) || ver(/Firefox\/([\d.]+)/) || ver(/(?:Chrome|CriOS)\/([\d.]+)/) || ver(/Version\/([\d.]+)/);
+  const uaModel = ua.match(/Android [\d.]+; ([^;)]+?)(?: Build|\))/)?.[1] ?? "";
+  return { device, os, browser, osv, bv, uaModel };
 }

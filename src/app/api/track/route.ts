@@ -20,6 +20,7 @@ export async function POST(req: Request) {
     if (!vid) return new Response(null, { status: 204 });
     const ua = req.headers.get("user-agent") ?? "";
     if (/bot|crawl|spider|preview|vercel-screenshot/i.test(ua)) return new Response(null, { status: 204 });
+    const ua2 = parseUA(ua);
     const v: Visit = {
       t: Date.now(),
       vid,
@@ -28,7 +29,23 @@ export async function POST(req: Request) {
       city: dec(req.headers.get("x-vercel-ip-city")),
       region: req.headers.get("x-vercel-ip-country-region") ?? "",
       country: req.headers.get("x-vercel-ip-country") ?? "",
-      ...parseUA(ua),
+      device: ua2.device,
+      os: ua2.os,
+      browser: ua2.browser,
+      osv: clip(b.osv, 20) || ua2.osv,
+      bv: clip(b.bv, 30) || ua2.bv,
+      model: clip(b.model, 60) || ua2.uaModel,
+      arch: clip(b.arch, 20),
+      dpr: Number(b.dpr) || undefined,
+      vp: clip(b.vp, 20),
+      mode: clip(b.mode, 30),
+      net: clip(b.net, 40),
+      cpu: Number(b.cpu) || undefined,
+      ram: Number(b.ram) || undefined,
+      touch: Number(b.touch) || 0,
+      visitNo: Number(b.visitNo) || 1,
+      first: Number(b.first) || undefined,
+      ret: b.ret === true,
       lang: clip(b.lang, 20),
       tz: clip(b.tz, 40),
       screen: clip(b.screen, 20),
